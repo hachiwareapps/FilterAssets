@@ -1,0 +1,15 @@
+{
+  "profiles" : [
+    {
+      "byteCount" : 4670315,
+      "contentWorld" : "page",
+      "fileName" : "BlockerKitUserScript-all-default.js",
+      "forMainFrameOnly" : false,
+      "id" : "all-default",
+      "injectionTime" : "documentStart",
+      "report" : "reports\/runtime\/all-default.json",
+      "sha256" : "2beb5f4e913dd37b3d29564e8b13b895668b7942a3d6479fe08e7c39a710581d"
+    }
+  ],
+  "schemaVersion" : 1
+}
