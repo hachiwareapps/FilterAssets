@@ -1,0 +1,456 @@
+{
+  "algorithm" : "lzfse",
+  "entries" : [
+    {
+      "byteCount" : 9318557,
+      "compressedFileName" : "ContentRuleList-adguard_base_adservers.json.lzfse",
+      "fileName" : "ContentRuleList-adguard_base_adservers.json",
+      "sha256" : "a815fe039b74a69a83965e80cb24c6ccfa7170953473a3c564ee1442a2905491"
+    },
+    {
+      "byteCount" : 7981102,
+      "compressedFileName" : "ContentRuleList-adguard_base_adservers_firstparty.json.lzfse",
+      "fileName" : "ContentRuleList-adguard_base_adservers_firstparty.json",
+      "sha256" : "d9e0b7fd78810523cfc7f6e2434603aba3e9630f16d1dde54c5464e3313722a4"
+    },
+    {
+      "byteCount" : 7656409,
+      "compressedFileName" : "ContentRuleList-adguard_base_allowlist.json.lzfse",
+      "fileName" : "ContentRuleList-adguard_base_allowlist.json",
+      "sha256" : "c1e096b682d20f5d4e752b6c34b3fd39d2708ba583f515f1eedde53c5cb60100"
+    },
+    {
+      "byteCount" : 8983,
+      "compressedFileName" : "ContentRuleList-adguard_base_allowlist_stealth.json.lzfse",
+      "fileName" : "ContentRuleList-adguard_base_allowlist_stealth.json",
+      "sha256" : "3e55caf0f956ebfc8451b68c93c8c8667cea17c58c8a4ec335ec05c264a09c29"
+    },
+    {
+      "byteCount" : 7100388,
+      "compressedFileName" : "ContentRuleList-adguard_base_antiadblock.json.lzfse",
+      "fileName" : "ContentRuleList-adguard_base_antiadblock.json",
+      "sha256" : "5d54959bb54f9f383bcfbc11f3d8a5d898092c4e21bc94cb9ae19b132eef4541"
+    },
+    {
+      "byteCount" : 3185127,
+      "compressedFileName" : "ContentRuleList-adguard_base_content_blocker.json.lzfse",
+      "fileName" : "ContentRuleList-adguard_base_content_blocker.json",
+      "sha256" : "2776c8512106ca7bd770c7d24c1e1b26c9b2186553881abed43c0a3cef0f48d8"
+    },
+    {
+      "byteCount" : 2562740,
+      "compressedFileName" : "ContentRuleList-adguard_base_cryptominers.json.lzfse",
+      "fileName" : "ContentRuleList-adguard_base_cryptominers.json",
+      "sha256" : "374f0551d96d1bb6fbbc2ba1fa1c7a8f0d3e9047524137feea5d31933542b8eb"
+    },
+    {
+      "byteCount" : 5155009,
+      "compressedFileName" : "ContentRuleList-adguard_base_foreign_chunk_001.json.lzfse",
+      "fileName" : "ContentRuleList-adguard_base_foreign_chunk_001.json",
+      "sha256" : "6e0c4c963d29edba94fb45d29672a8f7043fac0c2dc030d2d58c96b6ad0a4e20"
+    },
+    {
+      "byteCount" : 3350806,
+      "compressedFileName" : "ContentRuleList-adguard_base_foreign_chunk_002.json.lzfse",
+      "fileName" : "ContentRuleList-adguard_base_foreign_chunk_002.json",
+      "sha256" : "4d74872aa6e9299e965c17f96e06edd08dde81cf783d6368e77fcb15a17a6b11"
+    },
+    {
+      "byteCount" : 4863031,
+      "compressedFileName" : "ContentRuleList-adguard_base_foreign_chunk_003.json.lzfse",
+      "fileName" : "ContentRuleList-adguard_base_foreign_chunk_003.json",
+      "sha256" : "9d78156511dd1eeb551f3d1ad7c9181d1229143b32721dded975023a4e33590a"
+    },
+    {
+      "byteCount" : 4424901,
+      "compressedFileName" : "ContentRuleList-adguard_base_foreign_chunk_004.json.lzfse",
+      "fileName" : "ContentRuleList-adguard_base_foreign_chunk_004.json",
+      "sha256" : "503c190f51499be3db54ca59edac7981c53c4ebc00793de222e9a87aac642f16"
+    },
+    {
+      "byteCount" : 1706082,
+      "compressedFileName" : "ContentRuleList-adguard_base_general_extensions.json.lzfse",
+      "fileName" : "ContentRuleList-adguard_base_general_extensions.json",
+      "sha256" : "d1c777f7ed84b0a25c8b9207d8c4bdab1f7ab9df6be54ef122e20b63f46fa787"
+    },
+    {
+      "byteCount" : 2032097,
+      "compressedFileName" : "ContentRuleList-adguard_base_general_url.json.lzfse",
+      "fileName" : "ContentRuleList-adguard_base_general_url.json",
+      "sha256" : "65ec835a73e217cc42a5f545eb15854829fa0ac0b4297885da6795e4abc60972"
+    },
+    {
+      "byteCount" : 4427274,
+      "compressedFileName" : "ContentRuleList-adguard_base_specific_chunk_001.json.lzfse",
+      "fileName" : "ContentRuleList-adguard_base_specific_chunk_001.json",
+      "sha256" : "f311c5f951d58accfaeafeb576bc0ddb7e1ea94636fc87e30338441f400571ff"
+    },
+    {
+      "byteCount" : 2211721,
+      "compressedFileName" : "ContentRuleList-adguard_base_specific_chunk_002.json.lzfse",
+      "fileName" : "ContentRuleList-adguard_base_specific_chunk_002.json",
+      "sha256" : "c37de07964fb8e534881b258aceba7d81319e324a533ad8ac293d0a0a297ba29"
+    },
+    {
+      "byteCount" : 2888648,
+      "compressedFileName" : "ContentRuleList-adguard_base_specific_chunk_003.json.lzfse",
+      "fileName" : "ContentRuleList-adguard_base_specific_chunk_003.json",
+      "sha256" : "36a29e34deff0a4b36e980f7984357e3c819ddedf84716fe136447cb54850eb4"
+    },
+    {
+      "byteCount" : 2975817,
+      "compressedFileName" : "ContentRuleList-adguard_base_specific_chunk_004.json.lzfse",
+      "fileName" : "ContentRuleList-adguard_base_specific_chunk_004.json",
+      "sha256" : "2723d8c3ba26bceee69a54ca49e128fef82db29a6d663de091fbbdf887a4a1a7"
+    },
+    {
+      "byteCount" : 3069359,
+      "compressedFileName" : "ContentRuleList-adguard_base_specific_chunk_005.json.lzfse",
+      "fileName" : "ContentRuleList-adguard_base_specific_chunk_005.json",
+      "sha256" : "202128e937a33edf4173f6a04fcc7fdff2b624fd5ff0907cd244df67536d70fb"
+    },
+    {
+      "byteCount" : 2314477,
+      "compressedFileName" : "ContentRuleList-adguard_base_specific_chunk_006.json.lzfse",
+      "fileName" : "ContentRuleList-adguard_base_specific_chunk_006.json",
+      "sha256" : "e22123c205a94c9a5ca0a0cb141906fe38a757eadc9035954a3f984dc09fe55e"
+    },
+    {
+      "byteCount" : 3192827,
+      "compressedFileName" : "ContentRuleList-adguard_base_specific_chunk_007.json.lzfse",
+      "fileName" : "ContentRuleList-adguard_base_specific_chunk_007.json",
+      "sha256" : "4efa53e96a115533d33a44cbe7b85e695561986d5b572e79d2eccfccd8ea7f2c"
+    },
+    {
+      "byteCount" : 82506,
+      "compressedFileName" : "ContentRuleList-adguard_base_specific_chunk_008.json.lzfse",
+      "fileName" : "ContentRuleList-adguard_base_specific_chunk_008.json",
+      "sha256" : "225e9bcb85b6342adf9f98abd14401c6ae2da83f3c27de04418bb2eb154d59a8"
+    },
+    {
+      "byteCount" : 984795,
+      "compressedFileName" : "ContentRuleList-adguard_japanese_adservers.json.lzfse",
+      "fileName" : "ContentRuleList-adguard_japanese_adservers.json",
+      "sha256" : "c9490ccd1d137315e093f9d242e6199d2cf73989a64592b69fa9a3ca52494acb"
+    },
+    {
+      "byteCount" : 592977,
+      "compressedFileName" : "ContentRuleList-adguard_japanese_adservers_firstparty.json.lzfse",
+      "fileName" : "ContentRuleList-adguard_japanese_adservers_firstparty.json",
+      "sha256" : "fef61886099729242f4aa477c498c1ddda4c765f25e520a7655b8b0c21367960"
+    },
+    {
+      "byteCount" : 562406,
+      "compressedFileName" : "ContentRuleList-adguard_japanese_allowlist.json.lzfse",
+      "fileName" : "ContentRuleList-adguard_japanese_allowlist.json",
+      "sha256" : "f95de9787281b0aeb14a53b2bf632af00a80d72f23fb973b3a84384b1d7e44e6"
+    },
+    {
+      "byteCount" : 330638,
+      "compressedFileName" : "ContentRuleList-adguard_japanese_antiadblock.json.lzfse",
+      "fileName" : "ContentRuleList-adguard_japanese_antiadblock.json",
+      "sha256" : "0d921805f0ee1bd4d1f5fe2ec31c256972afe5594fd5252e4493d0a1da97db4b"
+    },
+    {
+      "byteCount" : 583303,
+      "compressedFileName" : "ContentRuleList-adguard_japanese_general_url.json.lzfse",
+      "fileName" : "ContentRuleList-adguard_japanese_general_url.json",
+      "sha256" : "6da671a41b64ff745ed5468bfc6cad3c113a7b3e2a40e47a58eaa233d8e5e88b"
+    },
+    {
+      "byteCount" : 2877319,
+      "compressedFileName" : "ContentRuleList-adguard_japanese_specific_chunk_001.json.lzfse",
+      "fileName" : "ContentRuleList-adguard_japanese_specific_chunk_001.json",
+      "sha256" : "84a8976d051d48091df1035c10620710b1af03b8ad40e65cc667243572474f2d"
+    },
+    {
+      "byteCount" : 2835356,
+      "compressedFileName" : "ContentRuleList-adguard_japanese_specific_chunk_002.json.lzfse",
+      "fileName" : "ContentRuleList-adguard_japanese_specific_chunk_002.json",
+      "sha256" : "8ce72019e44fc697067c99c7402450ac51fab3364dab7fe5dbc15713d70b8d61"
+    },
+    {
+      "byteCount" : 2594573,
+      "compressedFileName" : "ContentRuleList-adguard_japanese_specific_chunk_003.json.lzfse",
+      "fileName" : "ContentRuleList-adguard_japanese_specific_chunk_003.json",
+      "sha256" : "e0130ea58d434c5d6665ad631bab7306173b37f8efdb37484e529cc0e4dbbd93"
+    },
+    {
+      "byteCount" : 461764,
+      "compressedFileName" : "ContentRuleList-adguard_japanese_specific_chunk_004.json.lzfse",
+      "fileName" : "ContentRuleList-adguard_japanese_specific_chunk_004.json",
+      "sha256" : "7053e7b361058302a673324a6b92ce84fd163f840141969c7796da96fa724424"
+    },
+    {
+      "byteCount" : 201163,
+      "compressedFileName" : "ContentRuleList-easylist_adult_adult_adservers.json.lzfse",
+      "fileName" : "ContentRuleList-easylist_adult_adult_adservers.json",
+      "sha256" : "f6f02b2b4fc5437bb18e00654f7ce92ea181f48b33a8740aa382bec6fb027130"
+    },
+    {
+      "byteCount" : 77753,
+      "compressedFileName" : "ContentRuleList-easylist_adult_adult_adservers_popup.json.lzfse",
+      "fileName" : "ContentRuleList-easylist_adult_adult_adservers_popup.json",
+      "sha256" : "393111a6ffcc5640b31080007e11e90c699677f693cb307688eb274c129e2de6"
+    },
+    {
+      "byteCount" : 18733,
+      "compressedFileName" : "ContentRuleList-easylist_adult_adult_allowlist.json.lzfse",
+      "fileName" : "ContentRuleList-easylist_adult_adult_allowlist.json",
+      "sha256" : "02f317e59673fa3f40bfde41c997300197ea12eb54772184f92cf99cb4f37d24"
+    },
+    {
+      "byteCount" : 602479,
+      "compressedFileName" : "ContentRuleList-easylist_adult_adult_specific_block.json.lzfse",
+      "fileName" : "ContentRuleList-easylist_adult_adult_specific_block.json",
+      "sha256" : "b9966b3e97cf7ffb24355c9c408de65077a8e7b50aad89057e0d6f5d2e9e2bdb"
+    },
+    {
+      "byteCount" : 23872,
+      "compressedFileName" : "ContentRuleList-easylist_adult_adult_specific_block_popup.json.lzfse",
+      "fileName" : "ContentRuleList-easylist_adult_adult_specific_block_popup.json",
+      "sha256" : "6e9de7fe2e4a31c8b2d80c3b91c92a5d3b6ba44539ecc2aabad263f698541b57"
+    },
+    {
+      "byteCount" : 832598,
+      "compressedFileName" : "ContentRuleList-easylist_adult_adult_specific_hide.json.lzfse",
+      "fileName" : "ContentRuleList-easylist_adult_adult_specific_hide.json",
+      "sha256" : "faedfb528f2a4fcbf5b9c7ec7642bff01ccb68fb90a11a3e9e0c91079e7e6eaf"
+    },
+    {
+      "byteCount" : 331506,
+      "compressedFileName" : "ContentRuleList-easylist_adult_adult_thirdparty.json.lzfse",
+      "fileName" : "ContentRuleList-easylist_adult_adult_thirdparty.json",
+      "sha256" : "8422b8ec8ce98134adef4d374914121ae54041dc750414bd4bb22d7884de64a8"
+    },
+    {
+      "byteCount" : 37039,
+      "compressedFileName" : "ContentRuleList-easylist_adult_adult_thirdparty_popup.json.lzfse",
+      "fileName" : "ContentRuleList-easylist_adult_adult_thirdparty_popup.json",
+      "sha256" : "8c1d68ec6f51835382a6b82d29bb348065609cd53cd02ab192d1075f64866669"
+    },
+    {
+      "byteCount" : 2108213,
+      "compressedFileName" : "ContentRuleList-easylist_easylist_adservers_chunk_001.json.lzfse",
+      "fileName" : "ContentRuleList-easylist_easylist_adservers_chunk_001.json",
+      "sha256" : "628e714058ce9f329ab3d94e0464e2e63cdb04fca8a0026aa8772d0d39d8ffaf"
+    },
+    {
+      "byteCount" : 2300048,
+      "compressedFileName" : "ContentRuleList-easylist_easylist_adservers_chunk_002.json.lzfse",
+      "fileName" : "ContentRuleList-easylist_easylist_adservers_chunk_002.json",
+      "sha256" : "c1de6cb18608983ab5b313bba7ca0c5ffc04e3bc10e14c7d8f61fd7987ac0c4b"
+    },
+    {
+      "byteCount" : 2301154,
+      "compressedFileName" : "ContentRuleList-easylist_easylist_adservers_chunk_003.json.lzfse",
+      "fileName" : "ContentRuleList-easylist_easylist_adservers_chunk_003.json",
+      "sha256" : "4547c461628b742fe1cda08ae72a84daccb1672a1671ba559c1a678568a53a41"
+    },
+    {
+      "byteCount" : 2310524,
+      "compressedFileName" : "ContentRuleList-easylist_easylist_adservers_chunk_004.json.lzfse",
+      "fileName" : "ContentRuleList-easylist_easylist_adservers_chunk_004.json",
+      "sha256" : "235cc6dcef1f26b54486e272cccb1c0d37b4a3835e29ef75ad8ba20f412dcc44"
+    },
+    {
+      "byteCount" : 2211438,
+      "compressedFileName" : "ContentRuleList-easylist_easylist_adservers_chunk_005.json.lzfse",
+      "fileName" : "ContentRuleList-easylist_easylist_adservers_chunk_005.json",
+      "sha256" : "6cfe0b372318067b1fb2267ba733482097fbd9bff2cacc9653b6e1e2665b9129"
+    },
+    {
+      "byteCount" : 2367031,
+      "compressedFileName" : "ContentRuleList-easylist_easylist_adservers_chunk_006.json.lzfse",
+      "fileName" : "ContentRuleList-easylist_easylist_adservers_chunk_006.json",
+      "sha256" : "6912ea99e8b08f15a9cf94f2687ac439b954d0ac554c131b39c774eda94381b4"
+    },
+    {
+      "byteCount" : 2338859,
+      "compressedFileName" : "ContentRuleList-easylist_easylist_adservers_chunk_007.json.lzfse",
+      "fileName" : "ContentRuleList-easylist_easylist_adservers_chunk_007.json",
+      "sha256" : "6ffb326f3e9c5dee0a8e1bcf1f12a13c32000d36d636cf349c67ec999ad65039"
+    },
+    {
+      "byteCount" : 2363587,
+      "compressedFileName" : "ContentRuleList-easylist_easylist_adservers_chunk_008.json.lzfse",
+      "fileName" : "ContentRuleList-easylist_easylist_adservers_chunk_008.json",
+      "sha256" : "ab11d8233f5854ad8890b16c9e955affbfc5b0a06085026cf4f849e48a5174fd"
+    },
+    {
+      "byteCount" : 2379413,
+      "compressedFileName" : "ContentRuleList-easylist_easylist_adservers_chunk_009.json.lzfse",
+      "fileName" : "ContentRuleList-easylist_easylist_adservers_chunk_009.json",
+      "sha256" : "e12d1e2e8a57144037c9ab4ee7f49085cfbd12971e7aa75f179306b00574f504"
+    },
+    {
+      "byteCount" : 2333700,
+      "compressedFileName" : "ContentRuleList-easylist_easylist_adservers_chunk_010.json.lzfse",
+      "fileName" : "ContentRuleList-easylist_easylist_adservers_chunk_010.json",
+      "sha256" : "f26cde163456afc9fd624a8e1385b06d69ce354a530da3817cb43ad7caffa0dc"
+    },
+    {
+      "byteCount" : 2320021,
+      "compressedFileName" : "ContentRuleList-easylist_easylist_adservers_chunk_011.json.lzfse",
+      "fileName" : "ContentRuleList-easylist_easylist_adservers_chunk_011.json",
+      "sha256" : "98567685e38d14d0f0de4455b026a03b6ebdeb410ac3becc565c32444b90b07f"
+    },
+    {
+      "byteCount" : 2328369,
+      "compressedFileName" : "ContentRuleList-easylist_easylist_adservers_chunk_012.json.lzfse",
+      "fileName" : "ContentRuleList-easylist_easylist_adservers_chunk_012.json",
+      "sha256" : "daf9b0874f8998b035789d5fee1d38db7fd23439238b1c5ce2102f7f5d50eee0"
+    },
+    {
+      "byteCount" : 2319017,
+      "compressedFileName" : "ContentRuleList-easylist_easylist_adservers_chunk_013.json.lzfse",
+      "fileName" : "ContentRuleList-easylist_easylist_adservers_chunk_013.json",
+      "sha256" : "380c3aa091df7f336defe6cf99f97878a24c81d961288d57420aab6bef105882"
+    },
+    {
+      "byteCount" : 2314516,
+      "compressedFileName" : "ContentRuleList-easylist_easylist_adservers_chunk_014.json.lzfse",
+      "fileName" : "ContentRuleList-easylist_easylist_adservers_chunk_014.json",
+      "sha256" : "4faa5ca428e03564e113b1505b1647f844c05f78db8f50789047509af11f59cb"
+    },
+    {
+      "byteCount" : 2306522,
+      "compressedFileName" : "ContentRuleList-easylist_easylist_adservers_chunk_015.json.lzfse",
+      "fileName" : "ContentRuleList-easylist_easylist_adservers_chunk_015.json",
+      "sha256" : "46ca7858fa658d25930f83378ec8a496e36642330207d429124ef844f22b8009"
+    },
+    {
+      "byteCount" : 2327760,
+      "compressedFileName" : "ContentRuleList-easylist_easylist_adservers_chunk_016.json.lzfse",
+      "fileName" : "ContentRuleList-easylist_easylist_adservers_chunk_016.json",
+      "sha256" : "ee012e5ddc84a848ba8e1f05b678b0721b2977d7a9093df9aac0d414ebcdc3db"
+    },
+    {
+      "byteCount" : 2360210,
+      "compressedFileName" : "ContentRuleList-easylist_easylist_adservers_chunk_017.json.lzfse",
+      "fileName" : "ContentRuleList-easylist_easylist_adservers_chunk_017.json",
+      "sha256" : "0f054b780917d41fa293bce0f9764c9b8bd2bc01452e6cd798f754b26b8ebc1f"
+    },
+    {
+      "byteCount" : 2324023,
+      "compressedFileName" : "ContentRuleList-easylist_easylist_adservers_chunk_018.json.lzfse",
+      "fileName" : "ContentRuleList-easylist_easylist_adservers_chunk_018.json",
+      "sha256" : "04d15881e8a4ac214ef2eb3d095d2087ab2713d17c795271b38ea1b00c8ba1e3"
+    },
+    {
+      "byteCount" : 2405252,
+      "compressedFileName" : "ContentRuleList-easylist_easylist_adservers_chunk_019.json.lzfse",
+      "fileName" : "ContentRuleList-easylist_easylist_adservers_chunk_019.json",
+      "sha256" : "92c06cccc118502095c9e0831d63b63dcf719832fed650350cf5893feb9a75cf"
+    },
+    {
+      "byteCount" : 2909273,
+      "compressedFileName" : "ContentRuleList-easylist_easylist_adservers_chunk_020.json.lzfse",
+      "fileName" : "ContentRuleList-easylist_easylist_adservers_chunk_020.json",
+      "sha256" : "6d90d0dba0af82c474363d7cf1f874aea453f8f6d090bcf7afe654cd816a0ed7"
+    },
+    {
+      "byteCount" : 881451,
+      "compressedFileName" : "ContentRuleList-easylist_easylist_adservers_chunk_021.json.lzfse",
+      "fileName" : "ContentRuleList-easylist_easylist_adservers_chunk_021.json",
+      "sha256" : "b228256906bb5372eb582469cdc8b3d970dab8ea7be81876e7025770e20f0ddd"
+    },
+    {
+      "byteCount" : 2091677,
+      "compressedFileName" : "ContentRuleList-easylist_easylist_adservers_popup.json.lzfse",
+      "fileName" : "ContentRuleList-easylist_easylist_adservers_popup.json",
+      "sha256" : "17140c3c909f569d179d4421f9b5fa203ad5e63c6c4c80ee0003f1a971160167"
+    },
+    {
+      "byteCount" : 770869,
+      "compressedFileName" : "ContentRuleList-easylist_easylist_allowlist.json.lzfse",
+      "fileName" : "ContentRuleList-easylist_easylist_allowlist.json",
+      "sha256" : "17133daad9264c0ed59d67695758e188fee23c1b879afd8c0be1eebd694ebe90"
+    },
+    {
+      "byteCount" : 25416,
+      "compressedFileName" : "ContentRuleList-easylist_easylist_allowlist_dimensions.json.lzfse",
+      "fileName" : "ContentRuleList-easylist_easylist_allowlist_dimensions.json",
+      "sha256" : "9c855433bb6d5997067d3164476581d3745e4f85fa9f355784a246892aff7d00"
+    },
+    {
+      "byteCount" : 51571,
+      "compressedFileName" : "ContentRuleList-easylist_easylist_allowlist_popup.json.lzfse",
+      "fileName" : "ContentRuleList-easylist_easylist_allowlist_popup.json",
+      "sha256" : "b2fba27c5a700e061b92e0fd9e0a16072499732f90b77a69a34b6ac56ade3dc8"
+    },
+    {
+      "byteCount" : 575441,
+      "compressedFileName" : "ContentRuleList-easylist_easylist_general_block.json.lzfse",
+      "fileName" : "ContentRuleList-easylist_easylist_general_block.json",
+      "sha256" : "26f1247e148238947b914d8b6327ee2c2832821f92c505a9c63c77c065f28c41"
+    },
+    {
+      "byteCount" : 32549,
+      "compressedFileName" : "ContentRuleList-easylist_easylist_general_block_dimensions.json.lzfse",
+      "fileName" : "ContentRuleList-easylist_easylist_general_block_dimensions.json",
+      "sha256" : "93000f8924bf70fd085a6dc0de712e902d7dce81ab3120ffec1990ace8fda00a"
+    },
+    {
+      "byteCount" : 34278,
+      "compressedFileName" : "ContentRuleList-easylist_easylist_general_block_popup.json.lzfse",
+      "fileName" : "ContentRuleList-easylist_easylist_general_block_popup.json",
+      "sha256" : "6fab958a6a230e0675400d496bbe294f1966e68f2990e18d687dcbd7c49a1d10"
+    },
+    {
+      "byteCount" : 997025,
+      "compressedFileName" : "ContentRuleList-easylist_easylist_specific_block.json.lzfse",
+      "fileName" : "ContentRuleList-easylist_easylist_specific_block.json",
+      "sha256" : "d4b03e6c68ac9655864d589ca77a2e9ff5d0893afcfc53cd7b6b9d18291fe137"
+    },
+    {
+      "byteCount" : 131137,
+      "compressedFileName" : "ContentRuleList-easylist_easylist_specific_block_popup.json.lzfse",
+      "fileName" : "ContentRuleList-easylist_easylist_specific_block_popup.json",
+      "sha256" : "c25756ac08176038d353612f037d05cbdc7358ec538bca18d5727eb386d260b6"
+    },
+    {
+      "byteCount" : 1912,
+      "compressedFileName" : "ContentRuleList-easylist_easylist_specific_hide_abp.json.lzfse",
+      "fileName" : "ContentRuleList-easylist_easylist_specific_hide_abp.json",
+      "sha256" : "d639a906fae40bc8464d7cb3c880a3f3d90052bd2bda03de317209b12ad579e8"
+    },
+    {
+      "byteCount" : 2533907,
+      "compressedFileName" : "ContentRuleList-easylist_easylist_specific_hide_chunk_001.json.lzfse",
+      "fileName" : "ContentRuleList-easylist_easylist_specific_hide_chunk_001.json",
+      "sha256" : "9b305fd6213b499f275a061c39f283c74921478d7d9689f6e8b834b9b6a6806b"
+    },
+    {
+      "byteCount" : 2453967,
+      "compressedFileName" : "ContentRuleList-easylist_easylist_specific_hide_chunk_002.json.lzfse",
+      "fileName" : "ContentRuleList-easylist_easylist_specific_hide_chunk_002.json",
+      "sha256" : "d2944a420c43d63fac19b8b167168dad4f0d015cf97a55e6ec33d8f37fbf595f"
+    },
+    {
+      "byteCount" : 2269390,
+      "compressedFileName" : "ContentRuleList-easylist_easylist_specific_hide_chunk_003.json.lzfse",
+      "fileName" : "ContentRuleList-easylist_easylist_specific_hide_chunk_003.json",
+      "sha256" : "c8722893a77a2e077574218a11a3e731c6ce75937ef5095966445f63243ac1d4"
+    },
+    {
+      "byteCount" : 36102,
+      "compressedFileName" : "ContentRuleList-easylist_easylist_specific_hide_chunk_004.json.lzfse",
+      "fileName" : "ContentRuleList-easylist_easylist_specific_hide_chunk_004.json",
+      "sha256" : "283cd67bf90422bfe9ce8ae8eae8e143fb1d071cc65424fa5c2fc34b079b4532"
+    },
+    {
+      "byteCount" : 1401308,
+      "compressedFileName" : "ContentRuleList-easylist_easylist_thirdparty.json.lzfse",
+      "fileName" : "ContentRuleList-easylist_easylist_thirdparty.json",
+      "sha256" : "4ad084bbd5b39bbdcaf47c1f2ff37e09e3f4440681888c4c4422517cff892493"
+    },
+    {
+      "byteCount" : 89844,
+      "compressedFileName" : "ContentRuleList-easylist_easylist_thirdparty_popup.json.lzfse",
+      "fileName" : "ContentRuleList-easylist_easylist_thirdparty_popup.json",
+      "sha256" : "a90db01d7e4685ad13ae1267d775f7dc06d41bec098d01e62998e11652af4810"
+    }
+  ],
+  "schemaVersion" : 1
+}
