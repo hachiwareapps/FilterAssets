@@ -1,0 +1,510 @@
+{
+  "generatedAt" : "2026-12-18T23:47:23Z",
+  "generator" : {
+    "compilerBinaryArtifactChecksum" : "ea78d9d2ab928589bd5899599218cd819d9b8b321183e8499c97f67f6fbbfa5a",
+    "compilerSDK" : {
+      "branch" : null,
+      "identity" : "blockerkitsdk",
+      "location" : "https:\/\/github.com\/hachiwareapps\/BlockerKitSDK.git",
+      "revision" : "d5363664c0de56e9075226a2c910862d9881c487",
+      "version" : "0.62.0"
+    },
+    "contentRuleListTarget" : "iOS17",
+    "executionCommand" : ".\/Scripts\/reproduce.sh",
+    "name" : "FilterAssetsReproducer",
+    "publicCompiler" : {
+      "name" : "BlockerKitSDK",
+      "repository" : "https:\/\/github.com\/hachiwareapps\/BlockerKitSDK",
+      "revision" : "d5363664c0de56e9075226a2c910862d9881c487",
+      "version" : "0.62.0"
+    },
+    "reproducerRevision" : "1b12e19ffaf7e7e413f0602f971a2eabe301ab4301fca075774b7ec28e2f8d62"
+  },
+  "output" : {
+    "files" : [
+      {
+        "byteCount" : 4671265,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/BlockerKitUserScript-all-default.js",
+        "sha256" : "72926cf9187a3d03c1c36cdda258d5841e35dbcbf7b4c66f2297d58cd2ec66ee"
+      },
+      {
+        "byteCount" : 419,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/BlockerKitUserScriptManifest.json",
+        "sha256" : "c41946b69471eebbaf50c1e97ba17de021d2e232d8eafd46b9a1c86f28fee146"
+      },
+      {
+        "byteCount" : 9319778,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-adguard_base_adservers.json",
+        "sha256" : "bf06cfb3a607d2fa39c1c7676c29e2b6c777acc2e9b0659ca6ffbd1de480f3fd"
+      },
+      {
+        "byteCount" : 7981102,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-adguard_base_adservers_firstparty.json",
+        "sha256" : "d9e0b7fd78810523cfc7f6e2434603aba3e9630f16d1dde54c5464e3313722a4"
+      },
+      {
+        "byteCount" : 7656409,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-adguard_base_allowlist.json",
+        "sha256" : "c1e096b682d20f5d4e752b6c34b3fd39d2708ba583f515f1eedde53c5cb60100"
+      },
+      {
+        "byteCount" : 8983,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-adguard_base_allowlist_stealth.json",
+        "sha256" : "3e55caf0f956ebfc8451b68c93c8c8667cea17c58c8a4ec335ec05c264a09c29"
+      },
+      {
+        "byteCount" : 7100388,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-adguard_base_antiadblock.json",
+        "sha256" : "5d54959bb54f9f383bcfbc11f3d8a5d898092c4e21bc94cb9ae19b132eef4541"
+      },
+      {
+        "byteCount" : 3185127,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-adguard_base_content_blocker.json",
+        "sha256" : "2776c8512106ca7bd770c7d24c1e1b26c9b2186553881abed43c0a3cef0f48d8"
+      },
+      {
+        "byteCount" : 2562740,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-adguard_base_cryptominers.json",
+        "sha256" : "374f0551d96d1bb6fbbc2ba1fa1c7a8f0d3e9047524137feea5d31933542b8eb"
+      },
+      {
+        "byteCount" : 5155009,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-adguard_base_foreign_chunk_001.json",
+        "sha256" : "6e0c4c963d29edba94fb45d29672a8f7043fac0c2dc030d2d58c96b6ad0a4e20"
+      },
+      {
+        "byteCount" : 3350806,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-adguard_base_foreign_chunk_002.json",
+        "sha256" : "4d74872aa6e9299e965c17f96e06edd08dde81cf783d6368e77fcb15a17a6b11"
+      },
+      {
+        "byteCount" : 4863031,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-adguard_base_foreign_chunk_003.json",
+        "sha256" : "9d78156511dd1eeb551f3d1ad7c9181d1229143b32721dded975023a4e33590a"
+      },
+      {
+        "byteCount" : 4424901,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-adguard_base_foreign_chunk_004.json",
+        "sha256" : "503c190f51499be3db54ca59edac7981c53c4ebc00793de222e9a87aac642f16"
+      },
+      {
+        "byteCount" : 1706082,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-adguard_base_general_extensions.json",
+        "sha256" : "d1c777f7ed84b0a25c8b9207d8c4bdab1f7ab9df6be54ef122e20b63f46fa787"
+      },
+      {
+        "byteCount" : 2032097,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-adguard_base_general_url.json",
+        "sha256" : "65ec835a73e217cc42a5f545eb15854829fa0ac0b4297885da6795e4abc60972"
+      },
+      {
+        "byteCount" : 4427168,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-adguard_base_specific_chunk_001.json",
+        "sha256" : "f55c6c3f60071233a4e465eb28f64154dfe9d3657830b1e8d48878d47750dc23"
+      },
+      {
+        "byteCount" : 2212099,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-adguard_base_specific_chunk_002.json",
+        "sha256" : "7d80205c03da08bee7aadb39ada89624c9b605cd2680625c73e98dae839bbf73"
+      },
+      {
+        "byteCount" : 2883011,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-adguard_base_specific_chunk_003.json",
+        "sha256" : "b3a1f0819f7e3bdfd3bc053c24add7f5ec70e61f8e23b2ddff4e222db7fd3030"
+      },
+      {
+        "byteCount" : 2978576,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-adguard_base_specific_chunk_004.json",
+        "sha256" : "95af32cc61e17d19d241088c3cb8aecdc10a1005b7ccac05fd0315b620b71352"
+      },
+      {
+        "byteCount" : 3069296,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-adguard_base_specific_chunk_005.json",
+        "sha256" : "88bb0b079bd4751580637e393f5ce6c75975143879765e2e008f83020f315832"
+      },
+      {
+        "byteCount" : 2313779,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-adguard_base_specific_chunk_006.json",
+        "sha256" : "0ff2736ce4ca499ac2895d6c1bb1392458aa4b7a5fb45a79157c4694feb672f4"
+      },
+      {
+        "byteCount" : 3198482,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-adguard_base_specific_chunk_007.json",
+        "sha256" : "6d9dffa9633e0498455285b9fbd5933b435a505c8e9c5af5c65c38684f178a35"
+      },
+      {
+        "byteCount" : 83139,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-adguard_base_specific_chunk_008.json",
+        "sha256" : "7583a92079c89f8795b4fcd803da8539845d3662b249f16fce033ded3819d922"
+      },
+      {
+        "byteCount" : 984795,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-adguard_japanese_adservers.json",
+        "sha256" : "c9490ccd1d137315e093f9d242e6199d2cf73989a64592b69fa9a3ca52494acb"
+      },
+      {
+        "byteCount" : 592977,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-adguard_japanese_adservers_firstparty.json",
+        "sha256" : "fef61886099729242f4aa477c498c1ddda4c765f25e520a7655b8b0c21367960"
+      },
+      {
+        "byteCount" : 562406,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-adguard_japanese_allowlist.json",
+        "sha256" : "f95de9787281b0aeb14a53b2bf632af00a80d72f23fb973b3a84384b1d7e44e6"
+      },
+      {
+        "byteCount" : 330638,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-adguard_japanese_antiadblock.json",
+        "sha256" : "0d921805f0ee1bd4d1f5fe2ec31c256972afe5594fd5252e4493d0a1da97db4b"
+      },
+      {
+        "byteCount" : 583303,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-adguard_japanese_general_url.json",
+        "sha256" : "6da671a41b64ff745ed5468bfc6cad3c113a7b3e2a40e47a58eaa233d8e5e88b"
+      },
+      {
+        "byteCount" : 2877319,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-adguard_japanese_specific_chunk_001.json",
+        "sha256" : "84a8976d051d48091df1035c10620710b1af03b8ad40e65cc667243572474f2d"
+      },
+      {
+        "byteCount" : 2835356,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-adguard_japanese_specific_chunk_002.json",
+        "sha256" : "8ce72019e44fc697067c99c7402450ac51fab3364dab7fe5dbc15713d70b8d61"
+      },
+      {
+        "byteCount" : 2594573,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-adguard_japanese_specific_chunk_003.json",
+        "sha256" : "e0130ea58d434c5d6665ad631bab7306173b37f8efdb37484e529cc0e4dbbd93"
+      },
+      {
+        "byteCount" : 461764,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-adguard_japanese_specific_chunk_004.json",
+        "sha256" : "7053e7b361058302a673324a6b92ce84fd163f840141969c7796da96fa724424"
+      },
+      {
+        "byteCount" : 201163,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-easylist_adult_adult_adservers.json",
+        "sha256" : "f6f02b2b4fc5437bb18e00654f7ce92ea181f48b33a8740aa382bec6fb027130"
+      },
+      {
+        "byteCount" : 77753,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-easylist_adult_adult_adservers_popup.json",
+        "sha256" : "393111a6ffcc5640b31080007e11e90c699677f693cb307688eb274c129e2de6"
+      },
+      {
+        "byteCount" : 18733,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-easylist_adult_adult_allowlist.json",
+        "sha256" : "02f317e59673fa3f40bfde41c997300197ea12eb54772184f92cf99cb4f37d24"
+      },
+      {
+        "byteCount" : 602479,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-easylist_adult_adult_specific_block.json",
+        "sha256" : "b9966b3e97cf7ffb24355c9c408de65077a8e7b50aad89057e0d6f5d2e9e2bdb"
+      },
+      {
+        "byteCount" : 23872,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-easylist_adult_adult_specific_block_popup.json",
+        "sha256" : "6e9de7fe2e4a31c8b2d80c3b91c92a5d3b6ba44539ecc2aabad263f698541b57"
+      },
+      {
+        "byteCount" : 832598,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-easylist_adult_adult_specific_hide.json",
+        "sha256" : "faedfb528f2a4fcbf5b9c7ec7642bff01ccb68fb90a11a3e9e0c91079e7e6eaf"
+      },
+      {
+        "byteCount" : 331506,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-easylist_adult_adult_thirdparty.json",
+        "sha256" : "8422b8ec8ce98134adef4d374914121ae54041dc750414bd4bb22d7884de64a8"
+      },
+      {
+        "byteCount" : 37039,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-easylist_adult_adult_thirdparty_popup.json",
+        "sha256" : "8c1d68ec6f51835382a6b82d29bb348065609cd53cd02ab192d1075f64866669"
+      },
+      {
+        "byteCount" : 2107924,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-easylist_easylist_adservers_chunk_001.json",
+        "sha256" : "ac93f674cd68728d7276e4fc268efad762b6ed5297c0d8bb8264397eb599c585"
+      },
+      {
+        "byteCount" : 2299718,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-easylist_easylist_adservers_chunk_002.json",
+        "sha256" : "335229ee3f56c37ee733e854ea503e7bb0fdf994ddd2cfa6d36fd05de3ea7822"
+      },
+      {
+        "byteCount" : 2302218,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-easylist_easylist_adservers_chunk_003.json",
+        "sha256" : "b4a063682e513743a89510cdb392d63452d8cc8e42f678849e80e971e1d35bb8"
+      },
+      {
+        "byteCount" : 2310421,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-easylist_easylist_adservers_chunk_004.json",
+        "sha256" : "587b23072d652734b8b29b95c2ff33ad7b0ee22ffea78f3a8b2e85c52e4dc4e2"
+      },
+      {
+        "byteCount" : 2214090,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-easylist_easylist_adservers_chunk_005.json",
+        "sha256" : "bf2690c8eb587c8cc145ba7f3577c17406a148cd0a5778c693e958c04983b2ff"
+      },
+      {
+        "byteCount" : 2368263,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-easylist_easylist_adservers_chunk_006.json",
+        "sha256" : "ff94454438c74b8d26ed4d821ddb6c8c06745b6a08fe2b7523b689896782ae79"
+      },
+      {
+        "byteCount" : 2341419,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-easylist_easylist_adservers_chunk_007.json",
+        "sha256" : "d7910a316cac0fbe58b51f179aa0a40d1bcb4f53e3caae61855474e3f6d83324"
+      },
+      {
+        "byteCount" : 2359670,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-easylist_easylist_adservers_chunk_008.json",
+        "sha256" : "be26915841fdea3b6fdfa91bba4531167f098da7cd899cb87b65a8320cbcf15b"
+      },
+      {
+        "byteCount" : 2380241,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-easylist_easylist_adservers_chunk_009.json",
+        "sha256" : "bb4501a87ee172ae6a3cf995303efd8cd5f1716d0afba0fe848278346d992fdf"
+      },
+      {
+        "byteCount" : 2335491,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-easylist_easylist_adservers_chunk_010.json",
+        "sha256" : "39ba8dc5f8be3b1f08ff9459b9087ab285a8e42d43bfa6767702f784628664ae"
+      },
+      {
+        "byteCount" : 2321183,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-easylist_easylist_adservers_chunk_011.json",
+        "sha256" : "292b5c3e502d0b60124eb70c0eeb2ac168a62cc2e67fbf03b947284d5aa0aead"
+      },
+      {
+        "byteCount" : 2323530,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-easylist_easylist_adservers_chunk_012.json",
+        "sha256" : "4b48513285df56cb1afbf9c1017234c9a7e15f0ffe6d05ff848bb9eeea821289"
+      },
+      {
+        "byteCount" : 2318532,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-easylist_easylist_adservers_chunk_013.json",
+        "sha256" : "51b882bded35c4fc841beae00bd000671c855c29a837882acf4c7d65f8e015aa"
+      },
+      {
+        "byteCount" : 2313954,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-easylist_easylist_adservers_chunk_014.json",
+        "sha256" : "6b3600993e172aa56ee72b5c8e8749355f2e4a2c2e5e74e6498ac7cb4b9a2c0a"
+      },
+      {
+        "byteCount" : 2307090,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-easylist_easylist_adservers_chunk_015.json",
+        "sha256" : "7c360547ad547b6142904cd09dab821db923b5a1c86949b2dd8eb6e3fe58e361"
+      },
+      {
+        "byteCount" : 2326876,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-easylist_easylist_adservers_chunk_016.json",
+        "sha256" : "483623e9556babd7be78d179d76dd24eaef54495f1eb6bad955395d7aa3d9c6e"
+      },
+      {
+        "byteCount" : 2359070,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-easylist_easylist_adservers_chunk_017.json",
+        "sha256" : "a0090d9867e836c45752e1215ce0ef536bb566a8ba4b340b1b10a7da1b1e2522"
+      },
+      {
+        "byteCount" : 2320980,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-easylist_easylist_adservers_chunk_018.json",
+        "sha256" : "3c6af2a2eaba9a59a468b542a76f420d7c4b79710c9886ccb4884ee33ac46600"
+      },
+      {
+        "byteCount" : 2387588,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-easylist_easylist_adservers_chunk_019.json",
+        "sha256" : "531c355ca100e11fb260d12a4a4d705f97d1ba5ec8423d6aab2c32d3d085a63e"
+      },
+      {
+        "byteCount" : 2989515,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-easylist_easylist_adservers_chunk_020.json",
+        "sha256" : "9a4a6a3c7b7855d58e960403cf10469916d4f40abc232a83208427e0e19f2eb4"
+      },
+      {
+        "byteCount" : 944726,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-easylist_easylist_adservers_chunk_021.json",
+        "sha256" : "ee386dab20b8f8d67398c2f0342dceca14949962bbc6c48426d59798721fc44a"
+      },
+      {
+        "byteCount" : 2091677,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-easylist_easylist_adservers_popup.json",
+        "sha256" : "17140c3c909f569d179d4421f9b5fa203ad5e63c6c4c80ee0003f1a971160167"
+      },
+      {
+        "byteCount" : 770869,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-easylist_easylist_allowlist.json",
+        "sha256" : "17133daad9264c0ed59d67695758e188fee23c1b879afd8c0be1eebd694ebe90"
+      },
+      {
+        "byteCount" : 25416,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-easylist_easylist_allowlist_dimensions.json",
+        "sha256" : "9c855433bb6d5997067d3164476581d3745e4f85fa9f355784a246892aff7d00"
+      },
+      {
+        "byteCount" : 51571,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-easylist_easylist_allowlist_popup.json",
+        "sha256" : "b2fba27c5a700e061b92e0fd9e0a16072499732f90b77a69a34b6ac56ade3dc8"
+      },
+      {
+        "byteCount" : 575441,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-easylist_easylist_general_block.json",
+        "sha256" : "26f1247e148238947b914d8b6327ee2c2832821f92c505a9c63c77c065f28c41"
+      },
+      {
+        "byteCount" : 32549,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-easylist_easylist_general_block_dimensions.json",
+        "sha256" : "93000f8924bf70fd085a6dc0de712e902d7dce81ab3120ffec1990ace8fda00a"
+      },
+      {
+        "byteCount" : 34278,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-easylist_easylist_general_block_popup.json",
+        "sha256" : "6fab958a6a230e0675400d496bbe294f1966e68f2990e18d687dcbd7c49a1d10"
+      },
+      {
+        "byteCount" : 997025,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-easylist_easylist_specific_block.json",
+        "sha256" : "d4b03e6c68ac9655864d589ca77a2e9ff5d0893afcfc53cd7b6b9d18291fe137"
+      },
+      {
+        "byteCount" : 131137,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-easylist_easylist_specific_block_popup.json",
+        "sha256" : "c25756ac08176038d353612f037d05cbdc7358ec538bca18d5727eb386d260b6"
+      },
+      {
+        "byteCount" : 1912,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-easylist_easylist_specific_hide_abp.json",
+        "sha256" : "d639a906fae40bc8464d7cb3c880a3f3d90052bd2bda03de317209b12ad579e8"
+      },
+      {
+        "byteCount" : 2533907,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-easylist_easylist_specific_hide_chunk_001.json",
+        "sha256" : "9b305fd6213b499f275a061c39f283c74921478d7d9689f6e8b834b9b6a6806b"
+      },
+      {
+        "byteCount" : 2453967,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-easylist_easylist_specific_hide_chunk_002.json",
+        "sha256" : "d2944a420c43d63fac19b8b167168dad4f0d015cf97a55e6ec33d8f37fbf595f"
+      },
+      {
+        "byteCount" : 2269390,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-easylist_easylist_specific_hide_chunk_003.json",
+        "sha256" : "c8722893a77a2e077574218a11a3e731c6ce75937ef5095966445f63243ac1d4"
+      },
+      {
+        "byteCount" : 36102,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-easylist_easylist_specific_hide_chunk_004.json",
+        "sha256" : "283cd67bf90422bfe9ce8ae8eae8e143fb1d071cc65424fa5c2fc34b079b4532"
+      },
+      {
+        "byteCount" : 1401308,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-easylist_easylist_thirdparty.json",
+        "sha256" : "4ad084bbd5b39bbdcaf47c1f2ff37e09e3f4440681888c4c4422517cff892493"
+      },
+      {
+        "byteCount" : 89844,
+        "path" : "Sources\/FilterAssets\/Resources\/AdBlock\/ContentRuleList-easylist_easylist_thirdparty_popup.json",
+        "sha256" : "a90db01d7e4685ad13ae1267d775f7dc06d41bec098d01e62998e11652af4810"
+      }
+    ],
+    "resourcesDirectory" : "Sources\/FilterAssets\/Resources\/AdBlock"
+  },
+  "package" : {
+    "name" : "FilterAssets",
+    "resourceCount" : 77
+  },
+  "reports" : {
+    "conversionReport" : "reports\/conversion-report.json",
+    "detailedReportsDirectory" : "reports\/blockerkit",
+    "droppedRulesLog" : "reports\/dropped-rules.json",
+    "inputReportCount" : 47,
+    "runtimeProfiles" : [
+      {
+        "artifact" : "Sources\/FilterAssets\/Resources\/AdBlock\/BlockerKitUserScript-all-default.js",
+        "artifactManifest" : "Sources\/FilterAssets\/Resources\/AdBlock\/BlockerKitUserScriptManifest.json",
+        "byteCount" : 4671265,
+        "inputConfigFiles" : [
+          "adguard_base_adservers.runtime-config.json",
+          "adguard_base_adservers_firstparty.runtime-config.json",
+          "adguard_base_allowlist.runtime-config.json",
+          "adguard_base_allowlist_stealth.runtime-config.json",
+          "adguard_base_antiadblock.runtime-config.json",
+          "adguard_base_banner_sizes.runtime-config.json",
+          "adguard_base_content_blocker.runtime-config.json",
+          "adguard_base_cryptominers.runtime-config.json",
+          "adguard_base_foreign.runtime-config.json",
+          "adguard_base_general_elemhide.runtime-config.json",
+          "adguard_base_general_extensions.runtime-config.json",
+          "adguard_base_general_url.runtime-config.json",
+          "adguard_base_replace.runtime-config.json",
+          "adguard_base_specific.runtime-config.json",
+          "adguard_japanese_adservers.runtime-config.json",
+          "adguard_japanese_adservers_firstparty.runtime-config.json",
+          "adguard_japanese_allowlist.runtime-config.json",
+          "adguard_japanese_antiadblock.runtime-config.json",
+          "adguard_japanese_general_elemhide.runtime-config.json",
+          "adguard_japanese_general_extensions.runtime-config.json",
+          "adguard_japanese_general_url.runtime-config.json",
+          "adguard_japanese_specific.runtime-config.json",
+          "easylist_adult_adult_adservers.runtime-config.json",
+          "easylist_adult_adult_adservers_popup.runtime-config.json",
+          "easylist_adult_adult_allowlist.runtime-config.json",
+          "easylist_adult_adult_allowlist_popup.runtime-config.json",
+          "easylist_adult_adult_specific_block.runtime-config.json",
+          "easylist_adult_adult_specific_block_popup.runtime-config.json",
+          "easylist_adult_adult_specific_hide.runtime-config.json",
+          "easylist_adult_adult_thirdparty.runtime-config.json",
+          "easylist_adult_adult_thirdparty_popup.runtime-config.json",
+          "easylist_easylist_adservers.runtime-config.json",
+          "easylist_easylist_adservers_popup.runtime-config.json",
+          "easylist_easylist_allowlist.runtime-config.json",
+          "easylist_easylist_allowlist_dimensions.runtime-config.json",
+          "easylist_easylist_allowlist_general_hide.runtime-config.json",
+          "easylist_easylist_allowlist_popup.runtime-config.json",
+          "easylist_easylist_general_block.runtime-config.json",
+          "easylist_easylist_general_block_dimensions.runtime-config.json",
+          "easylist_easylist_general_block_popup.runtime-config.json",
+          "easylist_easylist_general_hide.runtime-config.json",
+          "easylist_easylist_specific_block.runtime-config.json",
+          "easylist_easylist_specific_block_popup.runtime-config.json",
+          "easylist_easylist_specific_hide.runtime-config.json",
+          "easylist_easylist_specific_hide_abp.runtime-config.json",
+          "easylist_easylist_thirdparty.runtime-config.json",
+          "easylist_easylist_thirdparty_popup.runtime-config.json"
+        ],
+        "profileID" : "all-default",
+        "report" : "reports\/runtime\/all-default.json",
+        "ruleCounts" : {
+          "cosmetic" : 22077,
+          "cssInjection" : 2589,
+          "network" : 729,
+          "scriptlet" : 5854,
+          "total" : 31249
+        },
+        "sha256" : "72926cf9187a3d03c1c36cdda258d5841e35dbcbf7b4c66f2297d58cd2ec66ee"
+      }
+    ],
+    "runtimeReportsDirectory" : "reports\/runtime",
+    "unsupportedRulesLog" : "reports\/unsupported-rules.json"
+  },
+  "schemaVersion" : 1,
+  "sourceCommits" : [
+    {
+      "commit" : "56a26032871988c2183c14c6ef30815d6344ddd5",
+      "id" : "adguard_filters",
+      "name" : "AdGuard Filters",
+      "ref" : "refs\/heads\/master",
+      "retrievedAt" : "2026-12-18T23:46:05Z",
+      "upstreamURL" : "https:\/\/github.com\/AdguardTeam\/AdguardFilters"
+    },
+    {
+      "commit" : "7a5d2cf3955d604e7b23cc1e48c559ddc1103470",
+      "id" : "easylist",
+      "name" : "EasyList",
+      "ref" : "refs\/heads\/master",
+      "retrievedAt" : "2026-12-18T23:46:05Z",
+      "upstreamURL" : "https:\/\/github.com\/easylist\/easylist"
+    }
+  ]
+}
