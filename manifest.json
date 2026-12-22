@@ -1,0 +1,166 @@
+{
+  "conversion" : {
+    "contentRuleListTarget" : "iOS17",
+    "detailedReportsDirectory" : "reports\/blockerkit",
+    "droppedRulesLog" : "reports\/dropped-rules.json",
+    "filenameConvention" : "ContentRuleList-<output-prefix>_<source-file>[_chunk_NNN].json",
+    "inputFormat" : "AdGuard\/EasyList filter text",
+    "outputFormat" : "WebKit Content Rule List JSON and BlockerKit user script JavaScript",
+    "report" : "reports\/conversion-report.json",
+    "unsupportedRulesLog" : "reports\/unsupported-rules.json",
+    "userScriptArtifacts" : {
+      "filenameConvention" : "BlockerKitUserScript-<profile-id>.js",
+      "manifest" : "Sources\/FilterAssets\/Resources\/AdBlock\/BlockerKitUserScriptManifest.json",
+      "profiles" : [
+        {
+          "artifact" : "Sources\/FilterAssets\/Resources\/AdBlock\/BlockerKitUserScript-all-default.js",
+          "artifactManifest" : "Sources\/FilterAssets\/Resources\/AdBlock\/BlockerKitUserScriptManifest.json",
+          "byteCount" : 4682077,
+          "inputConfigFiles" : [
+            "adguard_base_adservers.runtime-config.json",
+            "adguard_base_adservers_firstparty.runtime-config.json",
+            "adguard_base_allowlist.runtime-config.json",
+            "adguard_base_allowlist_stealth.runtime-config.json",
+            "adguard_base_antiadblock.runtime-config.json",
+            "adguard_base_banner_sizes.runtime-config.json",
+            "adguard_base_content_blocker.runtime-config.json",
+            "adguard_base_cryptominers.runtime-config.json",
+            "adguard_base_foreign.runtime-config.json",
+            "adguard_base_general_elemhide.runtime-config.json",
+            "adguard_base_general_extensions.runtime-config.json",
+            "adguard_base_general_url.runtime-config.json",
+            "adguard_base_replace.runtime-config.json",
+            "adguard_base_specific.runtime-config.json",
+            "adguard_japanese_adservers.runtime-config.json",
+            "adguard_japanese_adservers_firstparty.runtime-config.json",
+            "adguard_japanese_allowlist.runtime-config.json",
+            "adguard_japanese_antiadblock.runtime-config.json",
+            "adguard_japanese_general_elemhide.runtime-config.json",
+            "adguard_japanese_general_extensions.runtime-config.json",
+            "adguard_japanese_general_url.runtime-config.json",
+            "adguard_japanese_specific.runtime-config.json",
+            "easylist_adult_adult_adservers.runtime-config.json",
+            "easylist_adult_adult_adservers_popup.runtime-config.json",
+            "easylist_adult_adult_allowlist.runtime-config.json",
+            "easylist_adult_adult_allowlist_popup.runtime-config.json",
+            "easylist_adult_adult_specific_block.runtime-config.json",
+            "easylist_adult_adult_specific_block_popup.runtime-config.json",
+            "easylist_adult_adult_specific_hide.runtime-config.json",
+            "easylist_adult_adult_thirdparty.runtime-config.json",
+            "easylist_adult_adult_thirdparty_popup.runtime-config.json",
+            "easylist_easylist_adservers.runtime-config.json",
+            "easylist_easylist_adservers_popup.runtime-config.json",
+            "easylist_easylist_allowlist.runtime-config.json",
+            "easylist_easylist_allowlist_dimensions.runtime-config.json",
+            "easylist_easylist_allowlist_general_hide.runtime-config.json",
+            "easylist_easylist_allowlist_popup.runtime-config.json",
+            "easylist_easylist_general_block.runtime-config.json",
+            "easylist_easylist_general_block_dimensions.runtime-config.json",
+            "easylist_easylist_general_block_popup.runtime-config.json",
+            "easylist_easylist_general_hide.runtime-config.json",
+            "easylist_easylist_specific_block.runtime-config.json",
+            "easylist_easylist_specific_block_popup.runtime-config.json",
+            "easylist_easylist_specific_hide.runtime-config.json",
+            "easylist_easylist_specific_hide_abp.runtime-config.json",
+            "easylist_easylist_thirdparty.runtime-config.json",
+            "easylist_easylist_thirdparty_popup.runtime-config.json"
+          ],
+          "profileID" : "all-default",
+          "report" : "reports\/runtime\/all-default.json",
+          "ruleCounts" : {
+            "cosmetic" : 22079,
+            "cssInjection" : 2582,
+            "network" : 724,
+            "scriptlet" : 5847,
+            "total" : 31232
+          },
+          "sha256" : "69c7d08d9bbe77f2f5de64a5c1d83c6ca3fb10d80beba279e8a2570294795413"
+        }
+      ]
+    }
+  },
+  "correspondingSource" : {
+    "publicReproducer" : {
+      "compilerBinaryArtifactChecksum" : "e6b0f9d9e4d455d32c0007424594716e2b4f9c1fe37baf4a2f8b1c840efbe01b",
+      "executionCommand" : ".\/Scripts\/reproduce.sh",
+      "path" : "Tools\/Reproducer",
+      "revision" : "01793feb55f05887c0bb47147fdaa7ef84ddd579e3e0e4887c82735c13534a07",
+      "scripts" : {
+        "reproduce" : "Scripts\/reproduce.sh",
+        "verify" : "Scripts\/verify.sh"
+      },
+      "sdk" : {
+        "branch" : null,
+        "identity" : "blockerkitsdk",
+        "location" : "https:\/\/github.com\/hachiwareapps\/BlockerKitSDK.git",
+        "revision" : "eb7f11c4fef383f3cdf8cd7c75332cec3722b2e0",
+        "version" : "0.66.0"
+      }
+    },
+    "sourceManifest" : "filter-sources.json"
+  },
+  "exclusions" : [
+    {
+      "package" : "FilterPrivateAssets",
+      "reason" : "First-party private filters are distributed separately and are not part of the GPL third-party filter package."
+    },
+    {
+      "reason" : "MobileFilter\/adguard_mobile resources are not included in this package.",
+      "source" : "AdGuard MobileFilter"
+    }
+  ],
+  "generatedAt" : "2026-12-22T10:27:27Z",
+  "package" : {
+    "contents" : "WebKit Content Rule List JSON and BlockerKit user script resources generated from AdGuard Filters and EasyList.",
+    "license" : "GPL-3.0-only",
+    "name" : "FilterAssets",
+    "version" : "0.142.0"
+  },
+  "schemaVersion" : 1,
+  "sourceManifest" : "filter-sources.json",
+  "sources" : [
+    {
+      "archiveURL" : "https:\/\/github.com\/AdguardTeam\/AdguardFilters\/archive\/e10420a6fe2457122bcb4f28fd82cd9ea449bf88.zip",
+      "commit" : "e10420a6fe2457122bcb4f28fd82cd9ea449bf88",
+      "gitURL" : "https:\/\/github.com\/AdguardTeam\/AdguardFilters.git",
+      "id" : "adguard_filters",
+      "includedDirectories" : [
+        {
+          "outputPrefix" : "adguard_base",
+          "path" : "BaseFilter\/sections"
+        },
+        {
+          "outputPrefix" : "adguard_japanese",
+          "path" : "JapaneseFilter\/sections"
+        }
+      ],
+      "license" : "GPL-3.0-only",
+      "name" : "AdGuard Filters",
+      "ref" : "refs\/heads\/master",
+      "retrievedAt" : "2026-12-22T10:26:07Z",
+      "upstreamURL" : "https:\/\/github.com\/AdguardTeam\/AdguardFilters"
+    },
+    {
+      "archiveURL" : "https:\/\/github.com\/easylist\/easylist\/archive\/49c684323b66c70d91fcb6cd02e6d62b0a13d242.zip",
+      "commit" : "49c684323b66c70d91fcb6cd02e6d62b0a13d242",
+      "gitURL" : "https:\/\/github.com\/easylist\/easylist.git",
+      "id" : "easylist",
+      "includedDirectories" : [
+        {
+          "outputPrefix" : "easylist",
+          "path" : "easylist"
+        },
+        {
+          "outputPrefix" : "easylist_adult",
+          "path" : "easylist_adult"
+        }
+      ],
+      "license" : "GPL-3.0-only",
+      "licenseSelection" : "The EasyList repository is dual licensed; this package uses the GPLv3 option.",
+      "name" : "EasyList",
+      "ref" : "refs\/heads\/master",
+      "retrievedAt" : "2026-12-22T10:26:07Z",
+      "upstreamURL" : "https:\/\/github.com\/easylist\/easylist"
+    }
+  ]
+}
