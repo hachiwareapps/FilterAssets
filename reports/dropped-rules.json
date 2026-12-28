@@ -1,0 +1,535 @@
+{
+  "detailedReportsDirectory" : "reports\/blockerkit",
+  "entries" : [
+
+  ],
+  "generatedAt" : "2026-12-28T10:41:01Z",
+  "schemaVersion" : 1,
+  "skippedLineReports" : [
+    {
+      "outputFileCount" : 1,
+      "outputFileNames" : [
+        "adguard_base_adservers.json"
+      ],
+      "reportFile" : "reports\/blockerkit\/adguard_base_adservers.json",
+      "skippedLineCount" : 148,
+      "sourceFileName" : "adservers.txt",
+      "unsupportedRuleCount" : 46,
+      "webKitValidationSkippedRuleCount" : 0
+    },
+    {
+      "outputFileCount" : 1,
+      "outputFileNames" : [
+        "adguard_base_adservers_firstparty.json"
+      ],
+      "reportFile" : "reports\/blockerkit\/adguard_base_adservers_firstparty.json",
+      "skippedLineCount" : 9,
+      "sourceFileName" : "adservers_firstparty.txt",
+      "unsupportedRuleCount" : 0,
+      "webKitValidationSkippedRuleCount" : 0
+    },
+    {
+      "outputFileCount" : 1,
+      "outputFileNames" : [
+        "adguard_base_allowlist.json"
+      ],
+      "reportFile" : "reports\/blockerkit\/adguard_base_allowlist.json",
+      "skippedLineCount" : 7630,
+      "sourceFileName" : "allowlist.txt",
+      "unsupportedRuleCount" : 24,
+      "webKitValidationSkippedRuleCount" : 0
+    },
+    {
+      "outputFileCount" : 1,
+      "outputFileNames" : [
+        "adguard_base_allowlist_stealth.json"
+      ],
+      "reportFile" : "reports\/blockerkit\/adguard_base_allowlist_stealth.json",
+      "skippedLineCount" : 1985,
+      "sourceFileName" : "allowlist_stealth.txt",
+      "unsupportedRuleCount" : 13,
+      "webKitValidationSkippedRuleCount" : 0
+    },
+    {
+      "outputFileCount" : 1,
+      "outputFileNames" : [
+        "adguard_base_antiadblock.json"
+      ],
+      "reportFile" : "reports\/blockerkit\/adguard_base_antiadblock.json",
+      "skippedLineCount" : 5420,
+      "sourceFileName" : "antiadblock.txt",
+      "unsupportedRuleCount" : 4,
+      "webKitValidationSkippedRuleCount" : 0
+    },
+    {
+      "outputFileCount" : 0,
+      "outputFileNames" : [
+
+      ],
+      "reportFile" : "reports\/blockerkit\/adguard_base_banner_sizes.json",
+      "skippedLineCount" : 42,
+      "sourceFileName" : "banner_sizes.txt",
+      "unsupportedRuleCount" : 0,
+      "webKitValidationSkippedRuleCount" : 0
+    },
+    {
+      "outputFileCount" : 1,
+      "outputFileNames" : [
+        "adguard_base_content_blocker.json"
+      ],
+      "reportFile" : "reports\/blockerkit\/adguard_base_content_blocker.json",
+      "skippedLineCount" : 644,
+      "sourceFileName" : "content_blocker.txt",
+      "unsupportedRuleCount" : 0,
+      "webKitValidationSkippedRuleCount" : 0
+    },
+    {
+      "outputFileCount" : 1,
+      "outputFileNames" : [
+        "adguard_base_cryptominers.json"
+      ],
+      "reportFile" : "reports\/blockerkit\/adguard_base_cryptominers.json",
+      "skippedLineCount" : 25,
+      "sourceFileName" : "cryptominers.txt",
+      "unsupportedRuleCount" : 0,
+      "webKitValidationSkippedRuleCount" : 0
+    },
+    {
+      "outputFileCount" : 1,
+      "outputFileNames" : [
+        "adguard_base_foreign.json"
+      ],
+      "reportFile" : "reports\/blockerkit\/adguard_base_foreign.json",
+      "skippedLineCount" : 4930,
+      "sourceFileName" : "foreign.txt",
+      "unsupportedRuleCount" : 7,
+      "webKitValidationSkippedRuleCount" : 0
+    },
+    {
+      "outputFileCount" : 0,
+      "outputFileNames" : [
+
+      ],
+      "reportFile" : "reports\/blockerkit\/adguard_base_general_elemhide.json",
+      "skippedLineCount" : 265,
+      "sourceFileName" : "general_elemhide.txt",
+      "unsupportedRuleCount" : 0,
+      "webKitValidationSkippedRuleCount" : 0
+    },
+    {
+      "outputFileCount" : 1,
+      "outputFileNames" : [
+        "adguard_base_general_extensions.json"
+      ],
+      "reportFile" : "reports\/blockerkit\/adguard_base_general_extensions.json",
+      "skippedLineCount" : 2148,
+      "sourceFileName" : "general_extensions.txt",
+      "unsupportedRuleCount" : 10,
+      "webKitValidationSkippedRuleCount" : 0
+    },
+    {
+      "outputFileCount" : 1,
+      "outputFileNames" : [
+        "adguard_base_general_url.json"
+      ],
+      "reportFile" : "reports\/blockerkit\/adguard_base_general_url.json",
+      "skippedLineCount" : 173,
+      "sourceFileName" : "general_url.txt",
+      "unsupportedRuleCount" : 13,
+      "webKitValidationSkippedRuleCount" : 0
+    },
+    {
+      "outputFileCount" : 0,
+      "outputFileNames" : [
+
+      ],
+      "reportFile" : "reports\/blockerkit\/adguard_base_replace.json",
+      "skippedLineCount" : 131,
+      "sourceFileName" : "replace.txt",
+      "unsupportedRuleCount" : 0,
+      "webKitValidationSkippedRuleCount" : 0
+    },
+    {
+      "outputFileCount" : 1,
+      "outputFileNames" : [
+        "adguard_base_specific.json"
+      ],
+      "reportFile" : "reports\/blockerkit\/adguard_base_specific.json",
+      "skippedLineCount" : 1914,
+      "sourceFileName" : "specific.txt",
+      "unsupportedRuleCount" : 29,
+      "webKitValidationSkippedRuleCount" : 0
+    },
+    {
+      "outputFileCount" : 1,
+      "outputFileNames" : [
+        "adguard_japanese_adservers.json"
+      ],
+      "reportFile" : "reports\/blockerkit\/adguard_japanese_adservers.json",
+      "skippedLineCount" : 23,
+      "sourceFileName" : "adservers.txt",
+      "unsupportedRuleCount" : 1,
+      "webKitValidationSkippedRuleCount" : 0
+    },
+    {
+      "outputFileCount" : 1,
+      "outputFileNames" : [
+        "adguard_japanese_adservers_firstparty.json"
+      ],
+      "reportFile" : "reports\/blockerkit\/adguard_japanese_adservers_firstparty.json",
+      "skippedLineCount" : 9,
+      "sourceFileName" : "adservers_firstparty.txt",
+      "unsupportedRuleCount" : 0,
+      "webKitValidationSkippedRuleCount" : 0
+    },
+    {
+      "outputFileCount" : 1,
+      "outputFileNames" : [
+        "adguard_japanese_allowlist.json"
+      ],
+      "reportFile" : "reports\/blockerkit\/adguard_japanese_allowlist.json",
+      "skippedLineCount" : 230,
+      "sourceFileName" : "allowlist.txt",
+      "unsupportedRuleCount" : 0,
+      "webKitValidationSkippedRuleCount" : 0
+    },
+    {
+      "outputFileCount" : 1,
+      "outputFileNames" : [
+        "adguard_japanese_antiadblock.json"
+      ],
+      "reportFile" : "reports\/blockerkit\/adguard_japanese_antiadblock.json",
+      "skippedLineCount" : 266,
+      "sourceFileName" : "antiadblock.txt",
+      "unsupportedRuleCount" : 0,
+      "webKitValidationSkippedRuleCount" : 0
+    },
+    {
+      "outputFileCount" : 0,
+      "outputFileNames" : [
+
+      ],
+      "reportFile" : "reports\/blockerkit\/adguard_japanese_general_elemhide.json",
+      "skippedLineCount" : 21,
+      "sourceFileName" : "general_elemhide.txt",
+      "unsupportedRuleCount" : 0,
+      "webKitValidationSkippedRuleCount" : 0
+    },
+    {
+      "outputFileCount" : 0,
+      "outputFileNames" : [
+
+      ],
+      "reportFile" : "reports\/blockerkit\/adguard_japanese_general_extensions.json",
+      "skippedLineCount" : 189,
+      "sourceFileName" : "general_extensions.txt",
+      "unsupportedRuleCount" : 0,
+      "webKitValidationSkippedRuleCount" : 0
+    },
+    {
+      "outputFileCount" : 1,
+      "outputFileNames" : [
+        "adguard_japanese_general_url.json"
+      ],
+      "reportFile" : "reports\/blockerkit\/adguard_japanese_general_url.json",
+      "skippedLineCount" : 85,
+      "sourceFileName" : "general_url.txt",
+      "unsupportedRuleCount" : 1,
+      "webKitValidationSkippedRuleCount" : 0
+    },
+    {
+      "outputFileCount" : 3,
+      "outputFileNames" : [
+        "adguard_japanese_specific_chunk_001.json",
+        "adguard_japanese_specific_chunk_002.json",
+        "adguard_japanese_specific_chunk_003.json"
+      ],
+      "reportFile" : "reports\/blockerkit\/adguard_japanese_specific.json",
+      "skippedLineCount" : 147,
+      "sourceFileName" : "specific.txt",
+      "unsupportedRuleCount" : 1,
+      "webKitValidationSkippedRuleCount" : 0
+    },
+    {
+      "outputFileCount" : 1,
+      "outputFileNames" : [
+        "easylist_adult_adult_adservers.json"
+      ],
+      "reportFile" : "reports\/blockerkit\/easylist_adult_adult_adservers.json",
+      "skippedLineCount" : 1,
+      "sourceFileName" : "adult_adservers.txt",
+      "unsupportedRuleCount" : 0,
+      "webKitValidationSkippedRuleCount" : 0
+    },
+    {
+      "outputFileCount" : 1,
+      "outputFileNames" : [
+        "easylist_adult_adult_adservers_popup.json"
+      ],
+      "reportFile" : "reports\/blockerkit\/easylist_adult_adult_adservers_popup.json",
+      "skippedLineCount" : 1,
+      "sourceFileName" : "adult_adservers_popup.txt",
+      "unsupportedRuleCount" : 0,
+      "webKitValidationSkippedRuleCount" : 0
+    },
+    {
+      "outputFileCount" : 1,
+      "outputFileNames" : [
+        "easylist_adult_adult_allowlist.json"
+      ],
+      "reportFile" : "reports\/blockerkit\/easylist_adult_adult_allowlist.json",
+      "skippedLineCount" : 3,
+      "sourceFileName" : "adult_allowlist.txt",
+      "unsupportedRuleCount" : 0,
+      "webKitValidationSkippedRuleCount" : 0
+    },
+    {
+      "outputFileCount" : 0,
+      "outputFileNames" : [
+
+      ],
+      "reportFile" : "reports\/blockerkit\/easylist_adult_adult_allowlist_popup.json",
+      "skippedLineCount" : 1,
+      "sourceFileName" : "adult_allowlist_popup.txt",
+      "unsupportedRuleCount" : 0,
+      "webKitValidationSkippedRuleCount" : 0
+    },
+    {
+      "outputFileCount" : 1,
+      "outputFileNames" : [
+        "easylist_adult_adult_specific_block.json"
+      ],
+      "reportFile" : "reports\/blockerkit\/easylist_adult_adult_specific_block.json",
+      "skippedLineCount" : 7,
+      "sourceFileName" : "adult_specific_block.txt",
+      "unsupportedRuleCount" : 0,
+      "webKitValidationSkippedRuleCount" : 0
+    },
+    {
+      "outputFileCount" : 1,
+      "outputFileNames" : [
+        "easylist_adult_adult_specific_block_popup.json"
+      ],
+      "reportFile" : "reports\/blockerkit\/easylist_adult_adult_specific_block_popup.json",
+      "skippedLineCount" : 3,
+      "sourceFileName" : "adult_specific_block_popup.txt",
+      "unsupportedRuleCount" : 0,
+      "webKitValidationSkippedRuleCount" : 0
+    },
+    {
+      "outputFileCount" : 1,
+      "outputFileNames" : [
+        "easylist_adult_adult_specific_hide.json"
+      ],
+      "reportFile" : "reports\/blockerkit\/easylist_adult_adult_specific_hide.json",
+      "skippedLineCount" : 6,
+      "sourceFileName" : "adult_specific_hide.txt",
+      "unsupportedRuleCount" : 0,
+      "webKitValidationSkippedRuleCount" : 0
+    },
+    {
+      "outputFileCount" : 1,
+      "outputFileNames" : [
+        "easylist_adult_adult_thirdparty.json"
+      ],
+      "reportFile" : "reports\/blockerkit\/easylist_adult_adult_thirdparty.json",
+      "skippedLineCount" : 1,
+      "sourceFileName" : "adult_thirdparty.txt",
+      "unsupportedRuleCount" : 0,
+      "webKitValidationSkippedRuleCount" : 0
+    },
+    {
+      "outputFileCount" : 1,
+      "outputFileNames" : [
+        "easylist_adult_adult_thirdparty_popup.json"
+      ],
+      "reportFile" : "reports\/blockerkit\/easylist_adult_adult_thirdparty_popup.json",
+      "skippedLineCount" : 1,
+      "sourceFileName" : "adult_thirdparty_popup.txt",
+      "unsupportedRuleCount" : 0,
+      "webKitValidationSkippedRuleCount" : 0
+    },
+    {
+      "outputFileCount" : 1,
+      "outputFileNames" : [
+        "easylist_easylist_adservers.json"
+      ],
+      "reportFile" : "reports\/blockerkit\/easylist_easylist_adservers.json",
+      "skippedLineCount" : 16,
+      "sourceFileName" : "easylist_adservers.txt",
+      "unsupportedRuleCount" : 10,
+      "webKitValidationSkippedRuleCount" : 0
+    },
+    {
+      "outputFileCount" : 2,
+      "outputFileNames" : [
+        "easylist_easylist_adservers_popup_chunk_001.json",
+        "easylist_easylist_adservers_popup_chunk_002.json"
+      ],
+      "reportFile" : "reports\/blockerkit\/easylist_easylist_adservers_popup.json",
+      "skippedLineCount" : 4,
+      "sourceFileName" : "easylist_adservers_popup.txt",
+      "unsupportedRuleCount" : 0,
+      "webKitValidationSkippedRuleCount" : 0
+    },
+    {
+      "outputFileCount" : 1,
+      "outputFileNames" : [
+        "easylist_easylist_allowlist.json"
+      ],
+      "reportFile" : "reports\/blockerkit\/easylist_easylist_allowlist.json",
+      "skippedLineCount" : 45,
+      "sourceFileName" : "easylist_allowlist.txt",
+      "unsupportedRuleCount" : 0,
+      "webKitValidationSkippedRuleCount" : 0
+    },
+    {
+      "outputFileCount" : 1,
+      "outputFileNames" : [
+        "easylist_easylist_allowlist_dimensions.json"
+      ],
+      "reportFile" : "reports\/blockerkit\/easylist_easylist_allowlist_dimensions.json",
+      "skippedLineCount" : 1,
+      "sourceFileName" : "easylist_allowlist_dimensions.txt",
+      "unsupportedRuleCount" : 0,
+      "webKitValidationSkippedRuleCount" : 0
+    },
+    {
+      "outputFileCount" : 0,
+      "outputFileNames" : [
+
+      ],
+      "reportFile" : "reports\/blockerkit\/easylist_easylist_allowlist_general_hide.json",
+      "skippedLineCount" : 7,
+      "sourceFileName" : "easylist_allowlist_general_hide.txt",
+      "unsupportedRuleCount" : 0,
+      "webKitValidationSkippedRuleCount" : 0
+    },
+    {
+      "outputFileCount" : 1,
+      "outputFileNames" : [
+        "easylist_easylist_allowlist_popup.json"
+      ],
+      "reportFile" : "reports\/blockerkit\/easylist_easylist_allowlist_popup.json",
+      "skippedLineCount" : 1,
+      "sourceFileName" : "easylist_allowlist_popup.txt",
+      "unsupportedRuleCount" : 0,
+      "webKitValidationSkippedRuleCount" : 0
+    },
+    {
+      "outputFileCount" : 1,
+      "outputFileNames" : [
+        "easylist_easylist_general_block.json"
+      ],
+      "reportFile" : "reports\/blockerkit\/easylist_easylist_general_block.json",
+      "skippedLineCount" : 30,
+      "sourceFileName" : "easylist_general_block.txt",
+      "unsupportedRuleCount" : 0,
+      "webKitValidationSkippedRuleCount" : 0
+    },
+    {
+      "outputFileCount" : 1,
+      "outputFileNames" : [
+        "easylist_easylist_general_block_dimensions.json"
+      ],
+      "reportFile" : "reports\/blockerkit\/easylist_easylist_general_block_dimensions.json",
+      "skippedLineCount" : 1,
+      "sourceFileName" : "easylist_general_block_dimensions.txt",
+      "unsupportedRuleCount" : 0,
+      "webKitValidationSkippedRuleCount" : 0
+    },
+    {
+      "outputFileCount" : 1,
+      "outputFileNames" : [
+        "easylist_easylist_general_block_popup.json"
+      ],
+      "reportFile" : "reports\/blockerkit\/easylist_easylist_general_block_popup.json",
+      "skippedLineCount" : 3,
+      "sourceFileName" : "easylist_general_block_popup.txt",
+      "unsupportedRuleCount" : 0,
+      "webKitValidationSkippedRuleCount" : 0
+    },
+    {
+      "outputFileCount" : 0,
+      "outputFileNames" : [
+
+      ],
+      "reportFile" : "reports\/blockerkit\/easylist_easylist_general_hide.json",
+      "skippedLineCount" : 54,
+      "sourceFileName" : "easylist_general_hide.txt",
+      "unsupportedRuleCount" : 0,
+      "webKitValidationSkippedRuleCount" : 0
+    },
+    {
+      "outputFileCount" : 1,
+      "outputFileNames" : [
+        "easylist_easylist_specific_block.json"
+      ],
+      "reportFile" : "reports\/blockerkit\/easylist_easylist_specific_block.json",
+      "skippedLineCount" : 17,
+      "sourceFileName" : "easylist_specific_block.txt",
+      "unsupportedRuleCount" : 0,
+      "webKitValidationSkippedRuleCount" : 0
+    },
+    {
+      "outputFileCount" : 1,
+      "outputFileNames" : [
+        "easylist_easylist_specific_block_popup.json"
+      ],
+      "reportFile" : "reports\/blockerkit\/easylist_easylist_specific_block_popup.json",
+      "skippedLineCount" : 4,
+      "sourceFileName" : "easylist_specific_block_popup.txt",
+      "unsupportedRuleCount" : 0,
+      "webKitValidationSkippedRuleCount" : 0
+    },
+    {
+      "outputFileCount" : 2,
+      "outputFileNames" : [
+        "easylist_easylist_specific_hide_chunk_001.json",
+        "easylist_easylist_specific_hide_chunk_002.json"
+      ],
+      "reportFile" : "reports\/blockerkit\/easylist_easylist_specific_hide.json",
+      "skippedLineCount" : 30,
+      "sourceFileName" : "easylist_specific_hide.txt",
+      "unsupportedRuleCount" : 0,
+      "webKitValidationSkippedRuleCount" : 0
+    },
+    {
+      "outputFileCount" : 1,
+      "outputFileNames" : [
+        "easylist_easylist_specific_hide_abp.json"
+      ],
+      "reportFile" : "reports\/blockerkit\/easylist_easylist_specific_hide_abp.json",
+      "skippedLineCount" : 6,
+      "sourceFileName" : "easylist_specific_hide_abp.txt",
+      "unsupportedRuleCount" : 0,
+      "webKitValidationSkippedRuleCount" : 0
+    },
+    {
+      "outputFileCount" : 1,
+      "outputFileNames" : [
+        "easylist_easylist_thirdparty.json"
+      ],
+      "reportFile" : "reports\/blockerkit\/easylist_easylist_thirdparty.json",
+      "skippedLineCount" : 10,
+      "sourceFileName" : "easylist_thirdparty.txt",
+      "unsupportedRuleCount" : 0,
+      "webKitValidationSkippedRuleCount" : 0
+    },
+    {
+      "outputFileCount" : 1,
+      "outputFileNames" : [
+        "easylist_easylist_thirdparty_popup.json"
+      ],
+      "reportFile" : "reports\/blockerkit\/easylist_easylist_thirdparty_popup.json",
+      "skippedLineCount" : 1,
+      "sourceFileName" : "easylist_thirdparty_popup.txt",
+      "unsupportedRuleCount" : 0,
+      "webKitValidationSkippedRuleCount" : 0
+    }
+  ],
+  "summary" : {
+    "skippedLineCount" : 26688,
+    "webKitValidationSkippedRuleCount" : 0
+  }
+}

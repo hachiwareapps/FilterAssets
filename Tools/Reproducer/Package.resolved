@@ -1,0 +1,14 @@
+{
+  "pins" : [
+    {
+      "identity" : "blockerkitsdk",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/hachiwareapps/BlockerKitSDK.git",
+      "state" : {
+        "revision" : "3c01c0c3da51b60a37af05982a4c78540c99b524",
+        "version" : "0.70.0"
+      }
+    }
+  ],
+  "version" : 2
+}

@@ -1,0 +1,5922 @@
+{
+  "outputFileNames" : [
+    "adguard_japanese_antiadblock.json"
+  ],
+  "report" : {
+    "diagnostics" : [
+      {
+        "code" : "redirect-runtime-approximation",
+        "lineNumber" : 12,
+        "message" : "$redirect can only be approximated for JavaScript-controlled response reads or native resource blocking.",
+        "severity" : "warning",
+        "source" : "||adm.shinobi.jp\/abd.js$script,xmlhttprequest,redirect=noopjs"
+      },
+      {
+        "code" : "redirect-runtime-approximation",
+        "lineNumber" : 73,
+        "message" : "$redirect can only be approximated for JavaScript-controlled response reads or native resource blocking.",
+        "severity" : "warning",
+        "source" : "||pagead2.googlesyndication.com\/pagead\/js\/adsbygoogle.js$script,redirect=googlesyndication-adsbygoogle,domain=e-words.jp"
+      },
+      {
+        "code" : "replace-runtime-approximation",
+        "lineNumber" : 299,
+        "message" : "$replace can only be approximated for JavaScript-controlled response reads.",
+        "severity" : "warning",
+        "source" : "||in-jpn.com^$script,replace=\/function myFunc[\\s\\S\\n]+?doSakigake\\(\\);[\\s\\S\\n]+?\\}\/\/"
+      },
+      {
+        "code" : "redirect-rule-runtime-approximation",
+        "lineNumber" : 324,
+        "message" : "$redirect-rule is handled by the WKWebView runtime, which reports a blocked script or image to the page as loaded.",
+        "severity" : "warning",
+        "source" : "$script,~third-party,redirect-rule=noopjs,domain=wiki.yjsnpi.nu"
+      },
+      {
+        "code" : "redirect-rule-noop",
+        "lineNumber" : 333,
+        "message" : "$redirect-rule only applies to requests blocked by other rules, so it does not emit a rule of its own.",
+        "severity" : "warning",
+        "source" : "$subdocument,redirect-rule=noopframe,domain=wiki.yjsnpi.nu"
+      },
+      {
+        "code" : "redirect-rule-runtime-approximation",
+        "lineNumber" : 353,
+        "message" : "$redirect-rule is handled by the WKWebView runtime, which reports a blocked script or image to the page as loaded.",
+        "severity" : "warning",
+        "source" : "$image,redirect-rule=32x32-transparent.png,domain=exploader.net"
+      },
+      {
+        "code" : "redirect-runtime-approximation",
+        "lineNumber" : 354,
+        "message" : "$redirect can only be approximated for JavaScript-controlled response reads or native resource blocking.",
+        "severity" : "warning",
+        "source" : "||daotag.com^$image,redirect=32x32-transparent.png,domain=exploader.net"
+      },
+      {
+        "code" : "redirect-runtime-approximation",
+        "lineNumber" : 376,
+        "message" : "$redirect can only be approximated for JavaScript-controlled response reads or native resource blocking.",
+        "severity" : "warning",
+        "source" : "||pagead2.googlesyndication.com\/pagead\/js\/adsbygoogle.js$script,redirect=googlesyndication-adsbygoogle,domain=intaa.net"
+      },
+      {
+        "code" : "redirect-runtime-approximation",
+        "lineNumber" : 419,
+        "message" : "$redirect can only be approximated for JavaScript-controlled response reads or native resource blocking.",
+        "severity" : "warning",
+        "source" : "||pagead2.googlesyndication.com\/pagead\/js\/adsbygoogle.js$script,xmlhttprequest,redirect=googlesyndication-adsbygoogle,domain=egotter.com"
+      },
+      {
+        "code" : "redirect-rule-runtime-approximation",
+        "lineNumber" : 443,
+        "message" : "$redirect-rule is handled by the WKWebView runtime, which reports a blocked script or image to the page as loaded.",
+        "severity" : "warning",
+        "source" : "$script,third-party,redirect-rule=noopjs,domain=inkbrushpainting.work|bridalgown.work|contents-group.work|heisei-housewarming.work|liquidfoundation.work|nailcolor.work|studioglass.work|tapestry.work|teaceremony.work|weddinghall.work"
+      },
+      {
+        "code" : "redirect-rule-runtime-approximation",
+        "lineNumber" : 450,
+        "message" : "$redirect-rule is handled by the WKWebView runtime, which reports a blocked script or image to the page as loaded.",
+        "severity" : "warning",
+        "source" : "||ad-stir.com\/js\/adstir.js$script,redirect-rule=noopjs"
+      },
+      {
+        "code" : "redirect-rule-runtime-approximation",
+        "lineNumber" : 451,
+        "message" : "$redirect-rule is handled by the WKWebView runtime, which reports a blocked script or image to the page as loaded.",
+        "severity" : "warning",
+        "source" : "||adingo.jp\/p.js$script,redirect-rule=noopjs"
+      },
+      {
+        "code" : "redirect-rule-runtime-approximation",
+        "lineNumber" : 452,
+        "message" : "$redirect-rule is handled by the WKWebView runtime, which reports a blocked script or image to the page as loaded.",
+        "severity" : "warning",
+        "source" : "||criteo.net\/js\/ld\/publishertag.js$script,redirect-rule=noopjs"
+      },
+      {
+        "code" : "redirect-rule-runtime-approximation",
+        "lineNumber" : 453,
+        "message" : "$redirect-rule is handled by the WKWebView runtime, which reports a blocked script or image to the page as loaded.",
+        "severity" : "warning",
+        "source" : "||microad.net\/js\/compass.js$script,redirect-rule=noopjs"
+      },
+      {
+        "code" : "redirect-runtime-approximation",
+        "lineNumber" : 515,
+        "message" : "$redirect can only be approximated for JavaScript-controlled response reads or native resource blocking.",
+        "severity" : "warning",
+        "source" : "||tpc.googlesyndication.com^$image,redirect=1x1-transparent.gif,domain=rocketnews24.com|youpouch.com,important"
+      },
+      {
+        "code" : "redirect-runtime-approximation",
+        "lineNumber" : 522,
+        "message" : "$redirect can only be approximated for JavaScript-controlled response reads or native resource blocking.",
+        "severity" : "warning",
+        "source" : "||pagead2.googlesyndication.com\/pagead\/$script,redirect=googlesyndication-adsbygoogle,domain=rocketnews24.com|youpouch.com"
+      },
+      {
+        "code" : "redirect-runtime-approximation",
+        "lineNumber" : 525,
+        "message" : "$redirect can only be approximated for JavaScript-controlled response reads or native resource blocking.",
+        "severity" : "warning",
+        "source" : "||googlesyndication.com\/safeframe\/$subdocument,redirect=noopframe,domain=rocketnews24.com|youpouch.com"
+      },
+      {
+        "code" : "redirect-rule-runtime-approximation",
+        "lineNumber" : 526,
+        "message" : "$redirect-rule is handled by the WKWebView runtime, which reports a blocked script or image to the page as loaded.",
+        "severity" : "warning",
+        "source" : "||fundingchoicesmessages.google.com^$script,redirect-rule=noopjs,domain=rocketnews24.com|youpouch.com"
+      },
+      {
+        "code" : "replace-runtime-approximation",
+        "lineNumber" : 529,
+        "message" : "$replace can only be approximated for JavaScript-controlled response reads.",
+        "severity" : "warning",
+        "source" : "||youpouch.com\/_static\/$replace=\/(!1|!0!)=?==SCO\\.imgLazyLoad\/1===1\/,script"
+      },
+      {
+        "code" : "replace-runtime-approximation",
+        "lineNumber" : 530,
+        "message" : "$replace can only be approximated for JavaScript-controlled response reads.",
+        "severity" : "warning",
+        "source" : "||rocketnews24.com\/_static\/$replace=\/(!1|!0!)=?==SCO\\.imgLazyLoad\/1===1\/,script"
+      },
+      {
+        "code" : "redirect-runtime-approximation",
+        "lineNumber" : 557,
+        "message" : "$redirect can only be approximated for JavaScript-controlled response reads or native resource blocking.",
+        "severity" : "warning",
+        "source" : "||pagead2.googlesyndication.com\/pagead\/js\/adsbygoogle.js$script,redirect=googlesyndication-adsbygoogle,domain=helpsupport.blog.fc2.com|gamemod.blog.fc2.com,important"
+      },
+      {
+        "code" : "redirect-runtime-approximation",
+        "lineNumber" : 584,
+        "message" : "$redirect can only be approximated for JavaScript-controlled response reads or native resource blocking.",
+        "severity" : "warning",
+        "source" : "||i.imgur.com^$image,redirect=32x32-transparent.png,domain=syosetu.top"
+      },
+      {
+        "code" : "redirect-runtime-approximation",
+        "lineNumber" : 586,
+        "message" : "$redirect can only be approximated for JavaScript-controlled response reads or native resource blocking.",
+        "severity" : "warning",
+        "source" : "||pagead2.googlesyndication.com\/pagead\/js\/adsbygoogle.js$script,redirect=googlesyndication-adsbygoogle,domain=kakomonn.com"
+      },
+      {
+        "code" : "redirect-runtime-approximation",
+        "lineNumber" : 599,
+        "message" : "$redirect can only be approximated for JavaScript-controlled response reads or native resource blocking.",
+        "severity" : "warning",
+        "source" : "||pagead2.googlesyndication.com\/pagead\/js\/adsbygoogle.js$script,redirect=googlesyndication-adsbygoogle,domain=playai.nu,important"
+      },
+      {
+        "code" : "redirect-runtime-approximation",
+        "lineNumber" : 605,
+        "message" : "$redirect can only be approximated for JavaScript-controlled response reads or native resource blocking.",
+        "severity" : "warning",
+        "source" : "||pagead2.googlesyndication.com\/pagead\/js\/adsbygoogle.js$script,redirect=googlesyndication-adsbygoogle,domain=coolpan.net,important"
+      },
+      {
+        "code" : "redirect-runtime-approximation",
+        "lineNumber" : 615,
+        "message" : "$redirect can only be approximated for JavaScript-controlled response reads or native resource blocking.",
+        "severity" : "warning",
+        "source" : "||ad-stir.com\/js\/adstir.js$script,redirect=noopjs,domain=musenboya.com"
+      },
+      {
+        "code" : "redirect-runtime-approximation",
+        "lineNumber" : 616,
+        "message" : "$redirect can only be approximated for JavaScript-controlled response reads or native resource blocking.",
+        "severity" : "warning",
+        "source" : "||i-mobile.co.jp\/script\/v1\/spot.js$script,redirect=noopjs,domain=musenboya.com"
+      },
+      {
+        "code" : "redirect-runtime-approximation",
+        "lineNumber" : 617,
+        "message" : "$redirect can only be approximated for JavaScript-controlled response reads or native resource blocking.",
+        "severity" : "warning",
+        "source" : "||nend.net\/js\/nendAdLoader.js$script,redirect=noopjs,domain=musenboya.com"
+      },
+      {
+        "code" : "redirect-runtime-approximation",
+        "lineNumber" : 653,
+        "message" : "$redirect can only be approximated for JavaScript-controlled response reads or native resource blocking.",
+        "severity" : "warning",
+        "source" : "||pagead2.googlesyndication.com\/pagead\/js\/adsbygoogle.js$script,redirect=googlesyndication-adsbygoogle,domain=battlecats-db.com"
+      },
+      {
+        "code" : "redirect-runtime-approximation",
+        "lineNumber" : 669,
+        "message" : "$redirect can only be approximated for JavaScript-controlled response reads or native resource blocking.",
+        "severity" : "warning",
+        "source" : "||googleads.g.doubleclick.net\/pagead\/ads?$subdocument,redirect=noopframe,domain=realtime-chart.info|sekai-kabuka.com"
+      },
+      {
+        "code" : "redirect-runtime-approximation",
+        "lineNumber" : 687,
+        "message" : "$redirect can only be approximated for JavaScript-controlled response reads or native resource blocking.",
+        "severity" : "warning",
+        "source" : "||googlesyndication.com\/pagead\/js\/adsbygoogle.js$script,redirect=googlesyndication-adsbygoogle,important,domain=nihongo-pro.com"
+      },
+      {
+        "code" : "redirect-runtime-approximation",
+        "lineNumber" : 695,
+        "message" : "$redirect can only be approximated for JavaScript-controlled response reads or native resource blocking.",
+        "severity" : "warning",
+        "source" : "||pagead2.googlesyndication.com\/pagead\/js\/adsbygoogle.js$script,redirect=googlesyndication-adsbygoogle,important,domain=freemen.jp"
+      },
+      {
+        "code" : "redirect-runtime-approximation",
+        "lineNumber" : 721,
+        "message" : "$redirect can only be approximated for JavaScript-controlled response reads or native resource blocking.",
+        "severity" : "warning",
+        "source" : "||pagead2.googlesyndication.com\/pagead\/js\/adsbygoogle.js$script,redirect=googlesyndication-adsbygoogle,domain=ap-siken.com|db-siken.com|fe-siken.com|itpassportsiken.com|nw-siken.com|pm-siken.com|sc-siken.com|sg-siken.com|fp1-siken.com|fp2-siken.com|fp3-siken.com|takken-siken.com"
+      }
+    ],
+    "rules" : [
+      {
+        "destinations" : [
+          "nativeContentRuleList",
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+          "redirect-runtime-approximation"
+        ],
+        "isApproximate" : true,
+        "lineNumber" : 12,
+        "severity" : "warning",
+        "source" : "||adm.shinobi.jp\/abd.js$script,xmlhttprequest,redirect=noopjs"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 14,
+        "source" : "hitorikoubou.com,erotaredogaonly.xyz,hirotron.com,jyankuotakarakanteidan.blogspot.com,lyrics-jpop.net,marvelousact.hatenablog.jp,masa-web.jp,monte-carlo-lab.pages.dev,presscarry.com,travel-bookmark.net,momoiroadult.com#%#\/\/scriptlet('set-constant', '__ninjaAdMaxAbdLoaded', 'true')"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 16,
+        "source" : "@@||adm.shinobi.jp\/abd.js$domain=momoiroadult.com|travel-bookmark.net|presscarry.com|monte-carlo-lab.pages.dev|masa-web.jp|marvelousact.hatenablog.jp|lyrics-jpop.net|jyankuotakarakanteidan.blogspot.com|hirotron.com|erotaredogaonly.xyz|hitorikoubou.com"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 21,
+        "source" : "plicy.net#%#(function(){var a=Node.prototype.appendChild;Node.prototype.appendChild=function(b){try{if(b&&b.nodeType===1&&b.getAttribute('aria-hidden')==='true'&&b.style&&b.style.position==='absolute'&&b.style.left==='-9999px')return b}catch(e){}return a.apply(this,arguments)};var c=Document.prototype.querySelectorAll;Document.prototype.querySelectorAll=function(d){try{if(typeof d==='string'&&d.indexOf('adsbygoogle')>-1&&d.indexOf('data-ad-status')>-1)return this.createDocumentFragment().querySelectorAll('*')}catch(e){}return c.apply(this,arguments)}})();"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 25,
+        "source" : "@@||plicy.net^$generichide"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 28,
+        "source" : "knshow.com#%#\/\/scriptlet('set-local-storage-item', 'abw', '0')"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 30,
+        "source" : "@@||pagead2.googlesyndication.com\/pagead\/js\/adsbygoogle.js$domain=knshow.com"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 32,
+        "source" : "||tabooyna.com\/assets\/js\/tabu-client-guard.js"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 34,
+        "source" : "boxcard.jp#%#\/\/scriptlet('prevent-setTimeout', 'bx-probe')"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 36,
+        "source" : "@@||boxcard.jp^$generichide"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 37,
+        "source" : "@@||pagead2.googlesyndication.com\/pagead\/js\/adsbygoogle.js$domain=boxcard.jp"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 40,
+        "source" : "fujiyama.tv##.adblock-overlay"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 41,
+        "source" : "fujiyama.tv#@#.ad-slot"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 43,
+        "source" : "slorepo.com#%#\/\/scriptlet('prevent-setTimeout', 'bait')"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 44,
+        "source" : "slorepo.com#%#\/\/scriptlet('prevent-fetch', 'doubleclick.net')"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 46,
+        "source" : "@@||pagead2.googlesyndication.com\/pagead\/js\/adsbygoogle.js$domain=slorepo.com"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 47,
+        "source" : "@@||googleads.g.doubleclick.net\/pagead\/id$xmlhttprequest,domain=slorepo.com"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 50,
+        "source" : "onepiecelabs.tonuriaz.info#%#\/\/scriptlet('prevent-setTimeout', '\/resolve|native\/', '300')"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 52,
+        "source" : "@@||pagead2.googlesyndication.com\/pagead\/js\/adsbygoogle.js$domain=onepiecelabs.tonuriaz.info"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 54,
+        "source" : "fuucdayo.com#%#\/\/scriptlet('prevent-fetch', 'adsbygoogle')"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 56,
+        "source" : "@@||pagead2.googlesyndication.com\/pagead\/js\/adsbygoogle.js$xmlhttprequest,domain=fuucdayo.com"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 58,
+        "source" : "fjkcircle2.cfbx.jp#%#\/\/scriptlet('prevent-fetch', '\/adm\\.shinobi\\.jp|i-mobile\\.co\\.jp\/')"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 60,
+        "source" : "@@||i-mobile.co.jp^$xmlhttprequest,domain=fjkcircle2.cfbx.jp"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 61,
+        "source" : "@@||adm.shinobi.jp^$xmlhttprequest,domain=fjkcircle2.cfbx.jp"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 63,
+        "source" : "||ka-chanblog.com\/wp-content\/themes\/kachan-tarkov-theme\/assets\/js\/adblock-wall.js"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 65,
+        "source" : "pointmall.aeon.co.jp#%#\/\/scriptlet('prevent-fetch', '\/geniee\\.jp|securepubads\\.g\\.doubleclick\\.net\/')"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 66,
+        "source" : "pointmall.aeon.co.jp#$#.adsbox.ad-unit.adsbygoogle { display: block !important; }"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 68,
+        "source" : "@@||pointmall.aeon.co.jp^$generichide"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 69,
+        "source" : "@@||geniee.jp^$domain=pointmall.aeon.co.jp"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 70,
+        "source" : "@@||securepubads.g.doubleclick.net\/tag\/js\/gpt.js$domain=pointmall.aeon.co.jp"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList",
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+          "redirect-runtime-approximation"
+        ],
+        "isApproximate" : true,
+        "lineNumber" : 73,
+        "severity" : "warning",
+        "source" : "||pagead2.googlesyndication.com\/pagead\/js\/adsbygoogle.js$script,redirect=googlesyndication-adsbygoogle,domain=e-words.jp"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 74,
+        "source" : "e-words.jp###abmessage"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 80,
+        "source" : "tonuriaz.info,wakuraw.com,klmanga.cloud,trogiupnhanh.com,mangaruu.com,rawfree.top,soraraw.*#%#\/\/scriptlet('abort-on-stack-trace', 'Promise.all', 'detectAdBlock')"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 81,
+        "source" : "tonuriaz.info,wakuraw.com,klmanga.cloud,trogiupnhanh.com,mangaruu.com,rawfree.top,soraraw.*#%#\/\/scriptlet('set-constant', 'navigator.brave', 'undefined')"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 83,
+        "source" : "@@||pagead2.googlesyndication.com\/pagead\/js\/adsbygoogle.js$domain=soraraw.net|soraraw.site|rawfree.top|mangaruu.com|trogiupnhanh.com|wakuraw.com|klmanga.cloud|tonuriaz.info"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 84,
+        "source" : "@@||pagead2.googlesyndication.com\/pagead\/osd.js$domain=soraraw.net|soraraw.site|rawfree.top|mangaruu.com|trogiupnhanh.com|wakuraw.com|klmanga.cloud|tonuriaz.info"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 85,
+        "source" : "@@||securepubads.g.doubleclick.net\/tag\/js\/gpt.js$domain=soraraw.net|soraraw.site|rawfree.top|mangaruu.com|trogiupnhanh.com|wakuraw.com|klmanga.cloud|tonuriaz.info"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 86,
+        "source" : "@@||connect.facebook.net\/en_US\/fbevents.js$domain=soraraw.net|soraraw.site|rawfree.top|mangaruu.com|trogiupnhanh.com|wakuraw.com|klmanga.cloud|tonuriaz.info"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 87,
+        "source" : "@@||googleadservices.com\/pagead\/conversion.js$domain=soraraw.net|soraraw.site|rawfree.top|mangaruu.com|trogiupnhanh.com|wakuraw.com|klmanga.cloud|tonuriaz.info"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 88,
+        "source" : "@@||tpc.googlesyndication.com\/sodar\/sodar2.js$xmlhttprequest,domain=soraraw.net|soraraw.site|rawfree.top|mangaruu.com|trogiupnhanh.com|wakuraw.com|klmanga.cloud|tonuriaz.info"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 91,
+        "source" : "@@||genshin-soku.com\/wp-content\/plugins\/amazon-egift-donation\/assets\/front.js"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 92,
+        "source" : "@@||genshin-soku.com\/wp-content\/plugins\/yamiisoku-bbs-comments\/assets\/comments.js"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 93,
+        "source" : "@@||genshin-soku.com\/wp-content\/plugins\/yamiisoku-popular-posts\/assets\/script.js"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 94,
+        "source" : "@@||genshin-soku.com\/wp-content\/themes\/monhan-soku-theme\/assets\/js\/comment-more.js"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 95,
+        "source" : "@@||genshin-soku.com\/wp-includes\/js\/wp-emoji-release.min.js"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 96,
+        "source" : "@@||monhan-soku.com\/wp-content\/plugins\/yamiisoku-bbs-comments\/assets\/comments.js"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 97,
+        "source" : "@@||monhan-soku.com\/wp-content\/plugins\/yamiisoku-popular-posts\/assets\/script.js"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 98,
+        "source" : "@@||monhan-soku.com\/wp-content\/themes\/monhan-soku-theme\/assets\/js\/comment-more.js"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 99,
+        "source" : "@@||monhan-soku.com\/wp-includes\/js\/jquery\/jquery-migrate.min.js"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 100,
+        "source" : "@@||monhan-soku.com\/wp-includes\/js\/jquery\/jquery.min.js"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 101,
+        "source" : "@@||monhan-soku.com\/wp-includes\/js\/mediaelement\/mediaelement-and-player.min.js"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 102,
+        "source" : "@@||monhan-soku.com\/wp-includes\/js\/mediaelement\/mediaelement-migrate.min.js"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 103,
+        "source" : "@@||monhan-soku.com\/wp-includes\/js\/mediaelement\/renderers\/vimeo.min.js"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 104,
+        "source" : "@@||monhan-soku.com\/wp-includes\/js\/mediaelement\/wp-mediaelement.min.js"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 105,
+        "source" : "@@||monhan-soku.com\/wp-includes\/js\/wp-emoji-release.min.js"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 106,
+        "source" : "@@||xn--gckdevd5myivf.site\/wp-content\/plugins\/yamiisoku-popular-posts\/assets\/script.js"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 107,
+        "source" : "@@||xn--gckdevd5myivf.site\/wp-content\/plugins\/yamiisoku-bbs-comments\/assets\/comments.js"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 108,
+        "source" : "@@||xn--gckdevd5myivf.site\/wp-includes\/js\/comment-reply.min.js"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 109,
+        "source" : "@@||xn--gckdevd5myivf.site\/wp-includes\/js\/jquery\/jquery-migrate.min.js"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 110,
+        "source" : "@@||xn--gckdevd5myivf.site\/wp-includes\/js\/jquery\/jquery.min.js"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 111,
+        "source" : "@@||xn--gckdevd5myivf.site\/wp-content\/themes\/cocoon-child-master\/javascript.js"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 112,
+        "source" : "@@||xn--gckdevd5myivf.site\/wp-content\/themes\/cocoon-master\/javascript.js"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 113,
+        "source" : "@@||xn--gckdevd5myivf.site\/wp-content\/themes\/cocoon-master\/js\/group-link.js"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 114,
+        "source" : "@@||xn--gckdevd5myivf.site\/wp-content\/themes\/cocoon-master\/plugins\/baguettebox\/dist\/baguetteBox.min.js"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 115,
+        "source" : "@@||xn--gckdevd5myivf.site\/wp-content\/themes\/cocoon-master\/plugins\/lozad.js-master\/dist\/lozad.min.js"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 116,
+        "source" : "@@||xn--gckdevd5myivf.site\/wp-content\/themes\/cocoon-master\/skins\/skin-colors-blue\/javascript.js"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 117,
+        "source" : "@@||xn--o9j0bk1l6d1bnv1as45bb2j.com\/wp-content\/plugins\/yamiisoku-bbs-comments\/assets\/comments.js"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 118,
+        "source" : "@@||xn--o9j0bk1l6d1bnv1as45bb2j.com\/wp-content\/plugins\/yamiisoku-popular-posts\/assets\/script.js"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 119,
+        "source" : "@@||xn--o9j0bk1l6d1bnv1as45bb2j.com\/wp-content\/themes\/yamiisoku-matome-theme\/assets\/js\/comment-more.js"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 120,
+        "source" : "@@||xn--o9j0bk1l6d1bnv1as45bb2j.com\/wp-includes\/js\/wp-emoji-release.min.js"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 121,
+        "source" : "@@||yamiisoku.com\/wp-content\/plugins\/yamiisoku-popular-posts\/assets\/script.js"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 122,
+        "source" : "@@||yamiisoku.com\/wp-content\/themes\/yamiisoku-matome-theme\/assets\/js\/comment-more.js"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 123,
+        "source" : "@@||yamiisoku.com\/wp-content\/plugins\/yamiisoku-bbs-comments\/assets\/comments.js"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 124,
+        "source" : "@@||yamiisoku.com\/wp-includes\/js\/jquery\/jquery-migrate.min.js"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 125,
+        "source" : "@@||yamiisoku.com\/wp-includes\/js\/jquery\/jquery.min.js"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 126,
+        "source" : "@@||yamiisoku.com\/wp-includes\/js\/mediaelement\/mediaelement-and-player.min.js"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 127,
+        "source" : "@@||yamiisoku.com\/wp-includes\/js\/mediaelement\/mediaelement-migrate.min.js"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 128,
+        "source" : "@@||yamiisoku.com\/wp-includes\/js\/mediaelement\/renderers\/vimeo.min.js"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 129,
+        "source" : "@@||yamiisoku.com\/wp-includes\/js\/mediaelement\/wp-mediaelement.min.js"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 130,
+        "source" : "@@||yamiisoku.com\/wp-includes\/js\/wp-emoji-release.min.js"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 131,
+        "source" : "@@||ajax.googleapis.com\/ajax\/libs\/jquery\/*\/jquery.min.js$domain=yamiisoku.com"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 132,
+        "source" : "@@||cdnjs.cloudflare.com\/ajax\/libs\/jquery-migrate\/*\/jquery-migrate.min.js$domain=yamiisoku.com"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 133,
+        "source" : "@@||platform.twitter.com\/widgets.js$domain=genshin-soku.com|monhan-soku.com|xn--gckdevd5myivf.site|xn--o9j0bk1l6d1bnv1as45bb2j.com|yamiisoku.com"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 134,
+        "source" : "@@||platform.x.com\/widgets.js$domain=genshin-soku.com|monhan-soku.com|xn--gckdevd5myivf.site|xn--o9j0bk1l6d1bnv1as45bb2j.com|yamiisoku.com"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 135,
+        "source" : "@@||platform.twitter.com\/js\/tweet.$script,domain=genshin-soku.com|monhan-soku.com|xn--gckdevd5myivf.site|xn--o9j0bk1l6d1bnv1as45bb2j.com|yamiisoku.com"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 137,
+        "source" : "@@||yamiisoku.com\/wp-content\/plugins\/antenna-portal\/assets\/portal.js"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 138,
+        "source" : "@@||yamiisoku.com\/wp-content\/plugins\/antenna-timeline\/assets\/timeline.js"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 139,
+        "source" : "@@||yamiisoku.com\/wp-content\/themes\/cocoon-child-master\/javascript.js"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 140,
+        "source" : "@@||yamiisoku.com\/wp-content\/themes\/cocoon-master\/javascript.js"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 141,
+        "source" : "@@||yamiisoku.com\/wp-content\/themes\/cocoon-master\/js\/group-link.js"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 142,
+        "source" : "@@||yamiisoku.com\/wp-content\/themes\/cocoon-master\/plugins\/baguettebox\/dist\/baguetteBox.min.js"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 143,
+        "source" : "@@||yamiisoku.com\/wp-content\/themes\/cocoon-master\/plugins\/lozad.js-master\/dist\/lozad.min.js"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 144,
+        "source" : "@@||yamiisoku.com\/wp-content\/themes\/cocoon-master\/plugins\/stickyfill\/dist\/stickyfill.min.js"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 145,
+        "source" : "@@||yamiisoku.com\/wp-includes\/js\/comment-reply.min.js"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 146,
+        "source" : "$script,xmlhttprequest,domain=genshin-soku.com|monhan-soku.com|xn--gckdevd5myivf.site|xn--o9j0bk1l6d1bnv1as45bb2j.com|yamiisoku.com"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 147,
+        "source" : "genshin-soku.com,monhan-soku.com,xn--gckdevd5myivf.site,xn--o9j0bk1l6d1bnv1as45bb2j.com,yamiisoku.com###yaab-overlay"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 148,
+        "source" : "genshin-soku.com,monhan-soku.com,xn--gckdevd5myivf.site,xn--o9j0bk1l6d1bnv1as45bb2j.com,yamiisoku.com$$script[id=\"yaab-detect\"]"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 149,
+        "source" : "genshin-soku.com,monhan-soku.com,xn--gckdevd5myivf.site,xn--o9j0bk1l6d1bnv1as45bb2j.com,yamiisoku.com#%#\/\/scriptlet('remove-node-text', 'script', '\/adsby|console|data-ad|modal|requestAnimationFrame|srcdoc|tagName|text\\\/html|userAgent|visibility|zucks|^[\\S\\s]{3200,}$|\\\\u00|ブロッカ\/')"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 150,
+        "source" : "genshin-soku.com,monhan-soku.com,xn--gckdevd5myivf.site,xn--o9j0bk1l6d1bnv1as45bb2j.com,yamiisoku.com#%#\/\/scriptlet('set-constant', 'YAAB', 'undefined')"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 151,
+        "source" : "genshin-soku.com,monhan-soku.com,xn--gckdevd5myivf.site,xn--o9j0bk1l6d1bnv1as45bb2j.com,yamiisoku.com#@#.ad-wrapper"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 152,
+        "source" : "genshin-soku.com,monhan-soku.com,xn--gckdevd5myivf.site,xn--o9j0bk1l6d1bnv1as45bb2j.com,yamiisoku.com#@#.adsense_top"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 153,
+        "source" : "genshin-soku.com,monhan-soku.com,xn--gckdevd5myivf.site,xn--o9j0bk1l6d1bnv1as45bb2j.com,yamiisoku.com#@#.google-ad"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 155,
+        "source" : "@@||pagead2.googlesyndication.com\/pagead\/js\/adsbygoogle.js?_yaab=$domain=genshin-soku.com|monhan-soku.com|xn--gckdevd5myivf.site|xn--o9j0bk1l6d1bnv1as45bb2j.com|yamiisoku.com"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 157,
+        "source" : "plus.fm-p.jp#@#.ad_overlay"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 159,
+        "source" : "spotvnow.jp#%#\/\/scriptlet('prevent-fetch', 'adsbygoogle')"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 160,
+        "source" : "@@||imasdk.googleapis.com\/js\/sdkloader\/ima3.js$domain=spotvnow.jp"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 162,
+        "source" : "@@||pagead2.googlesyndication.com\/pagead\/js\/adsbygoogle.js$domain=spotvnow.jp"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 164,
+        "source" : "pc.moppy.jp#%#\/\/scriptlet('prevent-fetch', 'pagead2.googlesyndication.com')"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 166,
+        "source" : "@@||pagead2.googlesyndication.com\/pagead\/js\/adsbygoogle.js$xmlhttprequest,domain=pc.moppy.jp"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 168,
+        "source" : "||si-coding.net\/block_ctn.php"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 169,
+        "source" : "si-coding.net#%#\/\/scriptlet('prevent-setTimeout', 'aswift_')"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 171,
+        "source" : "catr.jp#%#\/\/scriptlet('prevent-element-src-loading', 'script', 'adsbygoogle')"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 173,
+        "source" : "@@||pagead2.googlesyndication.com\/pagead\/js\/adsbygoogle.js$domain=catr.jp"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 175,
+        "source" : "@@$generichide,domain=39news.net|3punchiebukuro.info|catheart.pet|davincinews.info|dogheart.pet|entame-news.info|entame-trendnews.info|ichi-oshi.info|lettuceclub.site|mainichigahakken.info|mamanote.info|point-thetv.jp|point-dengekihobby.jp|presslink.jp|tamahiyo.site|trend-news.fun|walkerplus.info"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 177,
+        "source" : "yomury.blog.jp,girlsvip-matome.com#%#\/\/scriptlet('prevent-setTimeout', 'adsbygoogle')"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 179,
+        "source" : "@@||pagead2.googlesyndication.com\/pagead\/js\/adsbygoogle.js$script,domain=girlsvip-matome.com|yomury.blog.jp"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 182,
+        "source" : "||googleads.g.doubleclick.net\/pagead\/id$xmlhttprequest,redirect=nooptext,domain=ib-game.jp"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 184,
+        "source" : "@@||googleads.g.doubleclick.net\/pagead\/id$xmlhttprequest,domain=ib-game.jp"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 185,
+        "source" : "@@||pagead2.googlesyndication.com\/pagead\/js\/adsbygoogle.js$xmlhttprequest,domain=ib-game.jp"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 187,
+        "source" : "@@||j.microad.net\/js\/compass.js$domain=pointmall.rakuten.co.jp"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 189,
+        "source" : "tver.jp#%#\/\/scriptlet('prevent-fetch', 'd.socdm.com')"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 190,
+        "source" : "tver.jp#%#\/\/scriptlet('prevent-setTimeout', 'null===document.getElementById', '1000')"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 192,
+        "source" : "@@||d.socdm.com\/adsv\/v1?posall=$xmlhttprequest,domain=tver.jp"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 194,
+        "source" : "r326.com#%#\/\/scriptlet('prevent-setTimeout', 'intersa.aspx')"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 195,
+        "source" : "r326.com#$##div_adtest { height: 30px !important; }"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 197,
+        "source" : "||gamekyukei.com\/wp-content\/themes\/cocoon-child-master\/assets\/js\/gkkdab.min.js"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 199,
+        "source" : "shihiro.com#%#\/\/scriptlet('prevent-fetch', 'pagead2.googlesyndication.com')"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 201,
+        "source" : "@@||pagead2.googlesyndication.com\/pagead\/js\/adsbygoogle.js$xmlhttprequest,domain=shihiro.com"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 203,
+        "source" : "||js.zeala.link\/adblock.js"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 205,
+        "source" : "niji-gazo.com#@#.banner-ad"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 207,
+        "source" : "himachat.jp#%#\/\/scriptlet('prevent-fetch', '\/adm\\.shinobi\\.jp\\\/st\\\/t\\.js\/ method:HEAD mode:no-cors')"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 208,
+        "source" : "||adm.shinobi.jp\/st\/t.js$xmlhttprequest,redirect=nooptext,domain=himachat.jp"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 210,
+        "source" : "@@||adm.shinobi.jp\/st\/t.js$xmlhttprequest,domain=himachat.jp"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 212,
+        "source" : "pretravel.kawasaki-create.com#%#\/\/scriptlet('remove-node-text', 'script', 'detectAdBlocker')"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 213,
+        "source" : "pretravel.kawasaki-create.com$$script:contains(detectAdBlocker)"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 215,
+        "source" : "@@||pretravel.kawasaki-create.com^$generichide"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 217,
+        "source" : "@@||koken.nicovideo.jp^$generichide"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 219,
+        "source" : "||2ch.logpo.jp\/Scripts\/bab.js"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 221,
+        "source" : "||rkd3.dev\/dab.js"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 222,
+        "source" : "rkd3.dev#@#.adunit"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 223,
+        "source" : "rkd3.dev#%#\/\/scriptlet('set-constant', 'navigator.brave', 'undefined')"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 224,
+        "source" : "rkd3.dev#%#\/\/scriptlet('prevent-fetch', 'adsbygoogle.js')"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 226,
+        "source" : "@@||pagead2.googlesyndication.com\/pagead\/js\/adsbygoogle.js$domain=rkd3.dev"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 228,
+        "source" : "||response.jp\/feature\/adb\/"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 230,
+        "source" : "tokyo-sports.co.jp#$#.tp-backdrop { display: none !important; }"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 231,
+        "source" : "tokyo-sports.co.jp#$#.tp-modal { display: none !important; }"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 232,
+        "source" : "tokyo-sports.co.jp#$#body.tp-modal-open { overflow: visible !important; height: auto !important; touch-action: auto !important; }"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 233,
+        "source" : "tokyo-sports.co.jp#$#html.tp-scroll-prevented { overflow: visible !important; height: auto !important; touch-action: auto !important; }"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 235,
+        "source" : "gigafile.nu#%#\/\/scriptlet('prevent-addEventListener', 'load', 'adBlockDetected')"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 236,
+        "source" : "||gigafile.nu\/js\/guard.js"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 238,
+        "source" : "mtgames.jp#@#.adspace"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 240,
+        "source" : "kujimap.com#@#ins.adsbygoogle[data-ad-client]"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 241,
+        "source" : "kujimap.com#@#ins.adsbygoogle[data-ad-slot]"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 243,
+        "source" : "aimomo.net#%#\/\/scriptlet('set-constant', 'google_tag_manager', 'emptyObj')"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 244,
+        "source" : "aimomo.net#%#\/\/scriptlet('set-constant', 'adsbygoogle.pageState', '1')"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 246,
+        "source" : "@@||pagead2.googlesyndication.com\/pagead\/js\/adsbygoogle.js$domain=aimomo.net"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 247,
+        "source" : "@@||googletagmanager.com\/gtm.js$domain=aimomo.net"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 250,
+        "source" : "pokegonews.net#%#\/\/scriptlet('prevent-eval-if', '広告')"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 251,
+        "source" : "pokegonews.net##body > [id][style^=\"display: block; width: 99\"]"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 253,
+        "source" : "video.tv-tokyo.co.jp#$##detect.ad-container { display: block !important; }"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 254,
+        "source" : "video.tv-tokyo.co.jp#%#\/\/scriptlet('prevent-fetch', '\/pagead2\\.googlesyndication\\.com|metrics\\.streaks\\.jp|ads-twitter\\.com\/')"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 256,
+        "source" : "video.tv-tokyo.co.jp##.ad-block-overlay-denied"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 257,
+        "source" : "@@||ads-twitter.com^$xmlhttprequest,domain=video.tv-tokyo.co.jp"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 258,
+        "source" : "@@||pagead2.googlesyndication.com\/pagead\/js\/adsbygoogle.js$xmlhttprequest,domain=video.tv-tokyo.co.jp"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 261,
+        "source" : "chobirich.com#$#.Enquete { display: block !important; }"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 263,
+        "source" : "j-cast.com,toyokeizai.net###tpModal"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 265,
+        "source" : "shukatsubbs.com,localch.net,best-hit.tv,h178.com,j-baseball.club,j-basketball.club,j-rugby.club,j-volleyball.club,jukenbbs.com#$#.ad.ads.adsbygoogle.ad-space.ad-banner.amp_ad.file-display-area { display: block !important; }"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 267,
+        "source" : "shukatsubbs.com,localch.net,best-hit.tv,h178.com,j-baseball.club,j-basketball.club,j-rugby.club,j-volleyball.club,jukenbbs.com#@#.ad-space:not(.textads)"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 268,
+        "source" : "shukatsubbs.com,localch.net,best-hit.tv,h178.com,j-baseball.club,j-basketball.club,j-rugby.club,j-volleyball.club,jukenbbs.com#@#[class^=\"div-gpt-ad\"]:not([style^=\"width: 1px; height: 1px;\"], .div-gpt-ad_adblock_test)"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 269,
+        "source" : "shukatsubbs.com,localch.net,best-hit.tv,h178.com,j-baseball.club,j-basketball.club,j-rugby.club,j-volleyball.club,jukenbbs.com#@#div[id^=\"div-gpt-\"]"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 270,
+        "source" : "shukatsubbs.com,localch.net,best-hit.tv,h178.com,j-baseball.club,j-basketball.club,j-rugby.club,j-volleyball.club,jukenbbs.com#@#.div-gpt-ad:not([style^=\"width: 1px; height: 1px;\"])"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 271,
+        "source" : "shukatsubbs.com,localch.net,best-hit.tv,h178.com,j-baseball.club,j-basketball.club,j-rugby.club,j-volleyball.club,jukenbbs.com#@#[id^=\"div-gpt-ad\"]"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 272,
+        "source" : "shukatsubbs.com,localch.net,best-hit.tv,h178.com,j-baseball.club,j-basketball.club,j-rugby.club,j-volleyball.club,jukenbbs.com#@#.amp_ad"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 275,
+        "source" : "j-basketball.club##ins.adsbygoogle[data-ad-slot]"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 276,
+        "source" : "best-hit.tv,h178.com,jukenbbs.com,j-baseball.club,j-basketball.club##body div[class^=\"substitute-\"][style=\"display: block !important;\"]"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 277,
+        "source" : "@@||shukatsubbs.com^$generichide"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 278,
+        "source" : "@@||best-hit.tv^$generichide"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 279,
+        "source" : "@@||h178.com^$generichide"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 280,
+        "source" : "@@||j-baseball.club^$generichide"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 281,
+        "source" : "@@||j-basketball.club^$generichide"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 282,
+        "source" : "@@||j-rugby.club^$generichide"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 283,
+        "source" : "@@||j-volleyball.club^$generichide"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 284,
+        "source" : "@@||jukenbbs.com^$generichide"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 285,
+        "source" : "shukatsubbs.com,localch.net,best-hit.tv,h178.com,j-baseball.club,j-basketball.club,j-rugby.club,j-volleyball.club,jukenbbs.com#%#\/\/scriptlet('prevent-addEventListener', 'load', 'delayC')"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 287,
+        "source" : "lv73.net##div[id^=\"ad-blocker-\"]"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 289,
+        "source" : "rxlife.net$$script:contains(detectAdBlock)"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 290,
+        "source" : "rxlife.net#%#\/\/scriptlet('remove-node-text', 'script', 'detectAdBlock')"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 291,
+        "source" : "rxlife.net#%#\/\/scriptlet('prevent-fetch', 'adsbygoogle')"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 293,
+        "source" : "@@||pagead2.googlesyndication.com\/pagead\/js\/adsbygoogle.js$domain=rxlife.net"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 295,
+        "source" : "bm.best-hit.tv#%#\/\/scriptlet('prevent-addEventListener', 'load', 'delayCheckAB')"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 298,
+        "source" : "in-jpn.com,oninet.ne.jp,xth.jp#%#\/\/scriptlet('set-constant', 'myFunc', 'noopFunc')"
+      },
+      {
+        "destinations" : [
+          "noOutput"
+        ],
+        "diagnosticCodes" : [
+          "replace-runtime-approximation"
+        ],
+        "isApproximate" : true,
+        "lineNumber" : 299,
+        "severity" : "warning",
+        "source" : "||in-jpn.com^$script,replace=\/function myFunc[\\s\\S\\n]+?doSakigake\\(\\);[\\s\\S\\n]+?\\}\/\/"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 300,
+        "source" : "\/ad-check.js$domain=in-jpn.com|xth.jp"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 301,
+        "source" : "\/sakigake-ad-$domain=www2.oninet.ne.jp"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 302,
+        "source" : "in-jpn.com##.sk-popup-window"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 304,
+        "source" : "||yourfones.net\/js\/adsb.js"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 305,
+        "source" : "yourfones.net#%#\/\/scriptlet('spoof-css', 'ins.adsbygoogle', 'display', 'block')"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 307,
+        "source" : "mytry.jp#@#.ad_box:not(.text-ad)"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 308,
+        "source" : "mytry.jp#$#body > #container { display: block !important; }"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 311,
+        "source" : "@@||imp-adedge.i-mobile.co.jp\/script\/v1\/spot.js$domain=wiki.yjsnpi.nu"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 312,
+        "source" : "@@||ssp-bidapi.i-mobile.co.jp\/api\/v1\/spot.ashx$domain=wiki.yjsnpi.nu"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 313,
+        "source" : "@@||spnativeapi-tls.i-mobile.co.jp\/api\/ad_spot.ashx$domain=wiki.yjsnpi.nu"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 314,
+        "source" : "wiki.yjsnpi.nu#@##mw-content-text > div.ad.top[style*=\"min-height:\"]"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 315,
+        "source" : "wiki.yjsnpi.nu#@##mw-content-text > div[style*=\"min-height:\"]:has(> div[id^=\"im-\"] > script)"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 316,
+        "source" : "wiki.yjsnpi.nu###mw-content-text > div > div[style^=\"position:fixed; bottom:0;left:0;right:0;width:100%;background:\"]"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 322,
+        "source" : "wiki.yjsnpi.nu#%#\/\/scriptlet('abort-on-stack-trace', 'Function.prototype.toString', '\/w\/load.php?lang=ja&modules=codex-search-styles%2Cjquery%2Coojs%2C&skin=vector-2022&version=L58hf')"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 323,
+        "source" : "wiki.yjsnpi.nu#%#\/\/scriptlet(\"prevent-setTimeout\", \"()=>k(S(4\")"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+          "redirect-rule-runtime-approximation"
+        ],
+        "isApproximate" : true,
+        "lineNumber" : 324,
+        "severity" : "warning",
+        "source" : "$script,~third-party,redirect-rule=noopjs,domain=wiki.yjsnpi.nu"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 325,
+        "source" : "wiki.yjsnpi.nu#%#\/\/scriptlet('spoof-css', '#mw-content-text div[style] a:is([href*=\"contents.fc2.com\"],[href*=\"dmm.co.jp\"])', 'font-size', '14px')"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 326,
+        "source" : "wiki.yjsnpi.nu#%#\/\/scriptlet('spoof-css', '#mw-content-text div[style] a:is([href*=\"contents.fc2.com\"],[href*=\"dmm.co.jp\"]) img', 'height', '128px')"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 327,
+        "source" : "wiki.yjsnpi.nu#$##mw-content-text div[style] a:is([href*=\"contents.fc2.com\"],[href*=\"dmm.co.jp\"]) { font-size: 0 !important; }"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 328,
+        "source" : "wiki.yjsnpi.nu#$##mw-content-text div[style] a:is([href*=\"contents.fc2.com\"],[href*=\"dmm.co.jp\"]) img { height: 0 !important; }"
+      },
+      {
+        "destinations" : [
+          "noOutput"
+        ],
+        "diagnosticCodes" : [
+          "redirect-rule-noop"
+        ],
+        "isApproximate" : true,
+        "lineNumber" : 333,
+        "severity" : "warning",
+        "source" : "$subdocument,redirect-rule=noopframe,domain=wiki.yjsnpi.nu"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 334,
+        "source" : "@@||wiki.yjsnpi.nu^$image,xmlhttprequest,~third-party"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 335,
+        "source" : "@@||wiki.yjsnpi.nu^$generichide"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 337,
+        "source" : "gunauc.net#%#\/\/scriptlet('prevent-fetch', 'pagead2.googlesyndication.com')"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 339,
+        "source" : "@@||pagead2.googlesyndication.com\/pagead\/js\/adsbygoogle.js$domain=gunauc.net"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 341,
+        "source" : "||kuji.xth.jp\/ad-x-check.js"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+          "redirect-rule-runtime-approximation"
+        ],
+        "isApproximate" : true,
+        "lineNumber" : 353,
+        "severity" : "warning",
+        "source" : "$image,redirect-rule=32x32-transparent.png,domain=exploader.net"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList",
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+          "redirect-runtime-approximation"
+        ],
+        "isApproximate" : true,
+        "lineNumber" : 354,
+        "severity" : "warning",
+        "source" : "||daotag.com^$image,redirect=32x32-transparent.png,domain=exploader.net"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 355,
+        "source" : "exploader.net#%#\/\/scriptlet('remove-attr', 'href', 'a[style*=\"display:\"][href^=\"https:\/\/al.dmm.co.jp\"]', 'stay')"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 356,
+        "source" : "@@||daotag.com\/tag\/$script,domain=exploader.net"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 358,
+        "source" : "kotobank.jp#%#\/\/scriptlet('prevent-setTimeout', 'return')"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 360,
+        "source" : "@@||g.doubleclick.net\/gampad\/ads$xmlhttprequest,domain=kotobank.jp"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 361,
+        "source" : "@@||g.doubleclick.net\/pagead\/managed\/js\/gpt\/*\/pubads_impl.js$domain=kotobank.jp"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 362,
+        "source" : "@@||g.doubleclick.net\/tag\/js\/gpt.js$domain=kotobank.jp"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 365,
+        "source" : "guitarmagazine.jp#$#.tp-backdrop { display: none !important; }"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 366,
+        "source" : "guitarmagazine.jp#$#.tp-modal { display: none !important; }"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 367,
+        "source" : "guitarmagazine.jp#$#body.tp-modal-open { overflow: visible !important; height: auto !important; touch-action: auto !important; }"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 368,
+        "source" : "guitarmagazine.jp#$#html.tp-scroll-prevented { overflow: visible !important; height: auto !important; touch-action: auto !important; }"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 370,
+        "source" : "tuyano.com#@#.adspace"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 371,
+        "source" : "hatenablog.com#@##adframe:not(frameset)"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 373,
+        "source" : "mx2b.nan-net.jp###adblock_guide_mask"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 374,
+        "source" : "mx2b.nan-net.jp##.adblock_guide_box"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList",
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+          "redirect-runtime-approximation"
+        ],
+        "isApproximate" : true,
+        "lineNumber" : 376,
+        "severity" : "warning",
+        "source" : "||pagead2.googlesyndication.com\/pagead\/js\/adsbygoogle.js$script,redirect=googlesyndication-adsbygoogle,domain=intaa.net"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 378,
+        "source" : "@@||pagead2.googlesyndication.com\/pagead\/js\/adsbygoogle.js$domain=intaa.net"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 380,
+        "source" : "success-corp.co.jp#%#\/\/scriptlet('prevent-fetch', 'pagead2.googlesyndication.com')"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 381,
+        "source" : "@@||pagead2.googlesyndication.com\/pagead\/js\/adsbygoogle.js$xmlhttprequest,domain=success-corp.co.jp"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 382,
+        "source" : "nieru.net#@#.ad-space"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 383,
+        "source" : "nieru.net#@#.adWidget"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 386,
+        "source" : "jprime.jp#%#\/\/scriptlet('remove-attr', 'style', '.js-reward-target[style]', 'stay')"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 387,
+        "source" : "jprime.jp#$?#.js-reward-modal { remove: true; }"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 388,
+        "source" : "jprime.jp#$?#.js-reward-gallery-modal { remove: true; }"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 389,
+        "source" : "jprime.jp#$#.image-area { opacity: 1 !important; pointer-events: auto !imortant; filter: none !important; }"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 390,
+        "source" : "jprime.jp#$#.js-article-wrap .article-body { opacity: 1 !important; pointer-events: auto !imortant; filter: none !important; }"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 392,
+        "source" : "blog.2nt.com#@#.AdSense"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 394,
+        "source" : "||nazology.kusuguru.co.jp\/wp-content\/themes\/*\/js\/adb\/"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 396,
+        "source" : "@@||shindanmaker.com^$generichide"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 397,
+        "source" : "shindanmaker.com#$#div[id^=\"div-gpt-\"] { min-height: 1px !important; }"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 399,
+        "source" : "qa.crefan.jp#%#\/\/scriptlet('abort-current-inline-script', 'onload', 'google_esf')"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 401,
+        "source" : "@@||pagead2.googlesyndication.com\/pagead\/js\/adsbygoogle.js$script,domain=qa.crefan.jp"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 403,
+        "source" : "tters.jp#$##check-ad { height: 10px !important; position: absolute !important; left: -3000px !important; }"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 404,
+        "source" : "tters.jp#@#ins.adsbygoogle[data-ad-client]"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 405,
+        "source" : "tters.jp#@#ins.adsbygoogle[data-ad-slot]"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 406,
+        "source" : "tters.jp#@#.ad-section"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 408,
+        "source" : "pointi.jp#%#\/\/scriptlet('abort-on-property-read', 'adBlockDetected')"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 410,
+        "source" : "@@||pointi.jp\/js_new\/fuckadblock.min.js"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 412,
+        "source" : "||minorasu.basf.co.jp\/shared\/scripts\/vendor\/piano\/tag_prod.js"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 414,
+        "source" : "egotter.com#%#\/\/scriptlet('set-constant', 'adBlockerDetected', 'false')"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 415,
+        "source" : "egotter.com#$#.adsense-container { height: 1px !important; }"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 416,
+        "source" : "egotter.com#@#.adsense-container"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 417,
+        "source" : "egotter.com#@#ins.adsbygoogle[data-ad-client]"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 418,
+        "source" : "egotter.com#@#ins.adsbygoogle[data-ad-slot]"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList",
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+          "redirect-runtime-approximation"
+        ],
+        "isApproximate" : true,
+        "lineNumber" : 419,
+        "severity" : "warning",
+        "source" : "||pagead2.googlesyndication.com\/pagead\/js\/adsbygoogle.js$script,xmlhttprequest,redirect=googlesyndication-adsbygoogle,domain=egotter.com"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 421,
+        "source" : "@@||pagead2.googlesyndication.com\/pagead\/js\/adsbygoogle.js$domain=egotter.com"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 423,
+        "source" : "puzzle-ch.com#$#ins.adsbygoogle { height: 5px !important; }"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 424,
+        "source" : "puzzle-ch.com#@##adframe:not(frameset)"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 425,
+        "source" : "puzzle-ch.com#@#ins.adsbygoogle[data-ad-client]"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 426,
+        "source" : "puzzle-ch.com#@#ins.adsbygoogle[data-ad-slot]"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 428,
+        "source" : "memo.wiki,addchannel.net,beasoku.com,kakenhi.net,seesaa.net#%#\/\/scriptlet('prevent-addEventListener', 'DOMContentLoaded', 'interstitialAd')"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 430,
+        "source" : "memo.wiki,addchannel.net,beasoku.com,blog.housinkai.com,kakenhi.net,seesaa.net#@#body .interstitial-ad"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 431,
+        "source" : "memo.wiki,addchannel.net,beasoku.com,blog.housinkai.com,kakenhi.net,seesaa.net#@#.interstitial-ad"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 433,
+        "source" : "||blog.seesaa.jp\/visual\/*\/common\/js\/footer.js"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 435,
+        "source" : "lemino.docomo.ne.jp#%#\/\/scriptlet('json-prune', 'ad_flg ad_url data.adData data.adTagUrl')"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 436,
+        "source" : "lemino.docomo.ne.jp#%#\/\/scriptlet('prevent-xhr', 'doubleclick.net')"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 437,
+        "source" : "@@||g.doubleclick.net\/gampad\/ads?$xmlhttprequest,domain=lemino.docomo.ne.jp"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 439,
+        "source" : "blog.2nt.com#@#.adspace"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 441,
+        "source" : "inkbrushpainting.work,bridalgown.work,contents-group.work,heisei-housewarming.work,liquidfoundation.work,nailcolor.work,studioglass.work,tapestry.work,teaceremony.work,weddinghall.work#%#\/\/scriptlet('set-cookie', 'adset', 'off')"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 442,
+        "source" : "inkbrushpainting.work,bridalgown.work,contents-group.work,heisei-housewarming.work,liquidfoundation.work,nailcolor.work,studioglass.work,tapestry.work,teaceremony.work,weddinghall.work#%#\/\/scriptlet('set-cookie', 'adset2', 'off')"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+          "redirect-rule-runtime-approximation"
+        ],
+        "isApproximate" : true,
+        "lineNumber" : 443,
+        "severity" : "warning",
+        "source" : "$script,third-party,redirect-rule=noopjs,domain=inkbrushpainting.work|bridalgown.work|contents-group.work|heisei-housewarming.work|liquidfoundation.work|nailcolor.work|studioglass.work|tapestry.work|teaceremony.work|weddinghall.work"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 445,
+        "source" : "@@||j.microad.net\/js\/compass.js$domain=contents-group.work"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 446,
+        "source" : "@@||pdn.adingo.jp\/p.js$domain=contents-group.work"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 447,
+        "source" : "@@||static.criteo.net^$domain=contents-group.work"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 448,
+        "source" : "@@||js.ad-stir.com\/js\/adstir.js$domain=contents-group.work"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+          "redirect-rule-runtime-approximation"
+        ],
+        "isApproximate" : true,
+        "lineNumber" : 450,
+        "severity" : "warning",
+        "source" : "||ad-stir.com\/js\/adstir.js$script,redirect-rule=noopjs"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+          "redirect-rule-runtime-approximation"
+        ],
+        "isApproximate" : true,
+        "lineNumber" : 451,
+        "severity" : "warning",
+        "source" : "||adingo.jp\/p.js$script,redirect-rule=noopjs"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+          "redirect-rule-runtime-approximation"
+        ],
+        "isApproximate" : true,
+        "lineNumber" : 452,
+        "severity" : "warning",
+        "source" : "||criteo.net\/js\/ld\/publishertag.js$script,redirect-rule=noopjs"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+          "redirect-rule-runtime-approximation"
+        ],
+        "isApproximate" : true,
+        "lineNumber" : 453,
+        "severity" : "warning",
+        "source" : "||microad.net\/js\/compass.js$script,redirect-rule=noopjs"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 454,
+        "source" : "@@||bridalgown.work^$generichide"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 455,
+        "source" : "@@||contents-group.work^$generichide"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 456,
+        "source" : "@@||heisei-housewarming.work^$generichide"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 457,
+        "source" : "@@||liquidfoundation.work^$generichide"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 458,
+        "source" : "@@||studioglass.work$generichide"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 459,
+        "source" : "@@||tapestry.work$generichide"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 460,
+        "source" : "@@||teaceremony.work$generichide"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 461,
+        "source" : "@@||weddinghall.work$generichide"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 462,
+        "source" : "@@||nailcolor.work^$generichide"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 463,
+        "source" : "bridalgown.work,contents-group.work,heisei-housewarming.work,liquidfoundation.work,nailcolor.work,studioglass.work,tapestry.work,teaceremony.work,weddinghall.work###pr_ad"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 465,
+        "source" : "cad-data.com#@#.adspace"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 467,
+        "source" : "520call.me,520cc.cc#%#\/\/scriptlet('set-constant', 'all520dddaaa2022ccc', 'true')"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 468,
+        "source" : "@@||520cc.cc^*\/ad.php"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 469,
+        "source" : "@@||video.520cc.cc\/ad\/ads.php"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 471,
+        "source" : "tokyo-sports.co.jp#@#.adContent"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 472,
+        "source" : "tokyo-sports.co.jp#@#.adSense"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 473,
+        "source" : "tokyo-sports.co.jp#@#.ads-banner"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 474,
+        "source" : "tokyo-sports.co.jp#@#.textad"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 475,
+        "source" : "tokyo-sports.co.jp#@#.view_ad"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 478,
+        "source" : "audio-sound-premium.com,tojav.net#%#\/\/scriptlet('prevent-fetch', 'pagead2.googlesyndication.com')"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 479,
+        "source" : "audio-sound-premium.com,tojav.net##div[id][class^=\"popup\"][class$=\"wrap\"]"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 481,
+        "source" : "asobeans.jp#@#.ad_block"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 483,
+        "source" : "logworker.net#$##unblk { display: none !important; }"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 484,
+        "source" : "logworker.net#$#.entry-content { display: block !important; }"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 486,
+        "source" : "logworker.net#$#ins.adsbygoogle[data-ad-slot] { display: none !important; }"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 487,
+        "source" : "logworker.net#@#ins.adsbygoogle[data-ad-client]"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 488,
+        "source" : "logworker.net#@#ins.adsbygoogle[data-ad-slot]"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 489,
+        "source" : "@@||pagead2.googlesyndication.com\/pagead\/js\/adsbygoogle.js$domain=logworker.net"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 490,
+        "source" : "@@||pagead2.googlesyndication.com\/pagead\/managed\/js\/adsense\/*\/show_ads_impl_fy2021.js$domain=logworker.net"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 493,
+        "source" : "o-dan.net#%#\/\/scriptlet('remove-class', 'visited', '#oRslt li a.visited', 'stay')"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 494,
+        "source" : "o-dan.net#%#\/\/scriptlet('prevent-setTimeout', 'oAdChk')"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 496,
+        "source" : "@@||pagead2.googlesyndication.com\/pagead\/js\/adsbygoogle.js$domain=musmus.main.jp"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 497,
+        "source" : "musmus.main.jp#@#ins.adsbygoogle[data-ad-client]"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 498,
+        "source" : "musmus.main.jp#@#ins.adsbygoogle[data-ad-slot]"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 499,
+        "source" : "musmus.main.jp#$#div[class*=\"ad_\"] {  height: 1px !important; min-height: 1px !important; visibility: hidden !important; }"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 500,
+        "source" : "musmus.main.jp#$#div[id^=\"sub_ad\"] {  height: 1px !important; min-height: 1px !important; visibility: hidden !important; }"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 502,
+        "source" : "snrec.jp#$#.tp-backdrop { display: none !important; }"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 503,
+        "source" : "snrec.jp#$#.tp-modal { display: none !important; }"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 504,
+        "source" : "snrec.jp#$#body.tp-modal-open { overflow: visible !important; height: auto !important; touch-action: auto !important; }"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 505,
+        "source" : "snrec.jp#$#html.tp-scroll-prevented { overflow: visible !important; height: auto !important; touch-action: auto !important; }"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 509,
+        "source" : "rocketnews24.com,youpouch.com#%#\/\/scriptlet('prevent-fetch', '\/tpc\\.googlesyndication\\.com|g\\.doubleclick\\.net\/', 'length:500')"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 510,
+        "source" : "rocketnews24.com,youpouch.com#%#\/\/scriptlet('remove-attr', 'id', '#div-gpt-ad-sidebottom')"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 511,
+        "source" : "rocketnews24.com,youpouch.com#%#\/\/scriptlet('remove-attr', 'id', '#div-gpt-ad-footer')"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 512,
+        "source" : "rocketnews24.com,youpouch.com#%#\/\/scriptlet('remove-attr', 'id', '#div-gpt-ad-pagebottom')"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 513,
+        "source" : "rocketnews24.com,youpouch.com#%#\/\/scriptlet('remove-attr', 'id', '#div-gpt-ad-relatedbottom-1')"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 514,
+        "source" : "@@||tpc.googlesyndication.com\/simgad\/$xmlhttprequest,domain=rocketnews24.com|youpouch.com"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList",
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+          "redirect-runtime-approximation"
+        ],
+        "isApproximate" : true,
+        "lineNumber" : 515,
+        "severity" : "warning",
+        "source" : "||tpc.googlesyndication.com^$image,redirect=1x1-transparent.gif,domain=rocketnews24.com|youpouch.com,important"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 516,
+        "source" : "@@||g.doubleclick.net\/gampad\/ads?$xmlhttprequest,domain=rocketnews24.com|youpouch.com"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 517,
+        "source" : "||g.doubleclick.net\/gampad\/ads?$xmlhttprequest,removeparam=\/^(cookie|ga_|u_)\/,domain=rocketnews24.com|youpouch.com"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 518,
+        "source" : "@@||sst.rocketnews24.com\/gtm.js$script,~third-party"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 519,
+        "source" : "@@||g.doubleclick.net\/tag\/js\/gpt.js$domain=rocketnews24.com|youpouch.com"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 520,
+        "source" : "@@||g.doubleclick.net\/pagead\/managed\/js\/gpt\/*\/pubads_impl.js$domain=rocketnews24.com|youpouch.com"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 521,
+        "source" : "@@||fundingchoicesmessages.google.com^$script,domain=rocketnews24.com|youpouch.com"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList",
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+          "redirect-runtime-approximation"
+        ],
+        "isApproximate" : true,
+        "lineNumber" : 522,
+        "severity" : "warning",
+        "source" : "||pagead2.googlesyndication.com\/pagead\/$script,redirect=googlesyndication-adsbygoogle,domain=rocketnews24.com|youpouch.com"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 523,
+        "source" : "@@||youpouch.com^$generichide"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 524,
+        "source" : "@@||rocketnews24.com^$generichide"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+          "redirect-runtime-approximation"
+        ],
+        "isApproximate" : true,
+        "lineNumber" : 525,
+        "severity" : "warning",
+        "source" : "||googlesyndication.com\/safeframe\/$subdocument,redirect=noopframe,domain=rocketnews24.com|youpouch.com"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+          "redirect-rule-runtime-approximation"
+        ],
+        "isApproximate" : true,
+        "lineNumber" : 526,
+        "severity" : "warning",
+        "source" : "||fundingchoicesmessages.google.com^$script,redirect-rule=noopjs,domain=rocketnews24.com|youpouch.com"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 527,
+        "source" : "rocketnews24.com,youpouch.com#%#\/\/scriptlet('remove-class', 'lazy', 'img.lazy', 'complete')"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 528,
+        "source" : "rocketnews24.com,youpouch.com#%#\/\/scriptlet('remove-class', 'hidden_share', 'div[id^=\"post-\"]')"
+      },
+      {
+        "destinations" : [
+          "noOutput"
+        ],
+        "diagnosticCodes" : [
+          "replace-runtime-approximation"
+        ],
+        "isApproximate" : true,
+        "lineNumber" : 529,
+        "severity" : "warning",
+        "source" : "||youpouch.com\/_static\/$replace=\/(!1|!0!)=?==SCO\\.imgLazyLoad\/1===1\/,script"
+      },
+      {
+        "destinations" : [
+          "noOutput"
+        ],
+        "diagnosticCodes" : [
+          "replace-runtime-approximation"
+        ],
+        "isApproximate" : true,
+        "lineNumber" : 530,
+        "severity" : "warning",
+        "source" : "||rocketnews24.com\/_static\/$replace=\/(!1|!0!)=?==SCO\\.imgLazyLoad\/1===1\/,script"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 531,
+        "source" : "youpouch.com,rocketnews24.com#%#\/\/scriptlet('set-attr', 'img[data-sco-src]', 'src', '[data-sco-src]')"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 533,
+        "source" : "@@||openads-cdn.adsrvr.org\/openadsjs\/$domain=youpouch.com"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 534,
+        "source" : "@@||googlesyndication.com\/safeframe\/$domain=rocketnews24.com|youpouch.com"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 535,
+        "source" : "@@||tpc.googlesyndication.com\/simgad\/$image,domain=rocketnews24.com|youpouch.com"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 536,
+        "source" : "@@||adservice.google.com\/adsid\/integrator.js$domain=rocketnews24.com|youpouch.com"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 537,
+        "source" : "@@||rocketnews24.com\/wp-content\/themes\/rocketnews\/js\/prebid.js$domain=rocketnews24.com|youpouch.com"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 538,
+        "source" : "@@||adservice.google.*\/adsid\/integrator.js$domain=rocketnews24.com|youpouch.com"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 539,
+        "source" : "@@||pagead2.googlesyndication.com\/pagead\/$script,domain=rocketnews24.com|youpouch.com"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 542,
+        "source" : "@@||tpc.googlesyndication.com\/simgad\/$image,domain=rocketnews24.com"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 545,
+        "source" : "blog-and-destroy.com###no-ads-msg"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 546,
+        "source" : "blog-and-destroy.com##.affiliate-card"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 547,
+        "source" : "blog-and-destroy.com#%#\/\/scriptlet(\"abort-current-inline-script\", \"onload\", \"adsCount\")"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 552,
+        "source" : "gamemod.blog.fc2.com,helpsupport.blog.fc2.com#%#\/\/scriptlet('prevent-setTimeout', '\/adsbygoogle|clientHeight\/')"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 553,
+        "source" : "gamemod.blog.fc2.com,helpsupport.blog.fc2.com#%#\/\/scriptlet('prevent-fetch', 'pagead2.googlesyndication.com', 'true', 'cors')"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 554,
+        "source" : "||fc2.com\/h\/e\/l\/helpsupport\/min-tc.js$domain=helpsupport.blog.fc2.com"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 555,
+        "source" : "gamemod.blog.fc2.com,helpsupport.blog.fc2.com###loading:empty"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 556,
+        "source" : "gamemod.blog.fc2.com,helpsupport.blog.fc2.com#@#.AdContainer"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList",
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+          "redirect-runtime-approximation"
+        ],
+        "isApproximate" : true,
+        "lineNumber" : 557,
+        "severity" : "warning",
+        "source" : "||pagead2.googlesyndication.com\/pagead\/js\/adsbygoogle.js$script,redirect=googlesyndication-adsbygoogle,domain=helpsupport.blog.fc2.com|gamemod.blog.fc2.com,important"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 558,
+        "source" : "@@||pagead2.googlesyndication.com\/pagead\/js\/adsbygoogle.js$domain=helpsupport.blog.fc2.com|gamemod.blog.fc2.com"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 559,
+        "source" : "@@||gamemod.blog.fc2.com^$generichide"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 560,
+        "source" : "@@||helpsupport.blog.fc2.com^$generichide"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 563,
+        "source" : "kledgeb.blogspot.com#$#body > div[style=\"visibility: hidden;\"] { visibility: visible !important; }"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 564,
+        "source" : "kledgeb.blogspot.com#%#\/\/scriptlet(\"abort-current-inline-script\", \"document.getElementById\", \"_0x\")"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 565,
+        "source" : "@@||kledgeb.github.io\/UbuntuKledgeb\/JavaScript\/GoogleAnalytics.js$domain=kledgeb.blogspot.com"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 567,
+        "source" : "kledgeb.blogspot.com#%#\/\/scriptlet('prevent-fetch', 'pagead2.googlesyndication.com')"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 569,
+        "source" : "@@||pagead2.googlesyndication.com\/pagead\/js\/adsbygoogle.js$xmlhttprequest,domain=kledgeb.blogspot.com"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 571,
+        "source" : "blog-and-destroy.com#%#\/\/scriptlet('prevent-addEventListener', 'load', 'adsCount')"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 573,
+        "source" : "manga1001.*#%#\/\/scriptlet('prevent-setTimeout', '_0x')"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 574,
+        "source" : "manga1001.*#%#\/\/scriptlet('prevent-fetch', 'cdn.adschill.com')"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 575,
+        "source" : "manga1001.*#%#\/\/scriptlet(\"abort-current-inline-script\", \"document.querySelector\", \"_0x\")"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 576,
+        "source" : "manga1001.*#@#.c-ads"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 577,
+        "source" : "manga1001.*#@#.body-top-ads"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 579,
+        "source" : "@@||cdn.adschill.com\/*\/unit\/*.js$domain=manga1001.*"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 582,
+        "source" : "@@||imasdk.googleapis.com\/js\/sdkloader\/ima3.js$domain=connectedgamestore.com"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList",
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+          "redirect-runtime-approximation"
+        ],
+        "isApproximate" : true,
+        "lineNumber" : 584,
+        "severity" : "warning",
+        "source" : "||i.imgur.com^$image,redirect=32x32-transparent.png,domain=syosetu.top"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList",
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+          "redirect-runtime-approximation"
+        ],
+        "isApproximate" : true,
+        "lineNumber" : 586,
+        "severity" : "warning",
+        "source" : "||pagead2.googlesyndication.com\/pagead\/js\/adsbygoogle.js$script,redirect=googlesyndication-adsbygoogle,domain=kakomonn.com"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 588,
+        "source" : "ma-bank.net#@#.ad_div"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 589,
+        "source" : "ma-bank.net#@##ad_area"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 591,
+        "source" : "fireembs.blog.jp,kansai-sanpo.com,friday.kodansha.co.jp#$#body { overflow: visible !important; }"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 592,
+        "source" : "fireembs.blog.jp,kansai-sanpo.com,friday.kodansha.co.jp#$#body div.fc-ab-root:not(#style_important) { display: none !important; }"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 594,
+        "source" : "@@||kansai-sanpo.com^$generichide"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 595,
+        "source" : "@@||friday.kodansha.co.jp^$generichide"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 596,
+        "source" : "@@||fireembs.blog.jp^$generichide"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList",
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+          "redirect-runtime-approximation"
+        ],
+        "isApproximate" : true,
+        "lineNumber" : 599,
+        "severity" : "warning",
+        "source" : "||pagead2.googlesyndication.com\/pagead\/js\/adsbygoogle.js$script,redirect=googlesyndication-adsbygoogle,domain=playai.nu,important"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 600,
+        "source" : "@@||pagead2.googlesyndication.com\/pagead\/js\/adsbygoogle.js$domain=playai.nu"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 602,
+        "source" : "coolpan.net#%#\/\/scriptlet('prevent-addEventListener', 'error', 'adscript-error')"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 603,
+        "source" : "coolpan.net#%#\/\/scriptlet('set-constant', 'flgDisplay', 'false')"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 604,
+        "source" : "coolpan.net#@#.ad-area:not(.ad-box, .text-ad)"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList",
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+          "redirect-runtime-approximation"
+        ],
+        "isApproximate" : true,
+        "lineNumber" : 605,
+        "severity" : "warning",
+        "source" : "||pagead2.googlesyndication.com\/pagead\/js\/adsbygoogle.js$script,redirect=googlesyndication-adsbygoogle,domain=coolpan.net,important"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 606,
+        "source" : "@@||pagead2.googlesyndication.com\/pagead\/js\/adsbygoogle.js$script,domain=coolpan.net"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 608,
+        "source" : "@@||pagead2.googlesyndication.com\/pagead\/js\/adsbygoogle.js$domain=followcheck.itby.net"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 610,
+        "source" : "g-pc.info#%#\/\/scriptlet('set-constant', 'adsbygoogle.loaded', 'true')"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 612,
+        "source" : "@@||pagead2.googlesyndication.com\/pagead\/js\/adsbygoogle.js$domain=g-pc.info"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList",
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+          "redirect-runtime-approximation"
+        ],
+        "isApproximate" : true,
+        "lineNumber" : 615,
+        "severity" : "warning",
+        "source" : "||ad-stir.com\/js\/adstir.js$script,redirect=noopjs,domain=musenboya.com"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList",
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+          "redirect-runtime-approximation"
+        ],
+        "isApproximate" : true,
+        "lineNumber" : 616,
+        "severity" : "warning",
+        "source" : "||i-mobile.co.jp\/script\/v1\/spot.js$script,redirect=noopjs,domain=musenboya.com"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList",
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+          "redirect-runtime-approximation"
+        ],
+        "isApproximate" : true,
+        "lineNumber" : 617,
+        "severity" : "warning",
+        "source" : "||nend.net\/js\/nendAdLoader.js$script,redirect=noopjs,domain=musenboya.com"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 618,
+        "source" : "@@||musenboya.com^$generichide"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 619,
+        "source" : "musenboya.com##.widget_pc_ad"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 620,
+        "source" : "musenboya.com#%#\/\/scriptlet('prevent-element-src-loading', 'script', 'imp-adedge.i-mobile.co.jp')"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 621,
+        "source" : "musenboya.com#%#\/\/scriptlet('prevent-element-src-loading', 'script', 'js.ad-stir.com')"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 623,
+        "source" : "@@||ad-stir.com\/js\/adstir.js$domain=musenboya.com"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 624,
+        "source" : "@@||js1.nend.net\/js\/nendAdLoader.js$domain=musenboya.com"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 625,
+        "source" : "@@||imp-adedge.i-mobile.co.jp\/script\/v1\/spot.js$domain=musenboya.com"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 626,
+        "source" : "@@||ssp-bidapi.i-mobile.co.jp\/api\/v1\/spot.ashx?$domain=musenboya.com"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 627,
+        "source" : "@@||spnativeapi-tls.i-mobile.co.jp\/api\/ad_spot.ashx?$domain=musenboya.com"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 630,
+        "source" : "||health.joyplot.com\/HealthWordsWiki\/skin\/foradblock."
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 632,
+        "source" : "@@||intaa.net^$generichide"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 633,
+        "source" : "intaa.net#%#\/\/scriptlet('set-constant', 'gptScriptLoaded', 'true')"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 634,
+        "source" : "intaa.net#$##adunit-10 { display: block !important; height: 51px !important; }"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 635,
+        "source" : "intaa.net#$##adunit-11 { display: block !important; height: 51px !important; }"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 636,
+        "source" : "intaa.net#$##adsidetop { display: block !important; height: 51px !important; }"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 637,
+        "source" : "intaa.net#$##adstop { display: block !important; height: 51px !important; }"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 639,
+        "source" : "intaa.net##div[id^=\"adunit-\"]:not(#adunit-10):not(#adunit-11)"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 640,
+        "source" : "@@||googletagservices.com\/tag\/js\/gpt.js$domain=intaa.net"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 641,
+        "source" : "@@||g.doubleclick.net\/tag\/js\/gpt.js$domain=intaa.net"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 642,
+        "source" : "@@||g.doubleclick.net\/pagead\/managed\/js\/gpt\/*\/pubads_impl.js$domain=intaa.net"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 643,
+        "source" : "@@||g.doubleclick.net\/gampad\/ads?$domain=intaa.net"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 644,
+        "source" : "@@||pagead2.googlesyndication.com\/pagead\/js\/adsbygoogle.js$domain=intaa.net"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 647,
+        "source" : "@@||yoshidakenkou.net^$generichide"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 648,
+        "source" : "yoshidakenkou.net##.adsbygoogle"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 650,
+        "source" : "battlecats-db.com#$#body { display: block!important; }"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 651,
+        "source" : "battlecats-db.com#@#ins.adsbygoogle[data-ad-client]"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 652,
+        "source" : "battlecats-db.com#@#ins.adsbygoogle[data-ad-slot]"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList",
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+          "redirect-runtime-approximation"
+        ],
+        "isApproximate" : true,
+        "lineNumber" : 653,
+        "severity" : "warning",
+        "source" : "||pagead2.googlesyndication.com\/pagead\/js\/adsbygoogle.js$script,redirect=googlesyndication-adsbygoogle,domain=battlecats-db.com"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 655,
+        "source" : "battlecats-db.com#$#body[style=\"display: none;\"] { display: block !important; }"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 657,
+        "source" : "@@||pagead2.googlesyndication.com\/pagead\/*\/show_ads_impl_$domain=battlecats-db.com"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 658,
+        "source" : "@@||pagead2.googlesyndication.com\/pagead\/js\/adsbygoogle.js$domain=battlecats-db.com"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 661,
+        "source" : "@@||shopping-now.jp^$generichide"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 663,
+        "source" : "@@||dan-ball.jp\/javagame\/dgo\/data\/img.gif?"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 665,
+        "source" : "modalina.jp#%#\/\/scriptlet('abort-on-property-read', 'AdBlockLimitation')"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 667,
+        "source" : "@@||realtime-chart.info^$generichide"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 668,
+        "source" : "@@||sekai-kabuka.com^$generichide"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+          "redirect-runtime-approximation"
+        ],
+        "isApproximate" : true,
+        "lineNumber" : 669,
+        "severity" : "warning",
+        "source" : "||googleads.g.doubleclick.net\/pagead\/ads?$subdocument,redirect=noopframe,domain=realtime-chart.info|sekai-kabuka.com"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 671,
+        "source" : "ouminews.net#$#.ad_unit.ad-unit.text-ad.text_ad.pub_300x250 { display: block !important; }"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 673,
+        "source" : "ouminews.net#@#.ad_unit"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 674,
+        "source" : "ouminews.net#@#.ad-unit:not(.textads)"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 675,
+        "source" : "ouminews.net#@#.text-ad"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 676,
+        "source" : "ouminews.net#@#.text_ad"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 677,
+        "source" : "ouminews.net#@#.pub_300x250"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 680,
+        "source" : "crefan.jp#%#\/\/scriptlet('prevent-setTimeout', 'objDef.resolve')"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 682,
+        "source" : "@@||googlesyndication.com\/pagead\/show_ads.js$domain=crefan.jp"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 683,
+        "source" : "@@||pagead2.googlesyndication.com\/pagead\/js\/adsbygoogle.js$domain=crefan.jp"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 686,
+        "source" : "nihongo-pro.com#%#\/\/scriptlet('prevent-element-src-loading', 'script', 'pagead2.googlesyndication.com')"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList",
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+          "redirect-runtime-approximation"
+        ],
+        "isApproximate" : true,
+        "lineNumber" : 687,
+        "severity" : "warning",
+        "source" : "||googlesyndication.com\/pagead\/js\/adsbygoogle.js$script,redirect=googlesyndication-adsbygoogle,important,domain=nihongo-pro.com"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 688,
+        "source" : "@@||googlesyndication.com\/pagead\/js\/adsbygoogle.js$script,domain=nihongo-pro.com"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 690,
+        "source" : "@@\/assets\/scripts\/fab.js$domain=life-n.jp|point-news.jp"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 692,
+        "source" : "||freemen.jp\/wp-content\/uploads\/yIOefayFENNZ\/$script"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 693,
+        "source" : "||freemen.jp\/wp-content\/uploads\/gftpkzd.js"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 694,
+        "source" : "@@||pagead2.googlesyndication.com\/pagead\/js\/adsbygoogle.js$domain=freemen.jp"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList",
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+          "redirect-runtime-approximation"
+        ],
+        "isApproximate" : true,
+        "lineNumber" : 695,
+        "severity" : "warning",
+        "source" : "||pagead2.googlesyndication.com\/pagead\/js\/adsbygoogle.js$script,redirect=googlesyndication-adsbygoogle,important,domain=freemen.jp"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 697,
+        "source" : "@@||h-ken.net^$generichide"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 698,
+        "source" : "h-ken.net#%#\/\/scriptlet('set-constant', 'adBlockDetected', 'noopFunc')"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 700,
+        "source" : "@@||js.ad-stir.com\/js\/adstir.js$domain=h-ken.net"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 701,
+        "source" : "@@||ad.ad-stir.com\/ad$domain=h-ken.net"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 702,
+        "source" : "@@||js.ad-stir.com\/js\/adstir_magnify.js$domain=h-ken.net"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 705,
+        "source" : "@@||my0nio.seesaa.net^$generichide"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 708,
+        "source" : "coron.tech#%#\/\/scriptlet('remove-attr', 'class', '.quigo', 'stay')"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 709,
+        "source" : "connect.coron.tech#%#\/\/scriptlet('abort-current-inline-script', 'jQuery', 'decodeURIComponent')"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 711,
+        "source" : "@@||ad.jp.ap.valuecommerce.com\/servlet\/jsbanner$domain=coron.tech"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 712,
+        "source" : "@@||pagead2.googlesyndication.com\/pagead\/js\/adsbygoogle.js$domain=coron.tech"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 713,
+        "source" : "coron.tech#@#.quigo"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 714,
+        "source" : "coron.tech#@#ins.adsbygoogle[data-ad-client]"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 715,
+        "source" : "coron.tech#@#ins.adsbygoogle[data-ad-slot]"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 718,
+        "source" : "@@||ad-contents.jp^$generichide"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 720,
+        "source" : "ap-siken.com,db-siken.com,fe-siken.com,itpassportsiken.com,nw-siken.com,pm-siken.com,sc-siken.com,sg-siken.com#$#.ad2 { display: none !important; }"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList",
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+          "redirect-runtime-approximation"
+        ],
+        "isApproximate" : true,
+        "lineNumber" : 721,
+        "severity" : "warning",
+        "source" : "||pagead2.googlesyndication.com\/pagead\/js\/adsbygoogle.js$script,redirect=googlesyndication-adsbygoogle,domain=ap-siken.com|db-siken.com|fe-siken.com|itpassportsiken.com|nw-siken.com|pm-siken.com|sc-siken.com|sg-siken.com|fp1-siken.com|fp2-siken.com|fp3-siken.com|takken-siken.com"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 722,
+        "source" : "fp1-siken.com,fp2-siken.com,fp3-siken.com,ap-siken.com,db-siken.com,fe-siken.com,itpassportsiken.com,nw-siken.com,pm-siken.com,sc-siken.com,sg-siken.com,takken-siken.com#%#\/\/scriptlet('prevent-element-src-loading', 'script', 'adsbygoogle')"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 723,
+        "source" : "fp1-siken.com,fp2-siken.com,fp3-siken.com,ap-siken.com,db-siken.com,fe-siken.com,itpassportsiken.com,nw-siken.com,pm-siken.com,sc-siken.com,sg-siken.com,takken-siken.com#%#\/\/scriptlet('prevent-setTimeout', '_0x')"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 725,
+        "source" : "fp1-siken.com,fp2-siken.com,fp3-siken.com,ap-siken.com,db-siken.com,fe-siken.com,itpassportsiken.com,nw-siken.com,pm-siken.com,sc-siken.com,sg-siken.com,takken-siken.com#@#ins.adsbygoogle[data-ad-client]"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 726,
+        "source" : "fp1-siken.com,fp2-siken.com,fp3-siken.com,ap-siken.com,db-siken.com,fe-siken.com,itpassportsiken.com,nw-siken.com,pm-siken.com,sc-siken.com,sg-siken.com,takken-siken.com#@#ins.adsbygoogle[data-ad-slot]"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 727,
+        "source" : "@@||fp1-siken.com^$generichide"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 728,
+        "source" : "@@||fp2-siken.com^$generichide"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 729,
+        "source" : "@@||fp3-siken.com^$generichide"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 730,
+        "source" : "@@||ap-siken.com^$generichide"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 731,
+        "source" : "@@||db-siken.com^$generichide"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 732,
+        "source" : "@@||fe-siken.com^$generichide"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 733,
+        "source" : "@@||itpassportsiken.com^$generichide"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 734,
+        "source" : "@@||nw-siken.com^$generichide"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 735,
+        "source" : "@@||pm-siken.com^$generichide"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 736,
+        "source" : "@@||sc-siken.com^$generichide"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 737,
+        "source" : "@@||sg-siken.com^$generichide"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 738,
+        "source" : "@@||takken-siken.com^$generichide"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 739,
+        "source" : "@@||pagead2.googlesyndication.com\/pagead\/managed\/js\/adsense\/*\/show_ads_impl_$script,domain=ap-siken.com|db-siken.com|fe-siken.com|itpassportsiken.com|nw-siken.com|pm-siken.com|sc-siken.com|sg-siken.com|fp1-siken.com|fp2-siken.com|fp3-siken.com|takken-siken.com"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 740,
+        "source" : "@@||pagead2.googlesyndication.com\/pagead\/js\/adsbygoogle.js$domain=ap-siken.com|db-siken.com|fe-siken.com|itpassportsiken.com|nw-siken.com|pm-siken.com|sc-siken.com|sg-siken.com|fp1-siken.com|fp2-siken.com|fp3-siken.com|takken-siken.com"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 743,
+        "source" : "applion.jp#@#.ads-ad"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 744,
+        "source" : "applion.jp#$##adcheck.ads-ad { display: block!important; }"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 747,
+        "source" : "@@||teachios.com^$generichide"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 750,
+        "source" : "@@||ronron-blog.com^$generichide"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 752,
+        "source" : "video.tv-tokyo.co.jp#@#.adspace"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 753,
+        "source" : "video.tv-tokyo.co.jp#@#.ad-placeholder:not(#detect, #detect_ad_empire, #filter_ads_by_classname, .adsbox)"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 754,
+        "source" : "@@||video.tv-tokyo.co.jp\/common\/js\/pc\/ads.js"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 755,
+        "source" : "@@||imasdk.googleapis.com\/js\/sdkloader\/ima3.js$domain=video.tv-tokyo.co.jp"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 756,
+        "source" : "@@||pubads.g.doubleclick.net\/gampad\/ads?*\/video.tv-tokyo.co.jp$domain=video.tv-tokyo.co.jp"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 760,
+        "source" : "380cc.cc#$##playertopads { height: 51px!important; position: absolute!important; left: -3000px!important; }"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 763,
+        "source" : "@@||d-navi004.com^$generichide"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 766,
+        "source" : "@@||gagetmatome.com^$generichide"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 769,
+        "source" : "@@||repeat-drama.info^$generichide"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 772,
+        "source" : "@@||kyukyoku-matome.com^$generichide"
+      },
+      {
+        "destinations" : [
+          "nativeContentRuleList"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 773,
+        "source" : "kyukyoku-matome.com##.widget_pc_ad"
+      },
+      {
+        "destinations" : [
+          "userScript"
+        ],
+        "diagnosticCodes" : [
+
+        ],
+        "isApproximate" : false,
+        "lineNumber" : 775,
+        "source" : "@@||mushinavi.com^$generichide"
+      }
+    ],
+    "statistics" : {
+      "approximateRuleCount" : 33,
+      "generatedContentRuleCount" : 249,
+      "generatedContentRuleListChunkCount" : 1,
+      "generatedUserScriptCount" : 0,
+      "nativeRuleCount" : 228,
+      "parsedRules" : 510,
+      "skippedLines" : 266,
+      "totalLines" : 776,
+      "unsupportedRuleCount" : 0,
+      "urlSchemeHandlerRuleCount" : 0,
+      "userScriptRuleCount" : 290
+    }
+  },
+  "sourceFileName" : "antiadblock.txt",
+  "webKitValidationSkippedRuleCount" : 0,
+  "webKitValidationSkippedRules" : [
+
+  ]
+}

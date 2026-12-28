@@ -1,0 +1,1274 @@
+{
+  "detailedReportsDirectory" : "reports\/blockerkit",
+  "entries" : [
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 94,
+      "message" : "Unsupported network condition modifiers: network.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_adservers.json",
+      "source" : "89.127.233.127$network",
+      "sourceFileName" : "adservers.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 95,
+      "message" : "Unsupported network condition modifiers: network.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_adservers.json",
+      "source" : "89.126.250.172$network",
+      "sourceFileName" : "adservers.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 370,
+      "message" : "Unsupported network condition modifiers: network.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_adservers.json",
+      "source" : "||103.179.189.35^$network",
+      "sourceFileName" : "adservers.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 602,
+      "message" : "Unsupported network condition modifiers: network.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_adservers.json",
+      "source" : "107.148.45.21$network",
+      "sourceFileName" : "adservers.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 605,
+      "message" : "Unsupported network condition modifiers: network.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_adservers.json",
+      "source" : "198.23.198.110$network",
+      "sourceFileName" : "adservers.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 606,
+      "message" : "Unsupported network condition modifiers: network.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_adservers.json",
+      "source" : "185.216.143.121$network",
+      "sourceFileName" : "adservers.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 720,
+      "message" : "Unsupported network condition modifiers: network.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_adservers.json",
+      "source" : "185.149.120.173$network",
+      "sourceFileName" : "adservers.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 721,
+      "message" : "Unsupported network condition modifiers: network.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_adservers.json",
+      "source" : "\/^139\\.45\\.197\\.2(4[0-9]|5[0-4]):\/$network",
+      "sourceFileName" : "adservers.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 726,
+      "message" : "Unsupported network condition modifiers: network.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_adservers.json",
+      "source" : "157.90.183.248$network",
+      "sourceFileName" : "adservers.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 1206,
+      "message" : "Unsupported network condition modifiers: network.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_adservers.json",
+      "source" : "\/^88\\.208\\.22\\.[1234]:\/$network",
+      "sourceFileName" : "adservers.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 1215,
+      "message" : "Unsupported network condition modifiers: network.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_adservers.json",
+      "source" : "154.199.255.184$network",
+      "sourceFileName" : "adservers.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 1223,
+      "message" : "Unsupported network condition modifiers: network.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_adservers.json",
+      "source" : "||88.208.46.222^$network",
+      "sourceFileName" : "adservers.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 1236,
+      "message" : "Unsupported network condition modifiers: network.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_adservers.json",
+      "source" : "103.224.182.210$network",
+      "sourceFileName" : "adservers.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 1238,
+      "message" : "Unsupported network condition modifiers: network.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_adservers.json",
+      "source" : "\/^94\\.242\\.247\\.(2[0-9]|3[0-2]):\/$network",
+      "sourceFileName" : "adservers.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 1243,
+      "message" : "Unsupported network condition modifiers: network.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_adservers.json",
+      "source" : "\/^23\\.109\\.170\\.(18[7-9]|19[0-2])$\/$network",
+      "sourceFileName" : "adservers.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 1245,
+      "message" : "Unsupported network condition modifiers: network.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_adservers.json",
+      "source" : "\/^23\\.109\\.73\\.\\d{3}\/$network",
+      "sourceFileName" : "adservers.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 1246,
+      "message" : "Unsupported network condition modifiers: network.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_adservers.json",
+      "source" : "\/^188\\.42\\.84\\.\\d{1,3}\/$network",
+      "sourceFileName" : "adservers.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 1251,
+      "message" : "Unsupported network condition modifiers: network.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_adservers.json",
+      "source" : "\/^139\\.45\\.19[5-7]\\.\\d{1,3}\/$network",
+      "sourceFileName" : "adservers.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 1255,
+      "message" : "Unsupported network condition modifiers: network.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_adservers.json",
+      "source" : "193.200.64.30$network",
+      "sourceFileName" : "adservers.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 1256,
+      "message" : "Unsupported network condition modifiers: network.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_adservers.json",
+      "source" : "193.200.64.31$network",
+      "sourceFileName" : "adservers.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 1257,
+      "message" : "Unsupported network condition modifiers: network.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_adservers.json",
+      "source" : "193.200.65.61$network",
+      "sourceFileName" : "adservers.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 1258,
+      "message" : "Unsupported network condition modifiers: network.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_adservers.json",
+      "source" : "212.117.190.201$network",
+      "sourceFileName" : "adservers.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 1259,
+      "message" : "Unsupported network condition modifiers: network.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_adservers.json",
+      "source" : "212.117.190.202$network",
+      "sourceFileName" : "adservers.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 1260,
+      "message" : "Unsupported network condition modifiers: network.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_adservers.json",
+      "source" : "212.117.190.210$network",
+      "sourceFileName" : "adservers.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 1261,
+      "message" : "Unsupported network condition modifiers: network.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_adservers.json",
+      "source" : "212.117.190.211$network",
+      "sourceFileName" : "adservers.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 1262,
+      "message" : "Unsupported network condition modifiers: network.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_adservers.json",
+      "source" : "212.117.190.212$network",
+      "sourceFileName" : "adservers.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 1263,
+      "message" : "Unsupported network condition modifiers: network.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_adservers.json",
+      "source" : "212.117.190.213$network",
+      "sourceFileName" : "adservers.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 1266,
+      "message" : "Unsupported network condition modifiers: network.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_adservers.json",
+      "source" : "91.204.226.224$network",
+      "sourceFileName" : "adservers.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 1269,
+      "message" : "Unsupported network condition modifiers: network.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_adservers.json",
+      "source" : "57.128.71.215$network",
+      "sourceFileName" : "adservers.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 1273,
+      "message" : "Unsupported network condition modifiers: network.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_adservers.json",
+      "source" : "172.240.108.68$network",
+      "sourceFileName" : "adservers.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 1274,
+      "message" : "Unsupported network condition modifiers: network.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_adservers.json",
+      "source" : "172.240.108.76$network",
+      "sourceFileName" : "adservers.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 1275,
+      "message" : "Unsupported network condition modifiers: network.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_adservers.json",
+      "source" : "172.240.108.84$network",
+      "sourceFileName" : "adservers.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 1276,
+      "message" : "Unsupported network condition modifiers: network.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_adservers.json",
+      "source" : "172.240.127.234$network",
+      "sourceFileName" : "adservers.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 1277,
+      "message" : "Unsupported network condition modifiers: network.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_adservers.json",
+      "source" : "172.240.253.132$network",
+      "sourceFileName" : "adservers.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 1278,
+      "message" : "Unsupported network condition modifiers: network.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_adservers.json",
+      "source" : "185.246.188.124$network",
+      "sourceFileName" : "adservers.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 1279,
+      "message" : "Unsupported network condition modifiers: network.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_adservers.json",
+      "source" : "185.246.188.125$network",
+      "sourceFileName" : "adservers.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 1280,
+      "message" : "Unsupported network condition modifiers: network.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_adservers.json",
+      "source" : "192.243.59.12$network",
+      "sourceFileName" : "adservers.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 1281,
+      "message" : "Unsupported network condition modifiers: network.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_adservers.json",
+      "source" : "192.243.59.13$network",
+      "sourceFileName" : "adservers.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 1282,
+      "message" : "Unsupported network condition modifiers: network.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_adservers.json",
+      "source" : "192.243.59.20$network",
+      "sourceFileName" : "adservers.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 1283,
+      "message" : "Unsupported network condition modifiers: network.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_adservers.json",
+      "source" : "192.243.61.225$network",
+      "sourceFileName" : "adservers.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 1284,
+      "message" : "Unsupported network condition modifiers: network.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_adservers.json",
+      "source" : "192.243.61.227$network",
+      "sourceFileName" : "adservers.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 1285,
+      "message" : "Unsupported network condition modifiers: network.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_adservers.json",
+      "source" : "194.63.140.103$network",
+      "sourceFileName" : "adservers.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 1286,
+      "message" : "Unsupported network condition modifiers: network.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_adservers.json",
+      "source" : "194.63.143.61$network",
+      "sourceFileName" : "adservers.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 1287,
+      "message" : "Unsupported network condition modifiers: network.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_adservers.json",
+      "source" : "194.63.143.96$network",
+      "sourceFileName" : "adservers.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 1290,
+      "message" : "Unsupported network condition modifiers: network.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_adservers.json",
+      "source" : "\/^142\\.91\\.159\\.(1[5-9]\\d|2[0-4]\\d|250):(80|443)$\/$network",
+      "sourceFileName" : "adservers.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 1294,
+      "message" : "Unsupported network condition modifiers: network.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_adservers.json",
+      "source" : "188.72.219.36^$network",
+      "sourceFileName" : "adservers.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 59,
+      "message" : "Unsupported network condition modifiers: extension.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_allowlist.json",
+      "source" : "@@||bet365.com.au^$extension='AdGuard Popup Blocker'",
+      "sourceFileName" : "allowlist.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 73,
+      "message" : "Unsupported network condition modifiers: extension.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_allowlist.json",
+      "source" : "@@||bharat-connect.com^$extension='AdGuard Popup Blocker'",
+      "sourceFileName" : "allowlist.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 83,
+      "message" : "Unsupported network condition modifiers: extension.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_allowlist.json",
+      "source" : "@@||euroauto.ru^$extension='AdGuard Popup Blocker'|'AdGuard Popup Blocker (Beta)'",
+      "sourceFileName" : "allowlist.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 93,
+      "message" : "Unsupported network condition modifiers: extension.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_allowlist.json",
+      "source" : "@@||bet365.com^$extension='AdGuard Popup Blocker'|'AdGuard Popup Blocker (Beta)'",
+      "sourceFileName" : "allowlist.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 105,
+      "message" : "Unsupported network condition modifiers: extension.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_allowlist.json",
+      "source" : "@@||usanetwork.com^$extension='AdGuard Assistant'",
+      "sourceFileName" : "allowlist.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 137,
+      "message" : "Unsupported network condition modifiers: extension.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_allowlist.json",
+      "source" : "@@||claude.com^$extension='AdGuard Popup Blocker'|'AdGuard Popup Blocker (Beta)'",
+      "sourceFileName" : "allowlist.txt"
+    },
+    {
+      "code" : "unsupported-network-modifier",
+      "lineNumber" : 335,
+      "message" : "Unsupported network modifiers: extension. The rule is skipped instead of being widened.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_allowlist.json",
+      "source" : "@@||cdpn.io\/freeCodeCamp\/$extension",
+      "sourceFileName" : "allowlist.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 447,
+      "message" : "Unsupported network condition modifiers: app.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_allowlist.json",
+      "source" : "@@:\/\/localhost\/$elemhide,jsinject,important,app=HDD Regenerator.exe",
+      "sourceFileName" : "allowlist.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 1059,
+      "message" : "Unsupported network condition modifiers: extension.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_allowlist.json",
+      "source" : "@@||uin-sports.pt^$extension='AdGuard Popup Blocker'|'AdGuard Popup Blocker (Beta)'",
+      "sourceFileName" : "allowlist.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 1065,
+      "message" : "Unsupported network condition modifiers: extension.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_allowlist.json",
+      "source" : "@@||iplark.com^$extension='AdGuard Popup Blocker'|'AdGuard Popup Blocker (Beta)'",
+      "sourceFileName" : "allowlist.txt"
+    },
+    {
+      "code" : "unsupported-network-modifier",
+      "lineNumber" : 1493,
+      "message" : "Unsupported network modifiers: extension. The rule is skipped instead of being widened.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_allowlist.json",
+      "source" : "@@||tailwindcss.com^$extension",
+      "sourceFileName" : "allowlist.txt"
+    },
+    {
+      "code" : "unsupported-network-modifier",
+      "lineNumber" : 1545,
+      "message" : "Unsupported network modifiers: extension. The rule is skipped instead of being widened.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_allowlist.json",
+      "source" : "@@||captcha-delivery.com^$subdocument,extension",
+      "sourceFileName" : "allowlist.txt"
+    },
+    {
+      "code" : "unsupported-network-modifier",
+      "lineNumber" : 1581,
+      "message" : "Unsupported network modifiers: extension. The rule is skipped instead of being widened.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_allowlist.json",
+      "source" : "@@||mygrad.app.io^$extension",
+      "sourceFileName" : "allowlist.txt"
+    },
+    {
+      "code" : "unsupported-network-modifier",
+      "lineNumber" : 3049,
+      "message" : "Unsupported network modifiers: extension. The rule is skipped instead of being widened.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_allowlist.json",
+      "source" : "@@||ov-chipkaart.nl^$extension",
+      "sourceFileName" : "allowlist.txt"
+    },
+    {
+      "code" : "unsupported-network-modifier",
+      "lineNumber" : 3245,
+      "message" : "Unsupported network modifiers: extension. The rule is skipped instead of being widened.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_allowlist.json",
+      "source" : "@@||applet.danid.dk\/launcher\/$extension",
+      "sourceFileName" : "allowlist.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 4641,
+      "message" : "Unsupported network condition modifiers: app.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_allowlist.json",
+      "source" : "@@||titlestorage.xboxlive.com\/json\/*\/data\/Ads\/$app=Solitaire.exe",
+      "sourceFileName" : "allowlist.txt"
+    },
+    {
+      "code" : "unsupported-network-modifier",
+      "lineNumber" : 5029,
+      "message" : "Unsupported network modifiers: extension. The rule is skipped instead of being widened.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_allowlist.json",
+      "source" : "@@||gls-group.eu^$extension",
+      "sourceFileName" : "allowlist.txt"
+    },
+    {
+      "code" : "unsupported-network-modifier",
+      "lineNumber" : 5043,
+      "message" : "Unsupported network modifiers: extension. The rule is skipped instead of being widened.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_allowlist.json",
+      "source" : "@@||app.plex.tv^$extension",
+      "sourceFileName" : "allowlist.txt"
+    },
+    {
+      "code" : "unsupported-network-modifier",
+      "lineNumber" : 7067,
+      "message" : "Unsupported network modifiers: extension. The rule is skipped instead of being widened.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_allowlist.json",
+      "source" : "@@||wsr.pearsonvue.com^$extension",
+      "sourceFileName" : "allowlist.txt"
+    },
+    {
+      "code" : "unsupported-network-modifier",
+      "lineNumber" : 7397,
+      "message" : "Unsupported network modifiers: extension. The rule is skipped instead of being widened.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_allowlist.json",
+      "source" : "@@||konto.play.pl^$extension",
+      "sourceFileName" : "allowlist.txt"
+    },
+    {
+      "code" : "unsupported-network-modifier",
+      "lineNumber" : 7485,
+      "message" : "Unsupported network modifiers: extension. The rule is skipped instead of being widened.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_allowlist.json",
+      "source" : "@@||hbogo.pl^$extension",
+      "sourceFileName" : "allowlist.txt"
+    },
+    {
+      "code" : "unsupported-network-modifier",
+      "lineNumber" : 7965,
+      "message" : "Unsupported network modifiers: extension. The rule is skipped instead of being widened.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_allowlist.json",
+      "source" : "@@||admin.mailchimp.com^$extension",
+      "sourceFileName" : "allowlist.txt"
+    },
+    {
+      "code" : "unsupported-network-modifier",
+      "lineNumber" : 7969,
+      "message" : "Unsupported network modifiers: extension. The rule is skipped instead of being widened.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_allowlist.json",
+      "source" : "@@||portal.newdaycards.com^$extension",
+      "sourceFileName" : "allowlist.txt"
+    },
+    {
+      "code" : "unsupported-network-modifier",
+      "lineNumber" : 8347,
+      "message" : "Unsupported network modifiers: extension. The rule is skipped instead of being widened.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_allowlist.json",
+      "source" : "@@||messenger.com^$extension",
+      "sourceFileName" : "allowlist.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 42,
+      "message" : "Unsupported network condition modifiers: extension.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_allowlist_stealth.json",
+      "source" : "@@||auchan.ru^$extension='AdGuard Popup Blocker'|'AdGuard Popup Blocker (Beta)'",
+      "sourceFileName" : "allowlist_stealth.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 45,
+      "message" : "Unsupported network condition modifiers: extension.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_allowlist_stealth.json",
+      "source" : "@@||amwine.ru^$extension='AdGuard Popup Blocker'|'AdGuard Popup Blocker (Beta)'",
+      "sourceFileName" : "allowlist_stealth.txt"
+    },
+    {
+      "code" : "unsupported-network-modifier",
+      "lineNumber" : 50,
+      "message" : "Unsupported network modifiers: extension. The rule is skipped instead of being widened.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_allowlist_stealth.json",
+      "source" : "@@||bleepingcomputer.com^$extension",
+      "sourceFileName" : "allowlist_stealth.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 880,
+      "message" : "Unsupported network condition modifiers: app.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_allowlist_stealth.json",
+      "source" : "@@*$app=com.kakao.talk,stealth=dpi",
+      "sourceFileName" : "allowlist_stealth.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 2195,
+      "message" : "Unsupported network condition modifiers: app.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_allowlist_stealth.json",
+      "source" : "@@||om-apis.sk-pay.co.kr^$stealth=3p-auth,app=com.elevenst",
+      "sourceFileName" : "allowlist_stealth.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 2637,
+      "message" : "Unsupported network condition modifiers: app.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_allowlist_stealth.json",
+      "source" : "@@||izifilm.net^$stealth=useragent,app=Kinoplay.exe",
+      "sourceFileName" : "allowlist_stealth.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 3132,
+      "message" : "Unsupported network condition modifiers: app.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_allowlist_stealth.json",
+      "source" : "@@||youtube.com\/$stealth=useragent,app=MicrosoftEdgeCP.exe",
+      "sourceFileName" : "allowlist_stealth.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 3408,
+      "message" : "Unsupported network condition modifiers: network.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_allowlist_stealth.json",
+      "source" : "@@212.103.68.8:443$network",
+      "sourceFileName" : "allowlist_stealth.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 3409,
+      "message" : "Unsupported network condition modifiers: network.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_allowlist_stealth.json",
+      "source" : "@@185.88.236.76:443$network",
+      "sourceFileName" : "allowlist_stealth.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 3410,
+      "message" : "Unsupported network condition modifiers: network.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_allowlist_stealth.json",
+      "source" : "@@185.88.236.77:443$network",
+      "sourceFileName" : "allowlist_stealth.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 3411,
+      "message" : "Unsupported network condition modifiers: network.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_allowlist_stealth.json",
+      "source" : "@@5.148.189.205:443$network",
+      "sourceFileName" : "allowlist_stealth.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 3412,
+      "message" : "Unsupported network condition modifiers: network.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_allowlist_stealth.json",
+      "source" : "@@5.148.189.204:443$network",
+      "sourceFileName" : "allowlist_stealth.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 3413,
+      "message" : "Unsupported network condition modifiers: network.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_allowlist_stealth.json",
+      "source" : "@@5.148.189.203:443$network",
+      "sourceFileName" : "allowlist_stealth.txt"
+    },
+    {
+      "code" : "unsupported-html-filtering",
+      "lineNumber" : 325,
+      "message" : "This HTML filtering rule needs the HTML before it is parsed, which the WKWebView filtering runtimes cannot change.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_antiadblock.json",
+      "source" : "adshrink.it$$div[tag-content=\"Please enable \/ Bitte aktiviere JavaScript\"][max-length=\"400\"]",
+      "sourceFileName" : "antiadblock.txt"
+    },
+    {
+      "code" : "unsupported-network-modifier",
+      "lineNumber" : 7358,
+      "message" : "Unsupported network modifiers: referrerpolicy. The rule is skipped instead of being widened.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_antiadblock.json",
+      "source" : "||yallo.tv^$referrerpolicy=origin",
+      "sourceFileName" : "antiadblock.txt"
+    },
+    {
+      "code" : "unsupported-network-action",
+      "lineNumber" : 8678,
+      "message" : "Unsupported network action modifiers: cookie.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_antiadblock.json",
+      "source" : "||embed.wcostream.com\/inc\/embed\/*.php$cookie=PHPSESSID",
+      "sourceFileName" : "antiadblock.txt"
+    },
+    {
+      "code" : "unsupported-network-modifier",
+      "lineNumber" : 8817,
+      "message" : "Unsupported network modifiers: referrerpolicy. The rule is skipped instead of being widened.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_antiadblock.json",
+      "source" : "||hentaihaven.xxx^$referrerpolicy=origin",
+      "sourceFileName" : "antiadblock.txt"
+    },
+    {
+      "code" : "unsupported-network-modifier",
+      "lineNumber" : 3029,
+      "message" : "Unsupported network modifiers: extension. The rule is skipped instead of being widened.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_foreign.json",
+      "source" : "@@||pilet.elron.ee^$extension",
+      "sourceFileName" : "foreign.txt"
+    },
+    {
+      "code" : "unsupported-scriptlet",
+      "lineNumber" : 4374,
+      "message" : "BlockerKit has no scriptlet named google-ima3-dai.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_foreign.json",
+      "source" : "airtelxstream.in#%#\/\/scriptlet('google-ima3-dai')",
+      "sourceFileName" : "foreign.txt"
+    },
+    {
+      "code" : "unsupported-html-filtering",
+      "lineNumber" : 5395,
+      "message" : "This HTML filtering rule needs the HTML before it is parsed, which the WKWebView filtering runtimes cannot change.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_foreign.json",
+      "source" : "downloadfilem.com$$div[class=\"box\"][tag-content=\"<h2>Iklan<\/h2>\"]",
+      "sourceFileName" : "foreign.txt"
+    },
+    {
+      "code" : "unsupported-network-modifier",
+      "lineNumber" : 5781,
+      "message" : "Unsupported network modifiers: referrerpolicy. The rule is skipped instead of being widened.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_foreign.json",
+      "source" : "||highlights.legaseriea.it^$referrerpolicy=origin",
+      "sourceFileName" : "foreign.txt"
+    },
+    {
+      "code" : "unsupported-network-modifier",
+      "lineNumber" : 7272,
+      "message" : "Unsupported network modifiers: extension. The rule is skipped instead of being widened.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_foreign.json",
+      "source" : "@@||nettavisen.no\/api\/mnemonic\/v*\/render\/pluss.nettavisen.no\/*dashboard.youplay.se*frontwidget$extension",
+      "sourceFileName" : "foreign.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 12147,
+      "message" : "Unsupported network condition modifiers: app.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_foreign.json",
+      "source" : "||wp.pl^$replace=\/(<VAST[\\s\\S]*?>)[\\s\\S]*<\\\/VAST>\/\\$1<\\\/VAST>\/,xmlhttprequest,other,~script,app=~pl.videostar",
+      "sourceFileName" : "foreign.txt"
+    },
+    {
+      "code" : "webkit-url-filter-group",
+      "lineNumber" : 13476,
+      "message" : "BlockerKit cannot safely lower this group or lookaround assertion for WKContentRuleListStore. url-filter: thaihubx.tv\\\/(?!.*(animated)).*\\.gif",
+      "reportFile" : "reports\/blockerkit\/adguard_base_foreign.json",
+      "source" : "\/thaihubx.tv\\\/(?!.*(animated)).*\\.gif\/$domain=thaihubx.tv",
+      "sourceFileName" : "foreign.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 68,
+      "message" : "Unsupported network condition modifiers: network.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_general_extensions.json",
+      "source" : "104.155.51.226:443$network",
+      "sourceFileName" : "general_extensions.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 111,
+      "message" : "Unsupported network condition modifiers: network.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_general_extensions.json",
+      "source" : "139.45.197.151$network",
+      "sourceFileName" : "general_extensions.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 112,
+      "message" : "Unsupported network condition modifiers: network.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_general_extensions.json",
+      "source" : "139.45.197.152$network",
+      "sourceFileName" : "general_extensions.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 113,
+      "message" : "Unsupported network condition modifiers: network.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_general_extensions.json",
+      "source" : "139.45.197.153$network",
+      "sourceFileName" : "general_extensions.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 114,
+      "message" : "Unsupported network condition modifiers: network.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_general_extensions.json",
+      "source" : "139.45.197.154$network",
+      "sourceFileName" : "general_extensions.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 115,
+      "message" : "Unsupported network condition modifiers: network.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_general_extensions.json",
+      "source" : "\/139.45.197.24\\d\/$network",
+      "sourceFileName" : "general_extensions.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 3012,
+      "message" : "Unsupported network condition modifiers: network.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_general_extensions.json",
+      "source" : "54.229.21.199:3480$network",
+      "sourceFileName" : "general_extensions.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 3013,
+      "message" : "Unsupported network condition modifiers: network.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_general_extensions.json",
+      "source" : "54.246.248.134:3480$network",
+      "sourceFileName" : "general_extensions.txt"
+    },
+    {
+      "code" : "unsupported-html-filtering",
+      "lineNumber" : 4320,
+      "message" : "This HTML filtering rule needs the HTML before it is parsed, which the WKWebView filtering runtimes cannot change.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_general_extensions.json",
+      "source" : "sonyliv.com$$meta[name=\"referrer\"][content=\"never\"]",
+      "sourceFileName" : "general_extensions.txt"
+    },
+    {
+      "code" : "unsupported-html-filtering",
+      "lineNumber" : 4360,
+      "message" : "This HTML filtering rule needs the HTML before it is parsed, which the WKWebView filtering runtimes cannot change.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_general_extensions.json",
+      "source" : "msn.com$$li[class=\"hasimage\"][tag-content=\"\"\"NativeAdHeadlineItemViewModel\"\"\"][max-length=\"2000\"]",
+      "sourceFileName" : "general_extensions.txt"
+    },
+    {
+      "code" : "webkit-url-filter-counted-repetition",
+      "lineNumber" : 66,
+      "message" : "WKContentRuleListStore rejects counted repetitions in url-filter regex. url-filter: ^https:\\\/\\\/[a-z]{8,16}\\.(?:club|fun|hair|info|work|xyz)\\\/[0-9a-zA-Z%]{170,400}$",
+      "reportFile" : "reports\/blockerkit\/adguard_base_general_url.json",
+      "source" : "\/^https:\\\/\\\/[a-z]{8,16}\\.(?:club|fun|hair|info|work|xyz)\\\/[0-9a-zA-Z%]{170,400}$\/$script,third-party",
+      "sourceFileName" : "general_url.txt"
+    },
+    {
+      "code" : "unsupported-network-action",
+      "lineNumber" : 143,
+      "message" : "Unsupported network action modifiers: header.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_general_url.json",
+      "source" : "\/^https:\\\/\\\/www\\.[a-z]{8,16}\\.com\\\/(?:[A-Za-z]+\\\/)*(?:[_0-9A-Za-z]{1,20}[-.])*[_0-9A-Za-z]{1,20}\\.js$\/$script,third-party,match-case,header=popads-node",
+      "sourceFileName" : "general_url.txt"
+    },
+    {
+      "code" : "unsupported-network-action",
+      "lineNumber" : 144,
+      "message" : "Unsupported network action modifiers: header.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_general_url.json",
+      "source" : "\/^https:\\\/\\\/www\\.[a-z]{8,16}\\.com\\\/(?:[A-Za-z]+\\\/)*(?:[_0-9A-Za-z]{1,20}[-.])*[_0-9A-Za-z]{1,20}\\.js$\/$script,third-party,match-case,header=link:\/adsco\\.re\\\/>;rel=preconnect\/",
+      "sourceFileName" : "general_url.txt"
+    },
+    {
+      "code" : "unsupported-network-action",
+      "lineNumber" : 145,
+      "message" : "Unsupported network action modifiers: header.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_general_url.json",
+      "source" : ":\/\/www.*.com\/*.css|$script,third-party,header=popads-node",
+      "sourceFileName" : "general_url.txt"
+    },
+    {
+      "code" : "unsupported-network-action",
+      "lineNumber" : 146,
+      "message" : "Unsupported network action modifiers: header.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_general_url.json",
+      "source" : ":\/\/www.*.com*\/images\/*.min.js|$script,third-party,header=popads-node",
+      "sourceFileName" : "general_url.txt"
+    },
+    {
+      "code" : "unsupported-network-action",
+      "lineNumber" : 147,
+      "message" : "Unsupported network action modifiers: header.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_general_url.json",
+      "source" : ":\/\/www.*.com\/css\/$script,third-party,header=popads-node",
+      "sourceFileName" : "general_url.txt"
+    },
+    {
+      "code" : "unsupported-network-action",
+      "lineNumber" : 148,
+      "message" : "Unsupported network action modifiers: header.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_general_url.json",
+      "source" : ":\/\/www.*.com\/js\/css\/$script,third-party,header=popads-node",
+      "sourceFileName" : "general_url.txt"
+    },
+    {
+      "code" : "unsupported-network-action",
+      "lineNumber" : 149,
+      "message" : "Unsupported network action modifiers: header.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_general_url.json",
+      "source" : ":\/\/www.*.com\/*.css|$script,third-party,header=link:\/adsco\\.re\\\/>;rel=preconnect\/",
+      "sourceFileName" : "general_url.txt"
+    },
+    {
+      "code" : "unsupported-network-action",
+      "lineNumber" : 150,
+      "message" : "Unsupported network action modifiers: header.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_general_url.json",
+      "source" : ":\/\/www.*.com*\/images\/*.min.js|$script,third-party,header=link:\/adsco\\.re\\\/>;rel=preconnect\/",
+      "sourceFileName" : "general_url.txt"
+    },
+    {
+      "code" : "unsupported-network-action",
+      "lineNumber" : 151,
+      "message" : "Unsupported network action modifiers: header.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_general_url.json",
+      "source" : ":\/\/www.*.com\/css\/$script,third-party,header=link:\/adsco\\.re\\\/>;rel=preconnect\/",
+      "sourceFileName" : "general_url.txt"
+    },
+    {
+      "code" : "unsupported-network-action",
+      "lineNumber" : 152,
+      "message" : "Unsupported network action modifiers: header.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_general_url.json",
+      "source" : ":\/\/www.*.com\/js\/css\/$script,third-party,header=link:\/adsco\\.re\\\/>;rel=preconnect\/",
+      "sourceFileName" : "general_url.txt"
+    },
+    {
+      "code" : "webkit-url-filter-counted-repetition",
+      "lineNumber" : 244,
+      "message" : "WKContentRuleListStore rejects counted repetitions in url-filter regex. url-filter: ^https:\\\/\\\/[-a-z]{8,}\\.com\\\/[f-j](?=[a-z]*[0-9A-Z_-])[0-9A-Z_a-z-]{3,}\\\/[0-9A-Za-z][-\\\/0-9A-Z_a-z]{115,132}$",
+      "reportFile" : "reports\/blockerkit\/adguard_base_general_url.json",
+      "source" : "\/^https:\\\/\\\/[-a-z]{8,}\\.com\\\/[f-j](?=[a-z]*[0-9A-Z_-])[0-9A-Z_a-z-]{3,}\\\/[0-9A-Za-z][-\\\/0-9A-Z_a-z]{115,132}$\/$script,xmlhttprequest,match-case,third-party",
+      "sourceFileName" : "general_url.txt"
+    },
+    {
+      "code" : "unsupported-network-action",
+      "lineNumber" : 578,
+      "message" : "Unsupported network action modifiers: header.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_general_url.json",
+      "source" : "||workers.dev^$header=x-target-domain:pagead2.googlesyndication.com",
+      "sourceFileName" : "general_url.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 866,
+      "message" : "Unsupported network condition modifiers: app.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_specific.json",
+      "source" : "||playinfo.gomlab.com^$app=GOM.exe",
+      "sourceFileName" : "specific.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 867,
+      "message" : "Unsupported network condition modifiers: app.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_specific.json",
+      "source" : "||cdn*.gomlab.com\/gretech\/player\/banner\/$app=GOM.exe",
+      "sourceFileName" : "specific.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 869,
+      "message" : "Unsupported network condition modifiers: app.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_specific.json",
+      "source" : "||bing.com\/api\/$app=Skype.exe",
+      "sourceFileName" : "specific.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 871,
+      "message" : "Unsupported network condition modifiers: app.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_specific.json",
+      "source" : "||video.rainberrytv.com^$app=msedgewebview2.exe",
+      "sourceFileName" : "specific.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 874,
+      "message" : "Unsupported network condition modifiers: app.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_specific.json",
+      "source" : "||bt.co\/adzerk\/$app=utorrentie.exe",
+      "sourceFileName" : "specific.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 875,
+      "message" : "Unsupported network condition modifiers: app.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_specific.json",
+      "source" : "||ad.bench.utorrent.com^$app=uTorrent.exe",
+      "sourceFileName" : "specific.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 880,
+      "message" : "Unsupported network condition modifiers: app.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_specific.json",
+      "source" : "||api.mixpanel.com^$app=com.viber.osx",
+      "sourceFileName" : "specific.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 881,
+      "message" : "Unsupported network condition modifiers: app.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_specific.json",
+      "source" : "||s-bid.rmp.rakuten.com^$app=com.viber.osx|Viber.exe",
+      "sourceFileName" : "specific.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 885,
+      "message" : "Unsupported network condition modifiers: app.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_specific.json",
+      "source" : "||gamessumo.com^$app=backiee.exe",
+      "sourceFileName" : "specific.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 886,
+      "message" : "Unsupported network condition modifiers: app.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_specific.json",
+      "source" : "||api.taboola.com^$app=Mahjong.exe|Solitaire.exe|Microsoft.Msn.News.exe",
+      "sourceFileName" : "specific.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 909,
+      "message" : "Unsupported network condition modifiers: app.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_specific.json",
+      "source" : "@@||audio-*.scdn.co\/audio\/$redirect=noopmp4-1s,app=com.apple.Safari",
+      "sourceFileName" : "specific.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 910,
+      "message" : "Unsupported network condition modifiers: app.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_specific.json",
+      "source" : "@@||spotifycdn.com\/audio\/$redirect=noopmp4-1s,app=com.apple.Safari",
+      "sourceFileName" : "specific.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 925,
+      "message" : "Unsupported network condition modifiers: app.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_specific.json",
+      "source" : "||cf.adxcel.com^$media,~xmlhttprequest,redirect=noopmp4-1s,app=Spotify.exe",
+      "sourceFileName" : "specific.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 926,
+      "message" : "Unsupported network condition modifiers: app.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_specific.json",
+      "source" : "||audio-*.scdn.co\/audio\/$media,redirect=noopmp4-1s,app=Spotify.exe",
+      "sourceFileName" : "specific.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 927,
+      "message" : "Unsupported network condition modifiers: app.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_specific.json",
+      "source" : "||creativeservice-production.scdn.co\/mp3-ad\/*.mp3$media,~xmlhttprequest,redirect=noopmp4-1s,app=Spotify.exe",
+      "sourceFileName" : "specific.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 928,
+      "message" : "Unsupported network condition modifiers: app.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_specific.json",
+      "source" : "||audio-ak*-*.akamaized.net\/audio\/$media,~xmlhttprequest,redirect=noopmp4-1s,app=Spotify.exe",
+      "sourceFileName" : "specific.txt"
+    },
+    {
+      "code" : "webkit-url-filter-counted-repetition",
+      "lineNumber" : 954,
+      "message" : "WKContentRuleListStore rejects counted repetitions in url-filter regex. url-filter: \\\/[a-z]{4,}\\\/(?!holly7|siksik7)[0-9a-z]{3,}\\d\\.\\d{1,2}\\.\\d{1,2}\\.[0-9a-f]{32}\\.js$",
+      "reportFile" : "reports\/blockerkit\/adguard_base_specific.json",
+      "source" : "\/\\\/[a-z]{4,}\\\/(?!holly7|siksik7)[0-9a-z]{3,}\\d\\.\\d{1,2}\\.\\d{1,2}\\.[0-9a-f]{32}\\.js$\/$script,domain=555.porn|hclips.com|hdzog.com|hotmovs.com|imzog.com|inporn.com|javdaddy.com|porn555.com|pornforrelax.com|porngo.tube|pornj.com|pornl.com|pornq.com|porntop.com|privatehomeclips.com|puporn.com|see.xxx|shemalez.com|shemalez.tube|sss.xxx|thegay.com|thegay.tube|tubepornclassic.com|tuberel.com|txxx.com|txxx.tube|txxxporn.tube|upornia.com|upornia.tube|vjav.com|vjav.tube|voyeurhit.com|vxxx.com|bigdick.tube|voyeurhit.tube|hotmovs.tube|in-porn.com|manysex.com|pornclassic.tube|manysex.tube|aniporn.com|abxxx.com|gaytxxx.com|xjav.tube|abjav.com|transtxxx.com|pornl.tube|desi-porn.tube|desi-porn.xyz|ourgay.tube|fuxxx.com|lesbigo.com|uanal.com|pornuse.com|abbdsm.com|abgay.tube|abmilf.com|abtranny.com|teen21.com|peporn.com|porn-latina.com|keporn.com|boobse.com|gfthai.com|ablesbian.com|abebony.com|11hentai.com",
+      "sourceFileName" : "specific.txt"
+    },
+    {
+      "code" : "unsupported-network-action",
+      "lineNumber" : 10753,
+      "message" : "Unsupported network action modifiers: removeheader.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_specific.json",
+      "source" : "||go.goasrv.com^$removeheader=location",
+      "sourceFileName" : "specific.txt"
+    },
+    {
+      "code" : "unsupported-network-action",
+      "lineNumber" : 10759,
+      "message" : "Unsupported network action modifiers: removeheader.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_specific.json",
+      "source" : "||go.xlivrdr.com^$removeheader=location",
+      "sourceFileName" : "specific.txt"
+    },
+    {
+      "code" : "unsupported-scriptlet",
+      "lineNumber" : 22844,
+      "message" : "BlockerKit has no scriptlet named google-ima3-dai.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_specific.json",
+      "source" : "play.history.com,play.aetv.com#%#\/\/scriptlet('google-ima3-dai')",
+      "sourceFileName" : "specific.txt"
+    },
+    {
+      "code" : "webkit-url-filter-counted-repetition",
+      "lineNumber" : 23971,
+      "message" : "WKContentRuleListStore rejects counted repetitions in url-filter regex. url-filter: ^https:\\\/\\\/[a-z-]{5,13}\\.[a-z]{2,7}\\\/[a-z0-9]{1,20}\\?[A-Za-z0-9]{15,26}=(?=.*[A-Z])[A-Za-z0-9%]{35,2000}$",
+      "reportFile" : "reports\/blockerkit\/adguard_base_specific.json",
+      "source" : "\/^https:\\\/\\\/[a-z-]{5,13}\\.[a-z]{2,7}\\\/[a-z0-9]{1,20}\\?[A-Za-z0-9]{15,26}=(?=.*[A-Z])[A-Za-z0-9%]{35,2000}$\/$xmlhttprequest,third-party,match-case",
+      "sourceFileName" : "specific.txt"
+    },
+    {
+      "code" : "unsupported-network-action",
+      "lineNumber" : 24052,
+      "message" : "Unsupported network action modifiers: header.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_specific.json",
+      "source" : "\/https?:\\\/\\\/[a-z]{10,15}\\.com\\\/[0-9a-zA-Z]{5,20}\\\/[0-9]{1,10}$\/$script,match-case,header=set-cookie:\/^GL_UI4=\/",
+      "sourceFileName" : "specific.txt"
+    },
+    {
+      "code" : "unsupported-network-action",
+      "lineNumber" : 24053,
+      "message" : "Unsupported network action modifiers: header.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_specific.json",
+      "source" : "\/https?:\\\/\\\/[a-z]{2}\\.[a-z]{10,15}\\.com\\\/[0-9a-zA-Z]{5,20}\\\/[0-9a-zA-Z]{1,5}$\/$script,match-case,header=set-cookie:\/^GL_UI4=\/",
+      "sourceFileName" : "specific.txt"
+    },
+    {
+      "code" : "unsupported-network-action",
+      "lineNumber" : 24054,
+      "message" : "Unsupported network action modifiers: header.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_specific.json",
+      "source" : "\/https?:\\\/\\\/[a-z]{2}\\.[a-z]{10,15}\\.com\\\/[0-9a-zA-Z]{1,5}\\\/\\d{1,5}\\?[a-z]{1,5}=.{700,1200}$\/$script,match-case,header=set-cookie:\/^GL_UI4=\/",
+      "sourceFileName" : "specific.txt"
+    },
+    {
+      "code" : "unsupported-network-action",
+      "lineNumber" : 24063,
+      "message" : "Unsupported network action modifiers: header.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_specific.json",
+      "source" : "\/https?:\\\/\\\/[a-z0-9]{10,25}\\.[a-z0-9]{10,20}\\.cfd\\\/[a-zA-Z0-9]{10,25}\\\/[a-zA-Z0-9]{1,5}$\/$script,match-case,header=set-cookie:\/^GL_UI4=\/",
+      "sourceFileName" : "specific.txt"
+    },
+    {
+      "code" : "unsupported-network-modifier",
+      "lineNumber" : 25127,
+      "message" : "Unsupported network modifiers: referrerpolicy. The rule is skipped instead of being widened.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_specific.json",
+      "source" : "||eurogamer.net^$referrerpolicy=origin",
+      "sourceFileName" : "specific.txt"
+    },
+    {
+      "code" : "unsupported-network-modifier",
+      "lineNumber" : 25130,
+      "message" : "Unsupported network modifiers: referrerpolicy. The rule is skipped instead of being widened.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_specific.json",
+      "source" : "||javbest.cc^$referrerpolicy=origin",
+      "sourceFileName" : "specific.txt"
+    },
+    {
+      "code" : "unsupported-network-modifier",
+      "lineNumber" : 25133,
+      "message" : "Unsupported network modifiers: referrerpolicy. The rule is skipped instead of being widened.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_specific.json",
+      "source" : "||embedplayer1.xyz^$referrerpolicy=origin",
+      "sourceFileName" : "specific.txt"
+    },
+    {
+      "code" : "unsupported-network-modifier",
+      "lineNumber" : 25136,
+      "message" : "Unsupported network modifiers: referrerpolicy. The rule is skipped instead of being widened.",
+      "reportFile" : "reports\/blockerkit\/adguard_base_specific.json",
+      "source" : "||onejav.com^$referrerpolicy=origin",
+      "sourceFileName" : "specific.txt"
+    },
+    {
+      "code" : "unsupported-network-condition",
+      "lineNumber" : 400,
+      "message" : "Unsupported network condition modifiers: network.",
+      "reportFile" : "reports\/blockerkit\/adguard_japanese_adservers.json",
+      "source" : "94.130.167.163$network",
+      "sourceFileName" : "adservers.txt"
+    },
+    {
+      "code" : "webkit-url-filter-group",
+      "lineNumber" : 252,
+      "message" : "BlockerKit cannot safely lower this group or lookaround assertion for WKContentRuleListStore. url-filter: ^https:\\\/\\\/(?:(?!www)[a-z]{3,}\\.)?[0-9a-z\\-]{3,}\\.(?:com|net|org)\\\/index\\.php\\?main_page=product_info&?(?:stl=\\d|referer=[0-9a-f]+)?&(?:cPath|products_id)=",
+      "reportFile" : "reports\/blockerkit\/adguard_japanese_general_url.json",
+      "source" : "\/^https:\\\/\\\/(?:(?!www)[a-z]{3,}\\.)?[0-9a-z\\-]{3,}\\.(?:com|net|org)\\\/index\\.php\\?main_page=product_info&?(?:stl=\\d|referer=[0-9a-f]+)?&(?:cPath|products_id)=\/$document",
+      "sourceFileName" : "general_url.txt"
+    },
+    {
+      "code" : "unsupported-network-action",
+      "lineNumber" : 214,
+      "message" : "Unsupported network action modifiers: removeheader.",
+      "reportFile" : "reports\/blockerkit\/adguard_japanese_specific.json",
+      "source" : "||socialxup.com^$removeheader=location",
+      "sourceFileName" : "specific.txt"
+    },
+    {
+      "code" : "webkit-url-filter-counted-repetition",
+      "lineNumber" : 52259,
+      "message" : "WKContentRuleListStore rejects counted repetitions in url-filter regex. url-filter: (https?:\\\/\\\/)104\\.154\\..{100,}",
+      "reportFile" : "reports\/blockerkit\/easylist_easylist_adservers.json",
+      "source" : "\/(https?:\\\/\\\/)104\\.154\\..{100,}\/",
+      "sourceFileName" : "easylist_adservers.txt"
+    },
+    {
+      "code" : "webkit-url-filter-counted-repetition",
+      "lineNumber" : 52260,
+      "message" : "WKContentRuleListStore rejects counted repetitions in url-filter regex. url-filter: (https?:\\\/\\\/)104\\.197\\..{100,}",
+      "reportFile" : "reports\/blockerkit\/easylist_easylist_adservers.json",
+      "source" : "\/(https?:\\\/\\\/)104\\.197\\..{100,}\/",
+      "sourceFileName" : "easylist_adservers.txt"
+    },
+    {
+      "code" : "webkit-url-filter-counted-repetition",
+      "lineNumber" : 52261,
+      "message" : "WKContentRuleListStore rejects counted repetitions in url-filter regex. url-filter: (https?:\\\/\\\/)104\\.198\\..{100,}",
+      "reportFile" : "reports\/blockerkit\/easylist_easylist_adservers.json",
+      "source" : "\/(https?:\\\/\\\/)104\\.198\\..{100,}\/",
+      "sourceFileName" : "easylist_adservers.txt"
+    },
+    {
+      "code" : "webkit-url-filter-counted-repetition",
+      "lineNumber" : 52262,
+      "message" : "WKContentRuleListStore rejects counted repetitions in url-filter regex. url-filter: (https?:\\\/\\\/)130\\.211\\..{100,}",
+      "reportFile" : "reports\/blockerkit\/easylist_easylist_adservers.json",
+      "source" : "\/(https?:\\\/\\\/)130\\.211\\..{100,}\/",
+      "sourceFileName" : "easylist_adservers.txt"
+    },
+    {
+      "code" : "webkit-url-filter-counted-repetition",
+      "lineNumber" : 52263,
+      "message" : "WKContentRuleListStore rejects counted repetitions in url-filter regex. url-filter: (https?:\\\/\\\/)142\\.91\\.159\\..{100,}",
+      "reportFile" : "reports\/blockerkit\/easylist_easylist_adservers.json",
+      "source" : "\/(https?:\\\/\\\/)142\\.91\\.159\\..{100,}\/",
+      "sourceFileName" : "easylist_adservers.txt"
+    },
+    {
+      "code" : "webkit-url-filter-counted-repetition",
+      "lineNumber" : 52264,
+      "message" : "WKContentRuleListStore rejects counted repetitions in url-filter regex. url-filter: (https?:\\\/\\\/)213\\.32\\.115\\..{100,}",
+      "reportFile" : "reports\/blockerkit\/easylist_easylist_adservers.json",
+      "source" : "\/(https?:\\\/\\\/)213\\.32\\.115\\..{100,}\/",
+      "sourceFileName" : "easylist_adservers.txt"
+    },
+    {
+      "code" : "webkit-url-filter-counted-repetition",
+      "lineNumber" : 52265,
+      "message" : "WKContentRuleListStore rejects counted repetitions in url-filter regex. url-filter: (https?:\\\/\\\/)216\\.21\\..{100,}",
+      "reportFile" : "reports\/blockerkit\/easylist_easylist_adservers.json",
+      "source" : "\/(https?:\\\/\\\/)216\\.21\\..{100,}\/",
+      "sourceFileName" : "easylist_adservers.txt"
+    },
+    {
+      "code" : "webkit-url-filter-counted-repetition",
+      "lineNumber" : 52266,
+      "message" : "WKContentRuleListStore rejects counted repetitions in url-filter regex. url-filter: (https?:\\\/\\\/)217\\.182\\.11\\..{100,}",
+      "reportFile" : "reports\/blockerkit\/easylist_easylist_adservers.json",
+      "source" : "\/(https?:\\\/\\\/)217\\.182\\.11\\..{100,}\/",
+      "sourceFileName" : "easylist_adservers.txt"
+    },
+    {
+      "code" : "webkit-url-filter-counted-repetition",
+      "lineNumber" : 52267,
+      "message" : "WKContentRuleListStore rejects counted repetitions in url-filter regex. url-filter: (https?:\\\/\\\/)51\\.195\\.31\\..{100,}",
+      "reportFile" : "reports\/blockerkit\/easylist_easylist_adservers.json",
+      "source" : "\/(https?:\\\/\\\/)51\\.195\\.31\\..{100,}\/",
+      "sourceFileName" : "easylist_adservers.txt"
+    }
+  ],
+  "generatedAt" : "2026-12-28T10:41:01Z",
+  "schemaVersion" : 1,
+  "summary" : {
+    "unsupportedRuleCount" : 159
+  }
+}
